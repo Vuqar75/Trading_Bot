@@ -68,12 +68,20 @@ class Book:
     def balance(self,name):return self.ledger.balance(B+name)
     def plans(self):return [(json.loads(r['payload']),json.loads(r['state'])) for r in self.db.execute('SELECT * FROM bracket_plans ORDER BY rowid')]
     def active(self):
-        values=[]
-        for row in self.db.execute('SELECT payload,state FROM bracket_plans ORDER BY rowid'):
-            state=json.loads(row['state'])
-            if state['status'] not in ('CLOSED','CANCELED'):values.append((json.loads(row['payload']),state))
-        if len(values)>1:raise ValueError('multiple_active_plans')
-        return values[0] if values else None
+        rows = self.db.execute("""
+            SELECT payload, state FROM bracket_plans
+            WHERE COALESCE(json_extract(state, '$.status'), '') NOT IN ('CLOSED', 'CANCELED')
+            ORDER BY rowid LIMIT 2
+        """).fetchall()
+        if len(rows) > 1:
+            raise ValueError('multiple_active_plans')
+        if not rows:
+            return None
+        row = rows[0]
+        state = json.loads(row['state'])
+        if not isinstance(state, dict) or 'status' not in state:
+            raise ValueError('missing_plan_status')
+        return json.loads(row['payload']), state
     def save(self,p,s):self.db.execute('UPDATE bracket_plans SET state=? WHERE id=?',(canonical(s),p['plan_id']))
     def message(self,id,value):self.db.execute('INSERT OR IGNORE INTO bracket_messages VALUES(?,?)',(id,canonical(value)))
 

@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from research import ai_limit_plan as plan
 from research.ai_limit_book import Book
@@ -199,6 +200,25 @@ class BracketTests(unittest.TestCase):
         self.assertEqual(result['status'],'WAIT');self.assertEqual(self.b.snapshot()['fills'],0)
         self.accept();s,d=snapshot('SHORT')
         with self.assertRaisesRegex(ValueError,'busy'):self.b.accept(s,d,provenance={'kind':'fixture','response_id':'other','model':'fixture'})
+
+    def test_active_lookup_decodes_only_open_plan_and_rejects_ambiguous_state(self):
+        self.b.db.executemany(
+            'INSERT INTO bracket_plans VALUES (?, ?, ?)',
+            [(str(i), '{}', json.dumps({'status': 'CLOSED' if i % 2 else 'CANCELED'}))
+             for i in range(39)])
+        payload = '{"plan_id":"first"}'
+        state = '{"status":"RECONCILING"}'
+        self.b.db.execute('INSERT INTO bracket_plans VALUES (?, ?, ?)', ('first', payload, state))
+        with patch('research.ai_limit_book.json.loads', wraps=json.loads) as decode:
+            self.assertEqual(self.b.active(), ({'plan_id':'first'}, {'status':'RECONCILING'}))
+            self.assertEqual(decode.call_count, 2)
+        self.b.db.execute('INSERT INTO bracket_plans VALUES (?, ?, ?)', ('other', '{}', '{"status":"EXIT_PENDING"}'))
+        with self.assertRaisesRegex(ValueError, 'multiple_active_plans'):
+            self.b.active()
+        self.b.db.execute("UPDATE bracket_plans SET state = '{\"status\":\"CLOSED\"}' WHERE id = 'other'")
+        self.b.db.execute("UPDATE bracket_plans SET state = '{}' WHERE id = 'first'")
+        with self.assertRaisesRegex(ValueError, 'missing_plan_status'):
+            self.b.active()
 
     def test_backup_can_restore_pending_orders_and_same_ids_without_reseeding(self):
         p=self.accept();self.trade('partial','98.9');target=Path(self.temp.name)/'backup.sqlite';self.b.backup(target)
