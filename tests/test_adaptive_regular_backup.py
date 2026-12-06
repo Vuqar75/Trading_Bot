@@ -1,8 +1,10 @@
-import json,sqlite3,tempfile,unittest
+import json,os,sqlite3,tempfile,unittest
 from contextlib import closing
 from pathlib import Path
+from unittest.mock import patch
+from cryptography.exceptions import InvalidTag
 from research.adaptive_budget_resilience import APP_ID,backup
-from research.adaptive_regular_backup import pack,verify_plain,transfer
+from research.adaptive_regular_backup import BUDGET_ENVELOPE,pack,run,unseal,verify_plain,transfer
 class RegularBackupTests(unittest.TestCase):
  def setUp(self):
   self.t=tempfile.TemporaryDirectory();self.addCleanup(self.t.cleanup);self.p=Path(self.t.name)
@@ -21,3 +23,31 @@ class RegularBackupTests(unittest.TestCase):
  def test_corrupt_archive_rejected(self):
   folder,_=backup(self.p);raw=pack(folder,self.p)
   with self.assertRaises(Exception):verify_plain(raw[:20])
+ def test_large_archive_wraps_only_the_data_key_and_restores(self):
+  with closing(sqlite3.connect(self.p/'experiment-budget.db')) as db:
+   db.execute('create table large_payload (payload blob)')
+   db.execute('insert into large_payload values (?)',(os.urandom(1_200_000),))
+   db.commit()
+  def host(action,data):
+   if action=='encrypt':
+    self.assertEqual(len(data),32)
+    return b'wrapped:'+data
+   self.assertTrue(data.startswith(b'wrapped:'))
+   return data[8:]
+  received=[]
+  def cloud(name,blob):
+   self.assertTrue(blob.startswith(BUDGET_ENVELOPE))
+   self.assertGreater(len(blob),1_048_576)
+   received.append(blob)
+   return bytes(blob)
+  with patch('research.adaptive_regular_backup.host_credential',side_effect=host):
+   result=run(self.p,self.p,transport=cloud)
+   self.assertEqual((result['attempts'],result['reserved_micro_usd']),(1,7806))
+   self.assertEqual(json.loads((self.p/'success.json').read_text()),result)
+   blob=received[0]
+   with self.assertRaises(InvalidTag):unseal(blob[:-1]+bytes([blob[-1]^1]))
+   with self.assertRaisesRegex(ValueError,'envelope'):unseal(BUDGET_ENVELOPE+b'\x00')
+ def test_legacy_archive_uses_host_decrypt(self):
+  with patch('research.adaptive_regular_backup.host_credential',return_value=b'original') as host:
+   self.assertEqual(unseal(b'legacy'),b'original')
+   host.assert_called_once_with('decrypt',b'legacy')
