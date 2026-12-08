@@ -115,7 +115,7 @@ def classify(score, event_side):
     return event_side if score > 0 else -event_side
 
 
-def run(asset_paths):
+def run(asset_paths, model_path=None):
     grouped = {}
     x, y = [], []
     for market, folders in asset_paths:
@@ -124,6 +124,9 @@ def run(asset_paths):
         x.extend(local_x)
         y.extend(local_y)
     model = make_model().fit(x, y)
+    if model_path is not None:
+        from .eth_direction_candidate import dump_model
+        dump_model(model, model_path)
     for asset in grouped.values():
         for w in asset['windows']:
             events = w['events']
@@ -147,10 +150,11 @@ def main():
     parser.add_argument('btc_data', type=Path, nargs=3, metavar='RECENT_OCT_TRAIN')
     parser.add_argument('eth_data', type=Path, nargs=3, metavar='RECENT_OCT_TRAIN')
     parser.add_argument('output', type=Path)
+    parser.add_argument('--model-output', type=Path)
     args = parser.parse_args()
     assets = ((Market('BTCUSDT', D('.10'), D(50)), args.btc_data),
               (Market('ETHUSDT', D('.01'), D(20)), args.eth_data))
-    args.output.write_text(json.dumps(run(assets), default=str, indent=2) + '\n')
+    args.output.write_text(json.dumps(run(assets, args.model_output), default=str, indent=2) + '\n')
 
 
 if __name__ == '__main__':

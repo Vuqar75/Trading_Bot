@@ -97,8 +97,11 @@ class Setup:
 
 
 def signals(minutes, *, tick=TICK):
-    bars = list(regroup(minutes, 15))
-    slow = {row[0] + FOUR_HOURS: row[4] for row in regroup(minutes, 240)}
+    yield from signals_on_bars(list(regroup(minutes, 15)), tick=tick)
+
+
+def signals_on_bars(bars, *, tick=TICK):
+    slow = {row[0] + FOUR_HOURS: row[4] for row in regroup(bars, 16)}
     pending = {}
     for i in range(96, len(bars)):
         t, _, high, low, close = bars[i]
@@ -141,9 +144,9 @@ def funding_payment(funding, side, qty, entry_ms, exit_ms):
     return payments
 
 
-def play(minutes, funding, confirmations, begin, end, stress):
+def play(minutes, funding, confirmations, begin, end, stress, *, tick=TICK, minimum=D(50)):
     balance = D(1000)
-    minimum, maximum = D(50), D(100)
+    maximum = D(100)
     impact = D('.0005') if stress else D('.0002')
     delay = (3 if stress else 1) * MINUTE
     initial = minutes[0][0]
@@ -164,16 +167,16 @@ def play(minutes, funding, confirmations, begin, end, stress):
             stats['window_end'] += 1
             continue
         first, last = (entry_ms - initial) // MINUTE, (deadline - initial) // MINUTE
-        entry_price = adverse(minutes[first][1], side, impact)
+        entry_price = adverse(minutes[first][1], side, impact, tick=tick)
         risk_distance = side * (entry_price - stop)
         if risk_distance <= 0:
             stats['geometry'] += 1
             continue
-        target = adverse(entry_price + side * setup.reward_risk * risk_distance, side, D(0))
+        target = adverse(entry_price + side * setup.reward_risk * risk_distance, side, D(0), tick=tick)
         if target <= 0:
             stats['geometry'] += 1
             continue
-        stop_fill = adverse(stop, -side, impact + D('.001'))
+        stop_fill = adverse(stop, -side, impact + D('.001'), tick=tick)
         risk = side * (entry_price - stop_fill) + (entry_price + stop_fill) * FEE + entry_price * D('.0021')
         qty = (min(maximum / entry_price, D(5) / risk) / STEP).to_integral_value(rounding=ROUND_FLOOR) * STEP
         if qty * entry_price < minimum:
@@ -192,7 +195,7 @@ def play(minutes, funding, confirmations, begin, end, stress):
             else:
                 continue
             break
-        exit_price = adverse(raw, -side, impact + (D('.001') if reason == 'SL' else 0))
+        exit_price = adverse(raw, -side, impact + (D('.001') if reason == 'SL' else 0), tick=tick)
         charges = qty * (entry_price + exit_price) * FEE
         gross = side * qty * (exit_price - entry_price)
         payments = funding_payment(funding, side, qty, entry_ms, exit_ms)

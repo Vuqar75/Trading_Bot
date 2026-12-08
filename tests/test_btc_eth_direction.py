@@ -2,7 +2,8 @@ import unittest
 from decimal import Decimal as D
 
 from research.btc_eth_direction import Market, classify, pair, policy_results
-from research.sweep_reversal_15m import MINUTE
+from research.btc_eth_direction_protected import plan_for_direction
+from research.sweep_reversal_15m import MINUTE, Setup
 
 
 class MatchedDirectionTest(unittest.TestCase):
@@ -29,3 +30,17 @@ class MatchedDirectionTest(unittest.TestCase):
     def test_signed_expected_return_routes_both_ways(self):
         self.assertEqual([classify(x, 1) for x in (-20.1, -20, 20, 20.1)], [-1, 0, 0, 1])
         self.assertEqual([classify(x, -1) for x in (-21, 0, 21)], [1, 0, -1])
+
+    def test_inverse_direction_reflects_stop_around_known_close(self):
+        setup = Setup(1, 0, D('2000.02'), D('1997.01'))
+        self.assertEqual(plan_for_direction(setup, 1, D('2000.03')), setup)
+        inverse = plan_for_direction(setup, -1, D('2000.03'))
+        self.assertEqual((inverse.side, inverse.stop), (-1, D('2003.05')))
+
+    def test_exported_tree_prediction_checks_shape_and_uses_threshold(self):
+        from research.eth_direction_candidate import predict
+        model = {'feature_count': 1, 'baseline': 5.0, 'trees': [[[0, 3.0, 1, 2], 2.0, -2.0]]}
+        self.assertEqual(predict(model, [3.0]), 7.0)
+        self.assertEqual(predict(model, [3.001]), 3.0)
+        with self.assertRaises(ValueError):
+            predict(model, [float('nan')])
