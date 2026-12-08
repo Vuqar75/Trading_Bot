@@ -1,0 +1,58 @@
+{
+  "nov.zip": {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1m/ETHUSDT-1m-2026-11.zip",
+    "sha256": "5eb887fc976aefa7bdffbe2696e31529287ec06e0cf73ea15472c10cac4ea075"
+  },
+  "nov.zip.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1m/ETHUSDT-1m-2026-11.zip.CHECKSUM",
+    "sha256": "12cf65641a25751777afa01b033e110e93b5e36b96f16fd1b60e304bc71872d1"
+  },
+  "funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1793491200000&endTime=1796702399999&limit=1000",
+    "sha256": "f1a2e2bca2431b54394008c9a9cdf2f7beb7d8c00fdbb5fbd3eb8bd5e4d62af9"
+  },
+  "1796083200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796083200000&endTime=1796143199999&limit=1000",
+    "sha256": "9c94e081cdbf83874572a0dd209ef66d8901b94d072766077330d797898d6473"
+  },
+  "1796143200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796143200000&endTime=1796203199999&limit=1000",
+    "sha256": "d63ce20dd85ff10f4331e03bf76eca41cec154732f3af0d96e331690971dabfe"
+  },
+  "1796203200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796203200000&endTime=1796263199999&limit=1000",
+    "sha256": "2f9be91e132b609cc06b25f6e2504c037b8dddc6316656c7c25d0dc44110be02"
+  },
+  "1796263200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796263200000&endTime=1796323199999&limit=1000",
+    "sha256": "7bf29d44ccff3c763edf8f58d1e97ce0361af8b20d16e14e33df7fb5b2c6ddb2"
+  },
+  "1796323200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796323200000&endTime=1796383199999&limit=1000",
+    "sha256": "dfdf73e3269521ae088452542634e397f6d9dfcb980d82255f8769ef7bd4a805"
+  },
+  "1796383200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796383200000&endTime=1796443199999&limit=1000",
+    "sha256": "a33e0462b5bb62281074ea2f6d814f5f752c2bc78b188c61614d24bb10b7aca6"
+  },
+  "1796443200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796443200000&endTime=1796503199999&limit=1000",
+    "sha256": "4123a9826dd0ce279c38bee4cca3a7cb5a025d8f88ac5d1a50484670e164288f"
+  },
+  "1796503200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796503200000&endTime=1796563199999&limit=1000",
+    "sha256": "209b982d388d09cf2818571a5fe94865e4ef48963fa2aa2c518a04254254d93f"
+  },
+  "1796563200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796563200000&endTime=1796623199999&limit=1000",
+    "sha256": "88a0278b867363067940ea5651b8d844e7f5edd4d54cf091364a05ae29920de4"
+  },
+  "1796623200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796623200000&endTime=1796683199999&limit=1000",
+    "sha256": "c3bb4d320ce7fff3ea966f40264e9178fbf5d04065a66259a900327b5ae774bb"
+  },
+  "1796683200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1m&startTime=1796683200000&endTime=1796702399999&limit=1000",
+    "sha256": "99016a8185cfc0027857653f6fc82457fa17a14184e1d22cff6b17a119be887f"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "oct.zip": {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1m/ETHUSDT-1m-2026-10.zip",
+    "sha256": "41cd347fd1ed1875a3ba78e245e377626dcd68528f742ba7a72694158967e26f"
+  },
+  "oct.zip.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1m/ETHUSDT-1m-2026-10.zip.CHECKSUM",
+    "sha256": "018efb07ea430f0b25d79572737d7c7c7da52ea8290f06d0ee7cdb740e099a14"
+  },
+  "oct-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1790812800000&endTime=1793491199999&limit=1000",
+    "sha256": "ecd60d9f2f6d3abd932e39d42e572b4f3374687315adca01ff4d2f533b71c9fe"
+  }
+}

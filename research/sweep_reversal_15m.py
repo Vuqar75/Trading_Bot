@@ -96,7 +96,7 @@ class Setup:
     reward_risk: D = D(2)
 
 
-def signals(minutes):
+def signals(minutes, *, tick=TICK):
     bars = list(regroup(minutes, 15))
     slow = {row[0] + FOUR_HOURS: row[4] for row in regroup(minutes, 240)}
     pending = {}
@@ -122,14 +122,23 @@ def signals(minutes):
         if low < prior_low and high > prior_high:
             continue
         if low < prior_low < close and a < b < c:
-            pending[1] = Setup(1, stamp, high, low - TICK)
+            pending[1] = Setup(1, stamp, high, low - tick)
         if high > prior_high > close and a > b > c:
-            pending[-1] = Setup(-1, stamp, low, high + TICK)
+            pending[-1] = Setup(-1, stamp, low, high + tick)
 
 
-def adverse(price, side, rate):
-    units = price * (1 + side * rate) / TICK
-    return units.to_integral_value(rounding=ROUND_CEILING if side == 1 else ROUND_FLOOR) * TICK
+def adverse(price, side, rate, *, tick=TICK):
+    units = price * (1 + side * rate) / tick
+    return units.to_integral_value(rounding=ROUND_CEILING if side == 1 else ROUND_FLOOR) * tick
+
+
+def funding_payment(funding, side, qty, entry_ms, exit_ms):
+    payments = D(0)
+    for when, rate, mark in funding:
+        if entry_ms <= when <= exit_ms:
+            amount = -side * qty * rate * mark
+            payments += min(amount, D(0)) if when in (entry_ms, exit_ms) else amount
+    return payments
 
 
 def play(minutes, funding, confirmations, begin, end, stress):
@@ -186,11 +195,7 @@ def play(minutes, funding, confirmations, begin, end, stress):
         exit_price = adverse(raw, -side, impact + (D('.001') if reason == 'SL' else 0))
         charges = qty * (entry_price + exit_price) * FEE
         gross = side * qty * (exit_price - entry_price)
-        payments = D(0)
-        for when, rate, mark in funding:
-            if entry_ms <= when <= exit_ms:
-                amount = -side * qty * rate * mark
-                payments += min(amount, D(0)) if when in (entry_ms, exit_ms) else amount
+        payments = funding_payment(funding, side, qty, entry_ms, exit_ms)
         net = gross - charges + payments
         balance += net
         free_at = exit_ms
