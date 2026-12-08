@@ -1,0 +1,14 @@
+{
+  "oct.zip": {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-10.zip",
+    "sha256": "da3ed73cd4316854f48567321752ddc53f976cc37c9ef1fa57c1230eb0e17fec"
+  },
+  "oct.checksum": {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-10.zip.CHECKSUM",
+    "sha256": "ad0a91b877ef70e71c58bb1c23f74c589d4bb8a13bd3243c270491b1c74f07f0"
+  },
+  "oct-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1790812800000&endTime=1793491199999&limit=1000",
+    "sha256": "d7701d4d478b84c6df2d1094975be05aae388a3e45a813407c970f8aafe975f1"
+  }
+}

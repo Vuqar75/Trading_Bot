@@ -30,18 +30,31 @@ def display(stamp):
     return datetime.fromtimestamp(stamp / 1000, BAKU).isoformat(timespec='minutes')
 
 
-def read_inputs(folder):
+def verify_sources(folder):
     sources = json.loads((folder / 'sources.json').read_text())
     for name, source in sources.items():
         if hashlib.sha256((folder / name).read_bytes()).hexdigest() != source['sha256']:
             raise ValueError(name)
-    with zipfile.ZipFile(folder / 'nov.zip') as archive:
+
+
+def archived_minutes(path):
+    with zipfile.ZipFile(path) as archive:
         if len(archive.namelist()) != 1:
             raise ValueError('archive_members')
         with io.TextIOWrapper(archive.open(archive.namelist()[0])) as stream:
-            rows = [r for r in csv.reader(stream) if r[0].isdigit()]
+            return [r for r in csv.reader(stream) if r[0].isdigit()]
+
+
+def read_inputs(folder, earlier=None):
+    verify_sources(folder)
+    rows = archived_minutes(folder / 'nov.zip')
     for path in sorted(folder.glob('[0-9]*.json')):
         rows.extend(json.loads(path.read_text()))
+    events = json.loads((folder / 'funding.json').read_text())
+    if earlier is not None:
+        verify_sources(earlier)
+        rows = archived_minutes(earlier / 'oct.zip') + rows
+        events = json.loads((earlier / 'oct-funding.json').read_text()) + events
     bars = []
     for row in rows:
         t = int(row[0])
@@ -54,7 +67,6 @@ def read_inputs(folder):
     if (len(bars) != (ms(WINDOWS[-1][1]) - bars[0][0]) // MINUTE
             or any(b[0] - a[0] != MINUTE for a, b in zip(bars, bars[1:]))):
         raise ValueError('minute_coverage')
-    events = json.loads((folder / 'funding.json').read_text())
     funding = [(item['fundingTime'], D(item['fundingRate']), D(item['markPrice'])) for item in events]
     expected = list(range(bars[0][0], bars[-1][0] + MINUTE, 8 * 60 * MINUTE))
     if len(funding) != len(expected) or any(not 0 <= row[0] - due <= 1000
