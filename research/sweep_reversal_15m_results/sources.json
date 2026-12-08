@@ -1,0 +1,58 @@
+{
+  "nov.zip": {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip",
+    "sha256": "601a5e0db52ffa41f6738fce8e43c55bf9f2f7dc27b23f2ecc30f49a106c2aba"
+  },
+  "nov.checksum": {
+    "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip.CHECKSUM",
+    "sha256": "fa3fbfc07c4f6fbdb77b60b64742a5df8bcc6db408347bd8a33cd52e53ff94bf"
+  },
+  "funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1793491200000&endTime=1796702399999&limit=1000",
+    "sha256": "0f6d1f10ace58aa83b359ea27e0e3a99a3660c29b0d9c22e426fc1d6aea7d0ac"
+  },
+  "1796083200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796083200000&endTime=1796143199999&limit=1000",
+    "sha256": "8507f22fe9b3578975d1caba857ab7787b1ac201787d7a10d83ca380b125d1e4"
+  },
+  "1796143200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796143200000&endTime=1796203199999&limit=1000",
+    "sha256": "4b2cb2129d7b6de61afa8d6fd693fcdf41a6640da3295f91b5c5c46edadf3bce"
+  },
+  "1796203200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796203200000&endTime=1796263199999&limit=1000",
+    "sha256": "3c6bb573fda434ae4dc6bcf8cef608f531ae72c9c3f5966eaff1df371fb5ecb0"
+  },
+  "1796263200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796263200000&endTime=1796323199999&limit=1000",
+    "sha256": "9f6366c7ee2249a74cffb51f14752392ac920774383784934ac60d90c362645f"
+  },
+  "1796323200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796323200000&endTime=1796383199999&limit=1000",
+    "sha256": "f37ab658ec1bd3961d6b3ee6b582df463b39b6eb5c8d17f461a26d394e3f5776"
+  },
+  "1796383200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796383200000&endTime=1796443199999&limit=1000",
+    "sha256": "f85ad6da5b1e6a9a9f967a4d4424f5d8d16fe6ca7dbbe570bc7e301d447787fd"
+  },
+  "1796443200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796443200000&endTime=1796503199999&limit=1000",
+    "sha256": "f23edc6b575c78b7a1de92453de60f50d72f21cb3826655d01a01b0d828114f3"
+  },
+  "1796503200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796503200000&endTime=1796563199999&limit=1000",
+    "sha256": "bd0db8336c44a316e9831c0927bd246787634601a5bfee15d2456ea0d85c1714"
+  },
+  "1796563200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796563200000&endTime=1796623199999&limit=1000",
+    "sha256": "27dfb974ba1bbeecd797a88d4b509da1731485f2f6bb76d97fbed0d0c7fc2d8d"
+  },
+  "1796623200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796623200000&endTime=1796683199999&limit=1000",
+    "sha256": "9f4dedbe24817c00990e9887bb8d848e976cd9cde66c90e5a8a2e11c4e0f14bc"
+  },
+  "1796683200000.json": {
+    "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1796683200000&endTime=1796702399999&limit=1000",
+    "sha256": "f26fa1970d795cf0a5170c9d91cf918ff77229213445cb2bfb601a0ca13c5e20"
+  }
+}
