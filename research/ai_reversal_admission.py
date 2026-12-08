@@ -5,9 +5,6 @@ from collections import Counter
 from decimal import Decimal as D
 from pathlib import Path
 
-from sklearn import __version__ as sklearn_version
-from sklearn.ensemble import HistGradientBoostingRegressor
-
 from .sweep_reversal_15m import BAR, MINUTE, WINDOWS, display, ms, play, read_inputs, regroup, signals
 from .sweep_reversal_retest import OCTOBER
 
@@ -58,12 +55,16 @@ def training_examples(minutes, funding, all_signals, features_by_time):
 
 
 def make_model():
+    from sklearn.ensemble import HistGradientBoostingRegressor
+
     return HistGradientBoostingRegressor(
         loss='squared_error', max_iter=80, learning_rate=.05, max_leaf_nodes=5,
         min_samples_leaf=30, l2_regularization=10, early_stopping=False, random_state=0,
     )
 
 def compare(minutes, funding):
+    from sklearn import __version__ as sklearn_version
+
     all_signals = list(signals(minutes))
     closed = list(regroup(minutes, 15))
     train, labels, sides = training_examples(minutes, funding, all_signals, closed)

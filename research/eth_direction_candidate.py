@@ -39,7 +39,7 @@ def predict(model, inputs):
     return value
 
 
-def infer(raw, as_of_ms, model):
+def infer(raw, as_of_ms, model, *, entry_delay_ms=MINUTE):
     rows = [(int(r[0]), *map(D, r[1:5])) for r in raw if int(r[0]) + BAR <= as_of_ms]
     if (len(rows) < 641 or rows[0][0] % FOUR_HOURS
             or any(b[0] - a[0] != BAR for a, b in zip(rows, rows[1:]))
@@ -47,7 +47,7 @@ def infer(raw, as_of_ms, model):
                    for row in rows)):
         raise ValueError('insufficient_or_invalid_closed_klines')
     close_ms = rows[-1][0] + BAR
-    if not 0 <= as_of_ms - close_ms < MINUTE:
+    if not 0 <= as_of_ms - close_ms < entry_delay_ms:
         return {'decision': 'WAIT', 'reason': 'entry_window_passed'}
     setup = next((s for t, s in signals_on_bars(rows, tick=D('.01')) if t == close_ms), None)
     if setup is None:
@@ -58,7 +58,7 @@ def infer(raw, as_of_ms, model):
     if direction:
         planned = plan_for_direction(setup, direction, rows[-1][4])
         result.update(stop=str(planned.stop), target_r='2', hold_ms=FOUR_HOURS,
-                      entry_not_before_ms=close_ms + MINUTE, max_notional='100', max_risk='5')
+                      entry_not_before_ms=close_ms + entry_delay_ms, max_notional='100', max_risk='5')
     return result
 
 

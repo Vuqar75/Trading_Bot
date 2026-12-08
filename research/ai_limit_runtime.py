@@ -490,7 +490,7 @@ class Poller:
                         for event in events:
                             if not 0<=b.clock()-event['event_ms']<=5000:
                                 b.hold_unconfirmed_backlog(symbol,detail='processing_lag');gap=True;break
-                            b.market('trade',event)
+                            b.apply_trade(event,active)
                     processed=time.monotonic_ns()
                     last_event=events[-1]['event_ms'] if events else b.get('trade_confirmed_ms:'+symbol)
                     healthy=not gap and last_event is not None and 0<=b.clock()-last_event<=5000

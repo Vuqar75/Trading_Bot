@@ -1,0 +1,39 @@
+[Unit]
+Description=Isolated ETHUSDT 15m research paper pilot
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=/opt/tradingbot-eth-paper/research/btc_eth_direction_results/model.json
+
+[Service]
+Type=simple
+Group=ethpaper
+User=ethpaper
+WorkingDirectory=/opt/tradingbot-eth-paper
+Environment=PYTHONPATH=/opt/tradingbot-eth-paper
+Environment=TZ=UTC
+UnsetEnvironment=OPENAI_API_KEY TRADING_BOT_AI CREDENTIALS_DIRECTORY
+StateDirectory=tradingbot-eth-paper
+StateDirectoryMode=0700
+ExecStart=/usr/bin/python3 -B -m research.eth_paper_pilot --state /var/lib/tradingbot-eth-paper --model /opt/tradingbot-eth-paper/research/btc_eth_direction_results/model.json --enable-paper
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+IPAddressDeny=169.254.169.254
+InaccessiblePaths=-/var/lib/tradingbot -/var/lib/ai-bracket-study -/var/lib/tradingbot-ai-executor -/etc/credstore.encrypted -/var/lib/donchian-observer -/var/lib/adaptive-shadow
+MemoryMax=128M
+Nice=10
+CPUWeight=20
+TasksMax=16
+
+[Install]
+WantedBy=multi-user.target

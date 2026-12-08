@@ -163,12 +163,25 @@ class Book:
             if self.balance('free')<dec(p['reserve']):raise ValueError('insufficient_paper_cash')
             p['provenance']=provenance
             self.set('analyst_last',{'status':'PLAN','symbol':p['symbol'],'thesis':decision['thesis'],'as_of_ms':now,'provenance':provenance})
-            s={'status':'WORKING','armed_ms':now,'remaining':p['quantity'],'open_qty':'0','reserved':p['reserve'],
-                'buffer':'0','gross':'0','fees':'0','funding':'0','opened_ms':None,'last_fill_ms':None,'close_reason':None}
-            self.db.execute('INSERT INTO bracket_plans VALUES(?,?,?)',(ident,canonical(p),canonical(s)))
-            self.post(ident+':reserve','LIMIT_RESERVE',{'plan_id':ident},[('free',-dec(p['reserve'])),('reserved',dec(p['reserve']))],now)
-            self.set('quote:'+p['symbol'],current);self.set('filters:'+p['symbol'],snapshot['filters']);self.message(ident,{'status':'WORKING','plan_id':ident,'symbol':p['symbol']})
-            return dict(s)
+            return self._reserve_plan(p, now, current)
+
+    def _reserve_plan(self,p,now,current):
+        ident=p['plan_id'];snapshot=p['snapshot']
+        s={'status':'WORKING','armed_ms':now,'remaining':p['quantity'],'open_qty':'0','reserved':p['reserve'],
+            'buffer':'0','gross':'0','fees':'0','funding':'0','opened_ms':None,'last_fill_ms':None,'close_reason':None}
+        self.db.execute('INSERT INTO bracket_plans VALUES(?,?,?)',(ident,canonical(p),canonical(s)))
+        self.post(ident+':reserve','LIMIT_RESERVE',{'plan_id':ident},[('free',-dec(p['reserve'])),('reserved',dec(p['reserve']))],now)
+        self.set('quote:'+p['symbol'],current);self.set('filters:'+p['symbol'],snapshot['filters']);self.message(ident,{'status':'WORKING','plan_id':ident,'symbol':p['symbol']})
+        return s
+
+    def exit_slippage(self,p,reason):
+        return dec(p['stop_slippage'])
+
+    def retain_market_input(self,kind):
+        return True
+
+    def apply_trade(self,event,active):
+        self.market('trade',event)
 
     def cancel_entry(self,p,s,reason,now,*,detail=None):
         value=dec(s['reserved'])
@@ -306,7 +319,7 @@ class Book:
         available=max(Decimal(0),dec(book[sidekey+'_qty'])-dec(consumed));step=dec(p['snapshot']['filters']['step_size'])
         qty=(min(dec(s['open_qty']),available)/step).to_integral_value(rounding=ROUND_DOWN)*step
         if qty<=0:return
-        price=dec(book[sidekey])*(1-side*dec(p['stop_slippage']))
+        price=dec(book[sidekey])*(1-side*self.exit_slippage(p,s['close_reason']))
         key='market:'+p['plan_id']+':'+book['id']+':'+s['open_qty']
         s['last_protective_execution']={'reason':s['close_reason'],'quantity':text(qty),'price':text(price),
                                         **self.protection_evidence(p,s,now,book,True,'execution')}
@@ -410,7 +423,8 @@ class Book:
             # Once a plan exists every relevant tick is durably recorded before
             # any execution/protection, preserving revision and replay checks.
             if not active or active[0]['symbol']!=symbol:return {'status':'recorded'}
-            self.db.execute('INSERT INTO bracket_inputs VALUES(?,?,?)',(key,fingerprint,canonical(event)))
+            if self.retain_market_input(kind):
+                self.db.execute('INSERT INTO bracket_inputs VALUES(?,?,?)',(key,fingerprint,canonical(event)))
             p,s=active
             if now>=p['expires_ms'] or self.get('paused') or self.get('blocked'):self.cancel_entry(p,s,'EXPIRED_OR_PAUSED',now)
             # Protection has priority over discretionary TP and new entry.

@@ -6,8 +6,6 @@ from dataclasses import dataclass
 from decimal import Decimal as D, ROUND_FLOOR
 from pathlib import Path
 
-from sklearn import __version__ as sklearn_version
-
 from .ai_reversal_admission import CUTOFF, FEATURE_NAMES, START, features, make_model
 from .sweep_reversal_15m import (
     FEE, FOUR_HOURS, MINUTE, adverse, display, funding_payment, ms, read_inputs, regroup, signals,
@@ -116,6 +114,8 @@ def classify(score, event_side):
 
 
 def run(asset_paths, model_path=None):
+    from sklearn import __version__ as sklearn_version
+
     grouped = {}
     x, y = [], []
     for market, folders in asset_paths:
