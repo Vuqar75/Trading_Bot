@@ -9,6 +9,7 @@ from collections import Counter
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal as D, ROUND_CEILING, ROUND_FLOOR
+from itertools import chain
 from pathlib import Path
 
 MINUTE = 60000
@@ -42,19 +43,23 @@ def archived_minutes(path):
         if len(archive.namelist()) != 1:
             raise ValueError('archive_members')
         with io.TextIOWrapper(archive.open(archive.namelist()[0])) as stream:
-            return [r for r in csv.reader(stream) if r[0].isdigit()]
+            yield from (r for r in csv.reader(stream) if r[0].isdigit())
 
 
-def read_inputs(folder, earlier=None):
+def read_inputs(folder, earlier=None, training=None):
     verify_sources(folder)
-    rows = archived_minutes(folder / 'nov.zip')
-    for path in sorted(folder.glob('[0-9]*.json')):
-        rows.extend(json.loads(path.read_text()))
+    rows = chain(archived_minutes(folder / 'nov.zip'),
+                 chain.from_iterable(json.loads(path.read_text()) for path in sorted(folder.glob('[0-9]*.json'))))
     events = json.loads((folder / 'funding.json').read_text())
     if earlier is not None:
         verify_sources(earlier)
-        rows = archived_minutes(earlier / 'oct.zip') + rows
+        rows = chain(archived_minutes(earlier / 'oct.zip'), rows)
         events = json.loads((earlier / 'oct-funding.json').read_text()) + events
+    if training is not None:
+        verify_sources(training)
+        history = chain.from_iterable(archived_minutes(path) for path in sorted(training.glob('*.zip')))
+        rows = chain(history, rows)
+        events = json.loads((training / 'training-funding.json').read_text()) + events
     bars = []
     for row in rows:
         t = int(row[0])
