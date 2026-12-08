@@ -93,6 +93,7 @@ class Setup:
     stamp: int
     trigger: D
     stop: D
+    reward_risk: D = D(2)
 
 
 def signals(minutes):
@@ -159,7 +160,7 @@ def play(minutes, funding, confirmations, begin, end, stress):
         if risk_distance <= 0:
             stats['geometry'] += 1
             continue
-        target = entry_price + side * 2 * risk_distance
+        target = adverse(entry_price + side * setup.reward_risk * risk_distance, side, D(0))
         if target <= 0:
             stats['geometry'] += 1
             continue

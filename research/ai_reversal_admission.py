@@ -57,14 +57,17 @@ def training_examples(minutes, funding, all_signals, features_by_time):
     return inputs, labels, dict(sides)
 
 
+def make_model():
+    return HistGradientBoostingRegressor(
+        loss='squared_error', max_iter=80, learning_rate=.05, max_leaf_nodes=5,
+        min_samples_leaf=30, l2_regularization=10, early_stopping=False, random_state=0,
+    )
+
 def compare(minutes, funding):
     all_signals = list(signals(minutes))
     closed = list(regroup(minutes, 15))
     train, labels, sides = training_examples(minutes, funding, all_signals, closed)
-    model = HistGradientBoostingRegressor(
-        loss='squared_error', max_iter=80, learning_rate=.05, max_leaf_nodes=5,
-        min_samples_leaf=30, l2_regularization=10, early_stopping=False, random_state=0,
-    ).fit(train, labels)
+    model = make_model().fit(train, labels)
     outputs = []
     for a, b in (OCTOBER, *WINDOWS):
         start, end = ms(a), ms(b)
