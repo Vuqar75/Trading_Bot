@@ -1,0 +1,4672 @@
+{
+  "packet_sha256": "ac63a01e804948bf733a3c6028ac568b9bf3c9fa40aaacb2cf3f3abb187a477b",
+  "decisions_sha256": "caf7a7dea17b07cb68351cac4450ad2772a0bff5e6debc3b73349d0ed412cb0d",
+  "results": [
+    {
+      "id": "S01",
+      "day": "2026-04-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1775066549000000,
+      "trend": -1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066549000000,
+              "side": -1,
+              "entry_us": 1775066549516704,
+              "exit_us": 1775066670060575,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68017.2,
+              "exit": 67992.3,
+              "mid_gross": 0.03189999999999418,
+              "spread_and_impact": 0.007000000000000003,
+              "fee": 0.06800475,
+              "net": -0.043104750000005826
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066549000000,
+              "side": 1,
+              "entry_us": 1775066549516704,
+              "exit_us": 1775066670060575,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68024.3,
+              "exit": 67985.4,
+              "mid_gross": -0.03189999999999418,
+              "spread_and_impact": 0.00700000000001455,
+              "fee": 0.06800485,
+              "net": -0.10690485000000874
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066549000000,
+              "side": -1,
+              "entry_us": 1775066550506237,
+              "exit_us": 1775066672040595,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68015.2,
+              "exit": 68023.8,
+              "mid_gross": 0.01889999999999418,
+              "spread_and_impact": 0.0275,
+              "fee": 0.06801950000000001,
+              "net": -0.07661950000000584
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066549000000,
+              "side": 1,
+              "entry_us": 1775066550506237,
+              "exit_us": 1775066672040595,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68042.7,
+              "exit": 67996.3,
+              "mid_gross": -0.01889999999999418,
+              "spread_and_impact": 0.027500000000000004,
+              "fee": 0.06801950000000001,
+              "net": -0.11441949999999419
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S26",
+      "day": "2026-04-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1775047046000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775047046000000,
+              "side": 1,
+              "entry_us": 1775047046522370,
+              "exit_us": 1775047167058069,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68345.0,
+              "exit": 68261.5,
+              "mid_gross": -0.07639999999999418,
+              "spread_and_impact": 0.007100000000005824,
+              "fee": 0.06830325000000001,
+              "net": -0.15180325
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775047046000000,
+              "side": -1,
+              "entry_us": 1775047046522370,
+              "exit_us": 1775047167058069,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68337.9,
+              "exit": 68268.6,
+              "mid_gross": 0.07639999999999418,
+              "spread_and_impact": 0.007100000000005824,
+              "fee": 0.06830325000000001,
+              "net": 0.0009967499999883472
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775047046000000,
+              "side": 1,
+              "entry_us": 1775047047510293,
+              "exit_us": 1775047169035128,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68355.2,
+              "exit": 68259.4,
+              "mid_gross": -0.06830000000000291,
+              "spread_and_impact": 0.027499999999999997,
+              "fee": 0.06830729999999999,
+              "net": -0.1641073000000029
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775047046000000,
+              "side": -1,
+              "entry_us": 1775047047510293,
+              "exit_us": 1775047169035128,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68327.7,
+              "exit": 68286.9,
+              "mid_gross": 0.06830000000000291,
+              "spread_and_impact": 0.027500000000000004,
+              "fee": 0.06830729999999999,
+              "net": -0.027507299999997077
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S31",
+      "day": "2026-04-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1775004660000000,
+      "trend": 1,
+      "decision": "LONG",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004660000000,
+              "side": 1,
+              "entry_us": 1775004660528007,
+              "exit_us": 1775004781036207,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68223.6,
+              "exit": 68225.2,
+              "mid_gross": 0.00869999999999709,
+              "spread_and_impact": 0.007100000000005821,
+              "fee": 0.06822439999999999,
+              "net": -0.06662440000000872
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004660000000,
+              "side": 1,
+              "entry_us": 1775004660528007,
+              "exit_us": 1775004781036207,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68223.6,
+              "exit": 68225.2,
+              "mid_gross": 0.00869999999999709,
+              "spread_and_impact": 0.007100000000005821,
+              "fee": 0.06822439999999999,
+              "net": -0.06662440000000872
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004660000000,
+              "side": -1,
+              "entry_us": 1775004660528007,
+              "exit_us": 1775004781036207,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68216.5,
+              "exit": 68232.3,
+              "mid_gross": -0.00869999999999709,
+              "spread_and_impact": 0.007100000000005822,
+              "fee": 0.06822439999999999,
+              "net": -0.0840244000000029
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004660000000,
+              "side": 1,
+              "entry_us": 1775004661515272,
+              "exit_us": 1775004783018379,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68228.0,
+              "exit": 68195.2,
+              "mid_gross": -0.005300000000002911,
+              "spread_and_impact": 0.0275,
+              "fee": 0.06821160000000001,
+              "net": -0.10101160000000292
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004660000000,
+              "side": 1,
+              "entry_us": 1775004661515272,
+              "exit_us": 1775004783018379,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68228.0,
+              "exit": 68195.2,
+              "mid_gross": -0.005300000000002911,
+              "spread_and_impact": 0.0275,
+              "fee": 0.06821160000000001,
+              "net": -0.10101160000000292
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004660000000,
+              "side": -1,
+              "entry_us": 1775004661515272,
+              "exit_us": 1775004783018379,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68200.5,
+              "exit": 68222.7,
+              "mid_gross": 0.005300000000002911,
+              "spread_and_impact": 0.0275,
+              "fee": 0.06821160000000001,
+              "net": -0.0904115999999971
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "day": "2026-04-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1775024401000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775024401000000,
+              "side": 1,
+              "entry_us": 1775024401510345,
+              "exit_us": 1775024522051317,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68767.8,
+              "exit": 68748.4,
+              "mid_gross": -0.012300000000002911,
+              "spread_and_impact": 0.007100000000005822,
+              "fee": 0.06875810000000002,
+              "net": -0.08815810000000875
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775024401000000,
+              "side": -1,
+              "entry_us": 1775024401510345,
+              "exit_us": 1775024522051317,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68760.7,
+              "exit": 68755.5,
+              "mid_gross": 0.012300000000002911,
+              "spread_and_impact": 0.007100000000005821,
+              "fee": 0.06875810000000002,
+              "net": -0.06355810000000292
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775024401000000,
+              "side": 1,
+              "entry_us": 1775024402550850,
+              "exit_us": 1775024524078481,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68770.9,
+              "exit": 68746.4,
+              "mid_gross": 0.0031999999999970897,
+              "spread_and_impact": 0.02769999999999709,
+              "fee": 0.06875864999999999,
+              "net": -0.09325865
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775024401000000,
+              "side": -1,
+              "entry_us": 1775024402550850,
+              "exit_us": 1775024524078481,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 68743.2,
+              "exit": 68774.1,
+              "mid_gross": -0.0031999999999970897,
+              "spread_and_impact": 0.027700000000011642,
+              "fee": 0.06875864999999999,
+              "net": -0.09965865000000873
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "day": "2026-05-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1777637673000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637673000000,
+              "side": 1,
+              "entry_us": 1777637673535757,
+              "exit_us": 1777637794071034,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77624.2,
+              "exit": 77575.0,
+              "mid_gross": -0.04130000000000291,
+              "spread_and_impact": 0.007899999999994183,
+              "fee": 0.0775996,
+              "net": -0.1267995999999971
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637673000000,
+              "side": -1,
+              "entry_us": 1777637673535757,
+              "exit_us": 1777637794071034,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77616.3,
+              "exit": 77582.9,
+              "mid_gross": 0.04130000000000291,
+              "spread_and_impact": 0.007899999999994176,
+              "fee": 0.0775996,
+              "net": -0.04419959999999127
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637673000000,
+              "side": 1,
+              "entry_us": 1777637674524203,
+              "exit_us": 1777637796046954,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77651.4,
+              "exit": 77560.7,
+              "mid_gross": -0.05939999999999418,
+              "spread_and_impact": 0.03130000000000291,
+              "fee": 0.07760605,
+              "net": -0.1683060499999971
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637673000000,
+              "side": -1,
+              "entry_us": 1777637674524203,
+              "exit_us": 1777637796046954,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77620.1,
+              "exit": 77592.0,
+              "mid_gross": 0.05939999999999418,
+              "spread_and_impact": 0.03129999999998836,
+              "fee": 0.07760605000000001,
+              "net": -0.04950604999999419
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "day": "2026-05-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1777605433000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777605433000000,
+              "side": 1,
+              "entry_us": 1777605433503895,
+              "exit_us": 1777605554040266,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76841.7,
+              "exit": 76890.6,
+              "mid_gross": 0.05680000000000291,
+              "spread_and_impact": 0.007899999999994176,
+              "fee": 0.07686615,
+              "net": -0.02796614999999126
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777605433000000,
+              "side": -1,
+              "entry_us": 1777605433503895,
+              "exit_us": 1777605554040266,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76833.8,
+              "exit": 76898.5,
+              "mid_gross": -0.05680000000000291,
+              "spread_and_impact": 0.007899999999994183,
+              "fee": 0.07686615,
+              "net": -0.1415661499999971
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777605433000000,
+              "side": 1,
+              "entry_us": 1777605434544274,
+              "exit_us": 1777605556068281,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76832.7,
+              "exit": 76881.0,
+              "mid_gross": 0.07919999999999709,
+              "spread_and_impact": 0.030899999999994182,
+              "fee": 0.07685685,
+              "net": -0.028556849999997094
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777605433000000,
+              "side": -1,
+              "entry_us": 1777605434544274,
+              "exit_us": 1777605556068281,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76801.8,
+              "exit": 76911.9,
+              "mid_gross": -0.07919999999999709,
+              "spread_and_impact": 0.030899999999994182,
+              "fee": 0.07685685,
+              "net": -0.1869568499999913
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S29",
+      "day": "2026-05-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1777668743000000,
+      "trend": -1,
+      "decision": "SHORT",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777668743000000,
+              "side": -1,
+              "entry_us": 1777668743531592,
+              "exit_us": 1777668864068039,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77818.1,
+              "exit": 77804.0,
+              "mid_gross": 0.022,
+              "spread_and_impact": 0.007899999999994177,
+              "fee": 0.07781105,
+              "net": -0.06371104999999419
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777668743000000,
+              "side": -1,
+              "entry_us": 1777668743531592,
+              "exit_us": 1777668864068039,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77818.1,
+              "exit": 77804.0,
+              "mid_gross": 0.022,
+              "spread_and_impact": 0.007899999999994177,
+              "fee": 0.07781105,
+              "net": -0.06371104999999419
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777668743000000,
+              "side": 1,
+              "entry_us": 1777668743531592,
+              "exit_us": 1777668864068039,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77826.0,
+              "exit": 77796.1,
+              "mid_gross": -0.022,
+              "spread_and_impact": 0.007899999999994183,
+              "fee": 0.07781105,
+              "net": -0.10771104999999419
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777668743000000,
+              "side": -1,
+              "entry_us": 1777668744520008,
+              "exit_us": 1777668866042905,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77821.3,
+              "exit": 77815.7,
+              "mid_gross": 0.03689999999999418,
+              "spread_and_impact": 0.03129999999998836,
+              "fee": 0.0778185,
+              "net": -0.07221849999999418
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777668743000000,
+              "side": -1,
+              "entry_us": 1777668744520008,
+              "exit_us": 1777668866042905,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77821.3,
+              "exit": 77815.7,
+              "mid_gross": 0.03689999999999418,
+              "spread_and_impact": 0.03129999999998836,
+              "fee": 0.0778185,
+              "net": -0.07221849999999418
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777668743000000,
+              "side": 1,
+              "entry_us": 1777668744520008,
+              "exit_us": 1777668866042905,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 77852.6,
+              "exit": 77784.4,
+              "mid_gross": -0.03689999999999418,
+              "spread_and_impact": 0.03130000000001746,
+              "fee": 0.0778185,
+              "net": -0.14601850000001165
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S32",
+      "day": "2026-05-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1777618237000000,
+      "trend": -1,
+      "decision": "SHORT",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618237000000,
+              "side": -1,
+              "entry_us": 1777618237535140,
+              "exit_us": 1777618358071529,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76837.7,
+              "exit": 76899.9,
+              "mid_gross": -0.054299999999995636,
+              "spread_and_impact": 0.007900000000001454,
+              "fee": 0.0768688,
+              "net": -0.1390687999999971
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618237000000,
+              "side": -1,
+              "entry_us": 1777618237535140,
+              "exit_us": 1777618358071529,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76837.7,
+              "exit": 76899.9,
+              "mid_gross": -0.054299999999995636,
+              "spread_and_impact": 0.007900000000001454,
+              "fee": 0.0768688,
+              "net": -0.1390687999999971
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618237000000,
+              "side": 1,
+              "entry_us": 1777618237535140,
+              "exit_us": 1777618358071529,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76845.6,
+              "exit": 76892.0,
+              "mid_gross": 0.054299999999995636,
+              "spread_and_impact": 0.007900000000001454,
+              "fee": 0.07686880000000001,
+              "net": -0.030468800000005833
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618237000000,
+              "side": -1,
+              "entry_us": 1777618238522753,
+              "exit_us": 1777618360046783,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76834.9,
+              "exit": 76919.9,
+              "mid_gross": -0.054099999999998545,
+              "spread_and_impact": 0.03090000000000146,
+              "fee": 0.0768774,
+              "net": -0.1618774
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618237000000,
+              "side": -1,
+              "entry_us": 1777618238522753,
+              "exit_us": 1777618360046783,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76834.9,
+              "exit": 76919.9,
+              "mid_gross": -0.054099999999998545,
+              "spread_and_impact": 0.03090000000000146,
+              "fee": 0.0768774,
+              "net": -0.1618774
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618237000000,
+              "side": 1,
+              "entry_us": 1777618238522753,
+              "exit_us": 1777618360046783,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 76865.8,
+              "exit": 76889.0,
+              "mid_gross": 0.054099999999998545,
+              "spread_and_impact": 0.030900000000001454,
+              "fee": 0.0768774,
+              "net": -0.05367740000000291
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "day": "2026-06-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1780315200000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315200000000,
+              "side": 1,
+              "entry_us": 1780315200515479,
+              "exit_us": 1780315264021420,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.001,
+              "entry": 72482.9,
+              "exit": 72317.1,
+              "mid_gross": -0.15824999999999273,
+              "spread_and_impact": 0.0075499999999956435,
+              "fee": 0.0724,
+              "net": -0.23819999999998837
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315200000000,
+              "side": -1,
+              "entry_us": 1780315200515479,
+              "exit_us": 1780315321023273,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 72475.3,
+              "exit": 72320.9,
+              "mid_gross": 0.16195000000000437,
+              "spread_and_impact": 0.0075499999999956435,
+              "fee": 0.07239810000000002,
+              "net": 0.0820019000000087
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315200000000,
+              "side": 1,
+              "entry_us": 1780315201502728,
+              "exit_us": 1780315260864316,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.001,
+              "entry": 72524.7,
+              "exit": 72309.9,
+              "mid_gross": -0.18560000000000582,
+              "spread_and_impact": 0.02919999999999709,
+              "fee": 0.07241729999999999,
+              "net": -0.2872173000000029
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315200000000,
+              "side": -1,
+              "entry_us": 1780315201502728,
+              "exit_us": 1780315323003208,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 72495.4,
+              "exit": 72339.1,
+              "mid_gross": 0.1855,
+              "spread_and_impact": 0.029200000000011633,
+              "fee": 0.07241725,
+              "net": 0.08388274999998836
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "day": "2026-06-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1780348165000000,
+      "trend": -1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780348165000000,
+              "side": -1,
+              "entry_us": 1780348165517503,
+              "exit_us": 1780348286039273,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 71130.4,
+              "exit": 71165.6,
+              "mid_gross": -0.02789999999999418,
+              "spread_and_impact": 0.007300000000017466,
+              "fee": 0.071148,
+              "net": -0.10634800000001166
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780348165000000,
+              "side": 1,
+              "entry_us": 1780348165517503,
+              "exit_us": 1780348286039273,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 71137.7,
+              "exit": 71158.3,
+              "mid_gross": 0.02789999999999418,
+              "spread_and_impact": 0.0072999999999883575,
+              "fee": 0.071148,
+              "net": -0.05054799999999418
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780348165000000,
+              "side": -1,
+              "entry_us": 1780348166511345,
+              "exit_us": 1780348288033269,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 71127.5,
+              "exit": 71176.3,
+              "mid_gross": -0.020099999999998546,
+              "spread_and_impact": 0.028700000000004364,
+              "fee": 0.0711519,
+              "net": -0.11995190000000291
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780348165000000,
+              "side": 1,
+              "entry_us": 1780348166511345,
+              "exit_us": 1780348288033269,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 71156.2,
+              "exit": 71147.6,
+              "mid_gross": 0.020099999999998546,
+              "spread_and_impact": 0.028699999999989817,
+              "fee": 0.0711519,
+              "net": -0.07975189999999127
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "day": "2026-06-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1780273808000000,
+      "trend": 1,
+      "decision": "LONG",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780273808000000,
+              "side": 1,
+              "entry_us": 1780273808504371,
+              "exit_us": 1780273908398391,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.001,
+              "entry": 74026.5,
+              "exit": 73836.3,
+              "mid_gross": -0.18259999999999854,
+              "spread_and_impact": 0.007599999999998552,
+              "fee": 0.0739314,
+              "net": -0.2641313999999971
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780273808000000,
+              "side": 1,
+              "entry_us": 1780273808504371,
+              "exit_us": 1780273908398391,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.001,
+              "entry": 74026.5,
+              "exit": 73836.3,
+              "mid_gross": -0.18259999999999854,
+              "spread_and_impact": 0.007599999999998552,
+              "fee": 0.0739314,
+              "net": -0.2641313999999971
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780273808000000,
+              "side": -1,
+              "entry_us": 1780273808504371,
+              "exit_us": 1780273929080396,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 74018.8,
+              "exit": 73852.2,
+              "mid_gross": 0.17420000000000438,
+              "spread_and_impact": 0.007599999999998552,
+              "fee": 0.0739355,
+              "net": 0.09266450000000583
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780273808000000,
+              "side": 1,
+              "entry_us": 1780273809523333,
+              "exit_us": 1780273905100259,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.001,
+              "entry": 74048.7,
+              "exit": 73840.5,
+              "mid_gross": -0.17839999999999417,
+              "spread_and_impact": 0.029800000000002907,
+              "fee": 0.07394460000000001,
+              "net": -0.2821445999999971
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780273808000000,
+              "side": 1,
+              "entry_us": 1780273809523333,
+              "exit_us": 1780273905100259,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.001,
+              "entry": 74048.7,
+              "exit": 73840.5,
+              "mid_gross": -0.17839999999999417,
+              "spread_and_impact": 0.029800000000002907,
+              "fee": 0.07394460000000001,
+              "net": -0.2821445999999971
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780273808000000,
+              "side": -1,
+              "entry_us": 1780273809523333,
+              "exit_us": 1780273931042102,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 74018.8,
+              "exit": 73863.3,
+              "mid_gross": 0.1853000000000029,
+              "spread_and_impact": 0.029800000000002907,
+              "fee": 0.07394105000000001,
+              "net": 0.08155894999999999
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "day": "2026-06-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1780296353000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780296353000000,
+              "side": 1,
+              "entry_us": 1780296353513190,
+              "exit_us": 1780296474019600,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 73030.0,
+              "exit": 72956.6,
+              "mid_gross": -0.06589999999999419,
+              "spread_and_impact": 0.007499999999999993,
+              "fee": 0.07299330000000001,
+              "net": -0.14639329999999418
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780296353000000,
+              "side": -1,
+              "entry_us": 1780296353513190,
+              "exit_us": 1780296474019600,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 73022.5,
+              "exit": 72964.1,
+              "mid_gross": 0.06589999999999419,
+              "spread_and_impact": 0.007500000000000007,
+              "fee": 0.07299330000000001,
+              "net": -0.014593300000005832
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780296353000000,
+              "side": 1,
+              "entry_us": 1780296354525287,
+              "exit_us": 1780296476033584,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 73041.0,
+              "exit": 72957.5,
+              "mid_gross": -0.054100000000005824,
+              "spread_and_impact": 0.02939999999999418,
+              "fee": 0.07299925,
+              "net": -0.15649925
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780296353000000,
+              "side": -1,
+              "entry_us": 1780296354525287,
+              "exit_us": 1780296476033584,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.001,
+              "entry": 73011.5,
+              "exit": 72986.8,
+              "mid_gross": 0.054100000000005824,
+              "spread_and_impact": 0.029400000000008735,
+              "fee": 0.07299915,
+              "net": -0.04829915000000291
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "day": "2026-06-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1780272266000000,
+      "trend": 1,
+      "decision": "LONG",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272266000000,
+              "side": 1,
+              "entry_us": 1780272266505854,
+              "exit_us": 1780272336162201,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.049,
+              "entry": 2014.01,
+              "exit": 2008.7,
+              "mid_gross": -0.24892000000000203,
+              "spread_and_impact": 0.011269999999995284,
+              "fee": 0.098556395,
+              "net": -0.35874639499999733
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272266000000,
+              "side": 1,
+              "entry_us": 1780272266505854,
+              "exit_us": 1780272336162201,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.049,
+              "entry": 2014.01,
+              "exit": 2008.7,
+              "mid_gross": -0.24892000000000203,
+              "spread_and_impact": 0.011269999999995284,
+              "fee": 0.098556395,
+              "net": -0.35874639499999733
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272266000000,
+              "side": -1,
+              "entry_us": 1780272266505854,
+              "exit_us": 1780272387019953,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.049,
+              "entry": 2013.78,
+              "exit": 2011.89,
+              "mid_gross": 0.10388000000000022,
+              "spread_and_impact": 0.011270000000006455,
+              "fee": 0.09862891500000001,
+              "net": -0.006018915000006245
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272266000000,
+              "side": 1,
+              "entry_us": 1780272267519936,
+              "exit_us": 1780272325125796,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.049,
+              "entry": 2014.31,
+              "exit": 2008.79,
+              "mid_gross": -0.22981000000000826,
+              "spread_and_impact": 0.04066999999999085,
+              "fee": 0.09856595,
+              "net": -0.3690459499999991
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272266000000,
+              "side": 1,
+              "entry_us": 1780272267519936,
+              "exit_us": 1780272325125796,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.049,
+              "entry": 2014.31,
+              "exit": 2008.79,
+              "mid_gross": -0.22981000000000826,
+              "spread_and_impact": 0.04066999999999085,
+              "fee": 0.09856595,
+              "net": -0.3690459499999991
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272266000000,
+              "side": -1,
+              "entry_us": 1780272267519936,
+              "exit_us": 1780272389029734,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.049,
+              "entry": 2013.48,
+              "exit": 2012.15,
+              "mid_gross": 0.10583999999999845,
+              "spread_and_impact": 0.04067000000000201,
+              "fee": 0.09862793500000001,
+              "net": -0.033457935000003575
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "day": "2026-06-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1780295112000000,
+      "trend": -1,
+      "decision": "SHORT",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295112000000,
+              "side": -1,
+              "entry_us": 1780295112507882,
+              "exit_us": 1780295233047759,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.05,
+              "entry": 1985.57,
+              "exit": 1985.4,
+              "mid_gross": 0.018999999999999774,
+              "spread_and_impact": 0.010500000000007505,
+              "fee": 0.09927425000000001,
+              "net": -0.09077425000000774
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295112000000,
+              "side": -1,
+              "entry_us": 1780295112507882,
+              "exit_us": 1780295233047759,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.05,
+              "entry": 1985.57,
+              "exit": 1985.4,
+              "mid_gross": 0.018999999999999774,
+              "spread_and_impact": 0.010500000000007505,
+              "fee": 0.09927425000000001,
+              "net": -0.09077425000000774
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295112000000,
+              "side": 1,
+              "entry_us": 1780295112507882,
+              "exit_us": 1780295233047759,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.05,
+              "entry": 1985.78,
+              "exit": 1985.19,
+              "mid_gross": -0.018999999999999774,
+              "spread_and_impact": 0.010499999999996134,
+              "fee": 0.09927425000000001,
+              "net": -0.12877424999999593
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295112000000,
+              "side": -1,
+              "entry_us": 1780295113523882,
+              "exit_us": 1780295235071717,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.05,
+              "entry": 1984.7,
+              "exit": 1985.8,
+              "mid_gross": -0.014500000000003866,
+              "spread_and_impact": 0.04049999999999159,
+              "fee": 0.0992625,
+              "net": -0.15426249999999547
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295112000000,
+              "side": -1,
+              "entry_us": 1780295113523882,
+              "exit_us": 1780295235071717,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.05,
+              "entry": 1984.7,
+              "exit": 1985.8,
+              "mid_gross": -0.014500000000003866,
+              "spread_and_impact": 0.04049999999999159,
+              "fee": 0.0992625,
+              "net": -0.15426249999999547
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295112000000,
+              "side": 1,
+              "entry_us": 1780295113523882,
+              "exit_us": 1780295235071717,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.05,
+              "entry": 1985.51,
+              "exit": 1984.99,
+              "mid_gross": 0.014500000000003866,
+              "spread_and_impact": 0.04050000000000296,
+              "fee": 0.0992625,
+              "net": -0.1252624999999991
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S12",
+      "day": "2026-06-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1780342175000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780342175000000,
+              "side": 1,
+              "entry_us": 1780342175502071,
+              "exit_us": 1780342296021131,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.049,
+              "entry": 2001.7,
+              "exit": 2002.71,
+              "mid_gross": 0.06075999999999488,
+              "spread_and_impact": 0.011269999999995325,
+              "fee": 0.098108045,
+              "net": -0.04861804500000045
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780342175000000,
+              "side": -1,
+              "entry_us": 1780342175502071,
+              "exit_us": 1780342296021131,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.049,
+              "entry": 2001.47,
+              "exit": 2002.94,
+              "mid_gross": -0.06075999999999488,
+              "spread_and_impact": 0.011270000000006462,
+              "fee": 0.098108045,
+              "net": -0.17013804500000135
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780342175000000,
+              "side": 1,
+              "entry_us": 1780342176502058,
+              "exit_us": 1780342298016971,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.049,
+              "entry": 2001.41,
+              "exit": 2002.41,
+              "mid_gross": 0.08966999999999087,
+              "spread_and_impact": 0.040669999999990866,
+              "fee": 0.09809359000000001,
+              "net": -0.049093590000000006
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {
+            "entry_liquidity": 1
+          },
+          "fills": []
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S27",
+      "day": "2026-06-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1780315202000000,
+      "trend": 1,
+      "decision": "LONG",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": 1,
+              "entry_us": 1780315202520509,
+              "exit_us": 1780315276595962,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.05,
+              "entry": 1983.04,
+              "exit": 1978.3,
+              "mid_gross": -0.22649999999999296,
+              "spread_and_impact": 0.010500000000007503,
+              "fee": 0.09903350000000001,
+              "net": -0.3360335000000005
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": 1,
+              "entry_us": 1780315202520509,
+              "exit_us": 1780315276595962,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.05,
+              "entry": 1983.04,
+              "exit": 1978.3,
+              "mid_gross": -0.22649999999999296,
+              "spread_and_impact": 0.010500000000007503,
+              "fee": 0.09903350000000001,
+              "net": -0.3360335000000005
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": -1,
+              "entry_us": 1780315202520509,
+              "exit_us": 1780315323023870,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.05,
+              "entry": 1982.83,
+              "exit": 1980.29,
+              "mid_gross": 0.1375000000000057,
+              "spread_and_impact": 0.010500000000007503,
+              "fee": 0.099078,
+              "net": 0.027921999999998198
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": 1,
+              "entry_us": 1780315203506085,
+              "exit_us": 1780315265045488,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.05,
+              "entry": 1983.22,
+              "exit": 1978.01,
+              "mid_gross": -0.21999999999999886,
+              "spread_and_impact": 0.04050000000000298,
+              "fee": 0.09903075000000001,
+              "net": -0.35953075000000184
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": 1,
+              "entry_us": 1780315203506085,
+              "exit_us": 1780315265045488,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.05,
+              "entry": 1983.22,
+              "exit": 1978.01,
+              "mid_gross": -0.21999999999999886,
+              "spread_and_impact": 0.04050000000000298,
+              "fee": 0.09903075000000001,
+              "net": -0.35953075000000184
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": -1,
+              "entry_us": 1780315203506085,
+              "exit_us": 1780315325016734,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.05,
+              "entry": 1982.41,
+              "exit": 1980.67,
+              "mid_gross": 0.12750000000000342,
+              "spread_and_impact": 0.04050000000000295,
+              "fee": 0.099077,
+              "net": -0.012076999999999533
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "day": "2026-05-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1777620301000000,
+      "trend": -1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777620301000000,
+              "side": -1,
+              "entry_us": 1777620301534187,
+              "exit_us": 1777620422086251,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.74,
+              "exit": 83.7,
+              "mid_gross": 0.08330000000000033,
+              "spread_and_impact": 0.03570000000000981,
+              "fee": 0.09962679999999999,
+              "net": -0.05202680000000946
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777620301000000,
+              "side": 1,
+              "entry_us": 1777620301534187,
+              "exit_us": 1777620422086251,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.77,
+              "exit": 83.67,
+              "mid_gross": -0.08330000000000033,
+              "spread_and_impact": 0.035699999999992904,
+              "fee": 0.09962679999999999,
+              "net": -0.21862679999999324
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777620301000000,
+              "side": -1,
+              "entry_us": 1777620302590290,
+              "exit_us": 1777620424160317,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.72,
+              "exit": 83.71,
+              "mid_gross": 0.07139999999999425,
+              "spread_and_impact": 0.05949999999998816,
+              "fee": 0.09962085000000001,
+              "net": -0.08772084999999392
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777620301000000,
+              "side": 1,
+              "entry_us": 1777620302590290,
+              "exit_us": 1777620424160317,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.77,
+              "exit": 83.66,
+              "mid_gross": -0.07139999999999425,
+              "spread_and_impact": 0.05950000000000508,
+              "fee": 0.09962085000000001,
+              "net": -0.23052084999999933
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "day": "2026-05-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1777637674000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637674000000,
+              "side": 1,
+              "entry_us": 1777637674507880,
+              "exit_us": 1777637795037307,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.19,
+              "exit": 84.11,
+              "mid_gross": -0.05900000000000503,
+              "spread_and_impact": 0.03539999999999296,
+              "fee": 0.099297,
+              "net": -0.19369699999999798
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637674000000,
+              "side": -1,
+              "entry_us": 1777637674507880,
+              "exit_us": 1777637795037307,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.16,
+              "exit": 84.14,
+              "mid_gross": 0.05900000000000503,
+              "spread_and_impact": 0.03540000000000973,
+              "fee": 0.099297,
+              "net": -0.07569700000000469
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637674000000,
+              "side": 1,
+              "entry_us": 1777637675508510,
+              "exit_us": 1777637797015860,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.18,
+              "exit": 84.08,
+              "mid_gross": -0.05900000000001341,
+              "spread_and_impact": 0.058999999999996645,
+              "fee": 0.0992734,
+              "net": -0.21727340000001005
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637674000000,
+              "side": -1,
+              "entry_us": 1777637675508510,
+              "exit_us": 1777637797015860,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.13,
+              "exit": 84.13,
+              "mid_gross": 0.05900000000001341,
+              "spread_and_impact": 0.05900000000001341,
+              "fee": 0.0992734,
+              "net": -0.0992734
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S21",
+      "day": "2026-05-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1777677498000000,
+      "trend": -1,
+      "decision": "SHORT",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777677498000000,
+              "side": -1,
+              "entry_us": 1777677498535831,
+              "exit_us": 1777677619119695,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.53,
+              "exit": 83.56,
+              "mid_gross": -0.0,
+              "spread_and_impact": 0.03570000000000135,
+              "fee": 0.09941855,
+              "net": -0.13511855000000134
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777677498000000,
+              "side": -1,
+              "entry_us": 1777677498535831,
+              "exit_us": 1777677619119695,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.53,
+              "exit": 83.56,
+              "mid_gross": -0.0,
+              "spread_and_impact": 0.03570000000000135,
+              "fee": 0.09941855,
+              "net": -0.13511855000000134
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777677498000000,
+              "side": 1,
+              "entry_us": 1777677498535831,
+              "exit_us": 1777677619119695,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.56,
+              "exit": 83.53,
+              "mid_gross": 0.0,
+              "spread_and_impact": 0.03570000000000135,
+              "fee": 0.09941855,
+              "net": -0.13511855000000134
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777677498000000,
+              "side": -1,
+              "entry_us": 1777677499531297,
+              "exit_us": 1777677621091926,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.53,
+              "exit": 83.57,
+              "mid_gross": 0.011899999999997631,
+              "spread_and_impact": 0.05949999999998816,
+              "fee": 0.0994245,
+              "net": -0.1470244999999905
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777677498000000,
+              "side": -1,
+              "entry_us": 1777677499531297,
+              "exit_us": 1777677621091926,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.53,
+              "exit": 83.57,
+              "mid_gross": 0.011899999999997631,
+              "spread_and_impact": 0.05949999999998816,
+              "fee": 0.0994245,
+              "net": -0.1470244999999905
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777677498000000,
+              "side": 1,
+              "entry_us": 1777677499531297,
+              "exit_us": 1777677621091926,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.58,
+              "exit": 83.52,
+              "mid_gross": -0.011899999999997631,
+              "spread_and_impact": 0.05950000000000506,
+              "fee": 0.0994245,
+              "net": -0.1708245000000027
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S28",
+      "day": "2026-05-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1777603664000000,
+      "trend": 1,
+      "decision": "LONG",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777603664000000,
+              "side": 1,
+              "entry_us": 1777603664552087,
+              "exit_us": 1777603785074617,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.69,
+              "exit": 83.68,
+              "mid_gross": 0.023799999999986807,
+              "spread_and_impact": 0.03569999999997599,
+              "fee": 0.09958515,
+              "net": -0.11148514999998918
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777603664000000,
+              "side": 1,
+              "entry_us": 1777603664552087,
+              "exit_us": 1777603785074617,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.69,
+              "exit": 83.68,
+              "mid_gross": 0.023799999999986807,
+              "spread_and_impact": 0.03569999999997599,
+              "fee": 0.09958515,
+              "net": -0.11148514999998918
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777603664000000,
+              "side": -1,
+              "entry_us": 1777603664552087,
+              "exit_us": 1777603785074617,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.66,
+              "exit": 83.71,
+              "mid_gross": -0.023799999999986807,
+              "spread_and_impact": 0.03570000000000981,
+              "fee": 0.09958515,
+              "net": -0.15908514999999662
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777603664000000,
+              "side": 1,
+              "entry_us": 1777603665501900,
+              "exit_us": 1777603787020017,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.69,
+              "exit": 83.67,
+              "mid_gross": 0.0356999999999929,
+              "spread_and_impact": 0.05949999999998816,
+              "fee": 0.0995792,
+              "net": -0.12337919999999528
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777603664000000,
+              "side": 1,
+              "entry_us": 1777603665501900,
+              "exit_us": 1777603787020017,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.69,
+              "exit": 83.67,
+              "mid_gross": 0.0356999999999929,
+              "spread_and_impact": 0.05949999999998816,
+              "fee": 0.0995792,
+              "net": -0.12337919999999528
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777603664000000,
+              "side": -1,
+              "entry_us": 1777603665501900,
+              "exit_us": 1777603787020017,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.64,
+              "exit": 83.72,
+              "mid_gross": -0.0356999999999929,
+              "spread_and_impact": 0.05950000000000507,
+              "fee": 0.0995792,
+              "net": -0.194779199999998
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "day": "2026-05-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1777605431000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777605431000000,
+              "side": 1,
+              "entry_us": 1777605431540371,
+              "exit_us": 1777605552056649,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.044,
+              "entry": 2272.3,
+              "exit": 2273.94,
+              "mid_gross": 0.0831600000000044,
+              "spread_and_impact": 0.011000000000010002,
+              "fee": 0.10001727999999999,
+              "net": -0.02785728000000559
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777605431000000,
+              "side": -1,
+              "entry_us": 1777605431540371,
+              "exit_us": 1777605552056649,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.044,
+              "entry": 2272.05,
+              "exit": 2274.19,
+              "mid_gross": -0.0831600000000044,
+              "spread_and_impact": 0.01099999999998999,
+              "fee": 0.10001727999999999,
+              "net": -0.19417727999999437
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777605431000000,
+              "side": 1,
+              "entry_us": 1777605432533562,
+              "exit_us": 1777605554035639,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2273.05,
+              "exit": 2273.69,
+              "mid_gross": 0.06750999999998748,
+              "spread_and_impact": 0.03998999999999296,
+              "fee": 0.09775490999999999,
+              "net": -0.07023491000000547
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777605431000000,
+              "side": -1,
+              "entry_us": 1777605432533562,
+              "exit_us": 1777605554035639,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.044,
+              "entry": 2272.12,
+              "exit": 2274.62,
+              "mid_gross": -0.0690799999999872,
+              "spread_and_impact": 0.04092000000001279,
+              "fee": 0.10002828,
+              "net": -0.21002827999999998
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "day": "2026-05-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1777666887000000,
+      "trend": -1,
+      "decision": "SHORT",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777666887000000,
+              "side": -1,
+              "entry_us": 1777666887533138,
+              "exit_us": 1777667008064033,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2295.52,
+              "exit": 2298.16,
+              "mid_gross": -0.10276999999999452,
+              "spread_and_impact": 0.010749999999999996,
+              "fee": 0.09876412,
+              "net": -0.21228411999999452
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777666887000000,
+              "side": -1,
+              "entry_us": 1777666887533138,
+              "exit_us": 1777667008064033,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2295.52,
+              "exit": 2298.16,
+              "mid_gross": -0.10276999999999452,
+              "spread_and_impact": 0.010749999999999996,
+              "fee": 0.09876412,
+              "net": -0.21228411999999452
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777666887000000,
+              "side": 1,
+              "entry_us": 1777666887533138,
+              "exit_us": 1777667008064033,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2295.77,
+              "exit": 2297.91,
+              "mid_gross": 0.10276999999999452,
+              "spread_and_impact": 0.010749999999999996,
+              "fee": 0.09876412,
+              "net": -0.006744120000005474
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777666887000000,
+              "side": -1,
+              "entry_us": 1777666888525754,
+              "exit_us": 1777667010123292,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2295.7,
+              "exit": 2298.5,
+              "mid_gross": -0.0804099999999953,
+              "spread_and_impact": 0.0399900000000125,
+              "fee": 0.09877529999999998,
+              "net": -0.2191753000000078
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777666887000000,
+              "side": -1,
+              "entry_us": 1777666888525754,
+              "exit_us": 1777667010123292,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2295.7,
+              "exit": 2298.5,
+              "mid_gross": -0.0804099999999953,
+              "spread_and_impact": 0.0399900000000125,
+              "fee": 0.09877529999999998,
+              "net": -0.2191753000000078
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777666887000000,
+              "side": 1,
+              "entry_us": 1777666888525754,
+              "exit_us": 1777667010123292,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2296.63,
+              "exit": 2297.57,
+              "mid_gross": 0.0804099999999953,
+              "spread_and_impact": 0.03998999999999296,
+              "fee": 0.09877530000000001,
+              "net": -0.05835529999999767
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S20",
+      "day": "2026-05-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1777618236000000,
+      "trend": -1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618236000000,
+              "side": -1,
+              "entry_us": 1777618236565135,
+              "exit_us": 1777618357071414,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.044,
+              "entry": 2271.41,
+              "exit": 2273.06,
+              "mid_gross": -0.06159999999999399,
+              "spread_and_impact": 0.011000000000010002,
+              "fee": 0.09997833999999997,
+              "net": -0.17257834000000397
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618236000000,
+              "side": 1,
+              "entry_us": 1777618236565135,
+              "exit_us": 1777618357071414,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.044,
+              "entry": 2271.66,
+              "exit": 2272.81,
+              "mid_gross": 0.06159999999999399,
+              "spread_and_impact": 0.010999999999989997,
+              "fee": 0.09997833999999997,
+              "net": -0.049378339999995975
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618236000000,
+              "side": -1,
+              "entry_us": 1777618237503898,
+              "exit_us": 1777618359008151,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.044,
+              "entry": 2271.18,
+              "exit": 2273.71,
+              "mid_gross": -0.070399999999996,
+              "spread_and_impact": 0.04092000000001281,
+              "fee": 0.09998757999999998,
+              "net": -0.21130758000000877
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777618236000000,
+              "side": 1,
+              "entry_us": 1777618237503898,
+              "exit_us": 1777618359008151,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.044,
+              "entry": 2272.11,
+              "exit": 2272.78,
+              "mid_gross": 0.070399999999996,
+              "spread_and_impact": 0.040919999999992795,
+              "fee": 0.09998758,
+              "net": -0.07050757999999681
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S30",
+      "day": "2026-05-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1777637556000000,
+      "trend": 1,
+      "decision": "LONG",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637556000000,
+              "side": 1,
+              "entry_us": 1777637556599962,
+              "exit_us": 1777637677163539,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2285.66,
+              "exit": 2290.46,
+              "mid_gross": 0.21714999999999804,
+              "spread_and_impact": 0.01074999999999024,
+              "fee": 0.09838658,
+              "net": 0.1080134200000078
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637556000000,
+              "side": 1,
+              "entry_us": 1777637556599962,
+              "exit_us": 1777637677163539,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2285.66,
+              "exit": 2290.46,
+              "mid_gross": 0.21714999999999804,
+              "spread_and_impact": 0.01074999999999024,
+              "fee": 0.09838658,
+              "net": 0.1080134200000078
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637556000000,
+              "side": -1,
+              "entry_us": 1777637556599962,
+              "exit_us": 1777637673265467,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.043,
+              "entry": 2285.41,
+              "exit": 2291.55,
+              "mid_gross": -0.25327000000000427,
+              "spread_and_impact": 0.010750000000009807,
+              "fee": 0.09840463999999999,
+              "net": -0.36242464000001406
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637556000000,
+              "side": 1,
+              "entry_us": 1777637557552183,
+              "exit_us": 1777637679085277,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2286.0,
+              "exit": 2289.13,
+              "mid_gross": 0.17458000000000742,
+              "spread_and_impact": 0.039990000000002746,
+              "fee": 0.09836529499999999,
+              "net": 0.03622470500000469
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637556000000,
+              "side": 1,
+              "entry_us": 1777637557552183,
+              "exit_us": 1777637679085277,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.043,
+              "entry": 2286.0,
+              "exit": 2289.13,
+              "mid_gross": 0.17458000000000742,
+              "spread_and_impact": 0.039990000000002746,
+              "fee": 0.09836529499999999,
+              "net": 0.03622470500000469
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1777637556000000,
+              "side": -1,
+              "entry_us": 1777637557552183,
+              "exit_us": 1777637673934771,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.043,
+              "entry": 2285.07,
+              "exit": 2292.34,
+              "mid_gross": -0.2726199999999965,
+              "spread_and_impact": 0.03999000000000269,
+              "fee": 0.09841431499999999,
+              "net": -0.41102431499999914
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "day": "2026-04-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1775025029000000,
+      "trend": -1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775025029000000,
+              "side": -1,
+              "entry_us": 1775025029512750,
+              "exit_us": 1775025150020644,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.33,
+              "exit": 84.35,
+              "mid_gross": 0.011799999999989267,
+              "spread_and_impact": 0.03539999999998457,
+              "fee": 0.09952119999999999,
+              "net": -0.1231211999999953
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775025029000000,
+              "side": 1,
+              "entry_us": 1775025029512750,
+              "exit_us": 1775025150020644,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.36,
+              "exit": 84.32,
+              "mid_gross": -0.011799999999989267,
+              "spread_and_impact": 0.03540000000001811,
+              "fee": 0.09952119999999999,
+              "net": -0.14672120000000738
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775025029000000,
+              "side": -1,
+              "entry_us": 1775025030538995,
+              "exit_us": 1775025152087602,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.33,
+              "exit": 84.36,
+              "mid_gross": 0.02359999999998692,
+              "spread_and_impact": 0.058999999999988256,
+              "fee": 0.0995271,
+              "net": -0.13492710000000133
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775025029000000,
+              "side": 1,
+              "entry_us": 1775025030538995,
+              "exit_us": 1775025152087602,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.38,
+              "exit": 84.31,
+              "mid_gross": -0.02359999999998692,
+              "spread_and_impact": 0.05900000000000502,
+              "fee": 0.0995271,
+              "net": -0.18212709999999194
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "day": "2026-04-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1775004594000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004594000000,
+              "side": 1,
+              "entry_us": 1775004594553656,
+              "exit_us": 1775004664541730,
+              "status": "closed",
+              "reason": "TP",
+              "qty": 1.2,
+              "entry": 83.19,
+              "exit": 83.53,
+              "mid_gross": 0.4439999999999969,
+              "spread_and_impact": 0.035999999999992816,
+              "fee": 0.100032,
+              "net": 0.30796800000000407
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004594000000,
+              "side": -1,
+              "entry_us": 1775004594553656,
+              "exit_us": 1775004658306953,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 1.2,
+              "entry": 83.16,
+              "exit": 83.39,
+              "mid_gross": -0.23999999999999488,
+              "spread_and_impact": 0.03600000000000986,
+              "fee": 0.09993,
+              "net": -0.37593000000000476
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004594000000,
+              "side": 1,
+              "entry_us": 1775004595519569,
+              "exit_us": 1775004665643022,
+              "status": "closed",
+              "reason": "TP",
+              "qty": 1.2,
+              "entry": 83.2,
+              "exit": 83.51,
+              "mid_gross": 0.4319999999999908,
+              "spread_and_impact": 0.05999999999998806,
+              "fee": 0.100026,
+              "net": 0.2719740000000027
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004594000000,
+              "side": -1,
+              "entry_us": 1775004595519569,
+              "exit_us": 1775004628907655,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 1.2,
+              "entry": 83.15,
+              "exit": 83.37,
+              "mid_gross": -0.20399999999999352,
+              "spread_and_impact": 0.060000000000005105,
+              "fee": 0.09991200000000001,
+              "net": -0.3639119999999986
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S33",
+      "day": "2026-04-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1775046609000000,
+      "trend": 1,
+      "decision": "LONG",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046609000000,
+              "side": 1,
+              "entry_us": 1775046609584774,
+              "exit_us": 1775046730092544,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.49,
+              "exit": 83.34,
+              "mid_gross": -0.14280000000001386,
+              "spread_and_impact": 0.03569999999997597,
+              "fee": 0.09926384999999999,
+              "net": -0.2777638499999898
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046609000000,
+              "side": 1,
+              "entry_us": 1775046609584774,
+              "exit_us": 1775046730092544,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.49,
+              "exit": 83.34,
+              "mid_gross": -0.14280000000001386,
+              "spread_and_impact": 0.03569999999997597,
+              "fee": 0.09926384999999999,
+              "net": -0.2777638499999898
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046609000000,
+              "side": -1,
+              "entry_us": 1775046609584774,
+              "exit_us": 1775046730092544,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.46,
+              "exit": 83.37,
+              "mid_gross": 0.14280000000001386,
+              "spread_and_impact": 0.035700000000026724,
+              "fee": 0.09926384999999999,
+              "net": 0.00783614999998715
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046609000000,
+              "side": 1,
+              "entry_us": 1775046610544563,
+              "exit_us": 1775046732168074,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.48,
+              "exit": 83.34,
+              "mid_gross": -0.10709999999998714,
+              "spread_and_impact": 0.05950000000001353,
+              "fee": 0.0992579,
+              "net": -0.26585790000000065
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046609000000,
+              "side": 1,
+              "entry_us": 1775046610544563,
+              "exit_us": 1775046732168074,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.48,
+              "exit": 83.34,
+              "mid_gross": -0.10709999999998714,
+              "spread_and_impact": 0.05950000000001353,
+              "fee": 0.0992579,
+              "net": -0.26585790000000065
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046609000000,
+              "side": -1,
+              "entry_us": 1775046610544563,
+              "exit_us": 1775046732168074,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.19,
+              "entry": 83.43,
+              "exit": 83.39,
+              "mid_gross": 0.10709999999998714,
+              "spread_and_impact": 0.059499999999979694,
+              "fee": 0.0992579,
+              "net": -0.051657899999992554
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S34",
+      "day": "2026-04-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1775066536000000,
+      "trend": -1,
+      "decision": "SHORT",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066536000000,
+              "side": -1,
+              "entry_us": 1775066536515841,
+              "exit_us": 1775066657065042,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.13,
+              "exit": 84.05,
+              "mid_gross": 0.12980000000000771,
+              "spread_and_impact": 0.03540000000000973,
+              "fee": 0.09922620000000001,
+              "net": -0.004826200000002029
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066536000000,
+              "side": -1,
+              "entry_us": 1775066536515841,
+              "exit_us": 1775066657065042,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.13,
+              "exit": 84.05,
+              "mid_gross": 0.12980000000000771,
+              "spread_and_impact": 0.03540000000000973,
+              "fee": 0.09922620000000001,
+              "net": -0.004826200000002029
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066536000000,
+              "side": 1,
+              "entry_us": 1775066536515841,
+              "exit_us": 1775066602729792,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 1.18,
+              "entry": 84.16,
+              "exit": 83.93,
+              "mid_gross": -0.23600000000001173,
+              "spread_and_impact": 0.0353999999999762,
+              "fee": 0.09917309999999999,
+              "net": -0.3705730999999879
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066536000000,
+              "side": -1,
+              "entry_us": 1775066537508721,
+              "exit_us": 1775066659034329,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.12,
+              "exit": 84.07,
+              "mid_gross": 0.11800000000000167,
+              "spread_and_impact": 0.05899999999998826,
+              "fee": 0.09923209999999999,
+              "net": -0.04023209999998658
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066536000000,
+              "side": -1,
+              "entry_us": 1775066537508721,
+              "exit_us": 1775066659034329,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.18,
+              "entry": 84.12,
+              "exit": 84.07,
+              "mid_gross": 0.11800000000000167,
+              "spread_and_impact": 0.05899999999998826,
+              "fee": 0.09923209999999999,
+              "net": -0.04023209999998658
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066536000000,
+              "side": 1,
+              "entry_us": 1775066537508721,
+              "exit_us": 1775066601362829,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 1.18,
+              "entry": 84.17,
+              "exit": 83.94,
+              "mid_gross": -0.21239999999999964,
+              "spread_and_impact": 0.05900000000000505,
+              "fee": 0.0991849,
+              "net": -0.3705849000000047
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S13",
+      "day": "2026-06-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1780315202000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": 1,
+              "entry_us": 1780315202506882,
+              "exit_us": 1780315323056027,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 80.91,
+              "exit": 80.77,
+              "mid_gross": -0.13530000000000802,
+              "spread_and_impact": 0.03689999999999266,
+              "fee": 0.0994332,
+              "net": -0.2716332000000007
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": -1,
+              "entry_us": 1780315202506882,
+              "exit_us": 1780315323056027,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 80.88,
+              "exit": 80.8,
+              "mid_gross": 0.13530000000000802,
+              "spread_and_impact": 0.03690000000001012,
+              "fee": 0.0994332,
+              "net": -0.0010332000000020936
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": 1,
+              "entry_us": 1780315203506012,
+              "exit_us": 1780315299845932,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 1.23,
+              "entry": 80.92,
+              "exit": 80.71,
+              "mid_gross": -0.19680000000000455,
+              "spread_and_impact": 0.061500000000005245,
+              "fee": 0.09940245,
+              "net": -0.3577024500000098
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780315202000000,
+              "side": -1,
+              "entry_us": 1780315203506012,
+              "exit_us": 1780315325029521,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 80.87,
+              "exit": 80.82,
+              "mid_gross": 0.12300000000000175,
+              "spread_and_impact": 0.061499999999987766,
+              "fee": 0.09943935,
+              "net": -0.037939349999986015
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S19",
+      "day": "2026-06-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1780342178000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780342178000000,
+              "side": 1,
+              "entry_us": 1780342178522928,
+              "exit_us": 1780342299058615,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 81.04,
+              "exit": 81.02,
+              "mid_gross": 0.012299999999997552,
+              "spread_and_impact": 0.03690000000001013,
+              "fee": 0.0996669,
+              "net": -0.12426690000001259
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780342178000000,
+              "side": -1,
+              "entry_us": 1780342178522928,
+              "exit_us": 1780342299058615,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 81.01,
+              "exit": 81.05,
+              "mid_gross": -0.012299999999997552,
+              "spread_and_impact": 0.03689999999999266,
+              "fee": 0.0996669,
+              "net": -0.1488668999999902
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780342178000000,
+              "side": 1,
+              "entry_us": 1780342179510621,
+              "exit_us": 1780342301124704,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 81.04,
+              "exit": 81.01,
+              "mid_gross": 0.024599999999995105,
+              "spread_and_impact": 0.0614999999999965,
+              "fee": 0.09966075,
+              "net": -0.1365607500000014
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780342178000000,
+              "side": -1,
+              "entry_us": 1780342179510621,
+              "exit_us": 1780342301124704,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 80.99,
+              "exit": 81.06,
+              "mid_gross": -0.024599999999995105,
+              "spread_and_impact": 0.06150000000001398,
+              "fee": 0.09966075,
+              "net": -0.18576075000000908
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "day": "2026-06-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1780295423000000,
+      "trend": -1,
+      "decision": "SHORT",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295423000000,
+              "side": -1,
+              "entry_us": 1780295423516798,
+              "exit_us": 1780295544127103,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 81.26,
+              "exit": 81.41,
+              "mid_gross": -0.14760000000001433,
+              "spread_and_impact": 0.036899999999975175,
+              "fee": 0.10004205000000001,
+              "net": -0.2845420499999895
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295423000000,
+              "side": -1,
+              "entry_us": 1780295423516798,
+              "exit_us": 1780295544127103,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 81.26,
+              "exit": 81.41,
+              "mid_gross": -0.14760000000001433,
+              "spread_and_impact": 0.036899999999975175,
+              "fee": 0.10004205000000001,
+              "net": -0.2845420499999895
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295423000000,
+              "side": 1,
+              "entry_us": 1780295423516798,
+              "exit_us": 1780295544127103,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 81.29,
+              "exit": 81.38,
+              "mid_gross": 0.14760000000001433,
+              "spread_and_impact": 0.03690000000002762,
+              "fee": 0.10004205000000001,
+              "net": 0.010657949999986704
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295423000000,
+              "side": -1,
+              "entry_us": 1780295424522938,
+              "exit_us": 1780295546028712,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 81.24,
+              "exit": 81.42,
+              "mid_gross": -0.1599000000000119,
+              "spread_and_impact": 0.0614999999999965,
+              "fee": 0.1000359,
+              "net": -0.3214359000000084
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295423000000,
+              "side": -1,
+              "entry_us": 1780295424522938,
+              "exit_us": 1780295546028712,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 81.24,
+              "exit": 81.42,
+              "mid_gross": -0.1599000000000119,
+              "spread_and_impact": 0.0614999999999965,
+              "fee": 0.1000359,
+              "net": -0.3214359000000084
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780295423000000,
+              "side": 1,
+              "entry_us": 1780295424522938,
+              "exit_us": 1780295546028712,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.23,
+              "entry": 81.29,
+              "exit": 81.37,
+              "mid_gross": 0.1599000000000119,
+              "spread_and_impact": 0.06150000000001399,
+              "fee": 0.10003590000000001,
+              "net": -0.0016359000000021051
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S36",
+      "day": "2026-06-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1780272135000000,
+      "trend": 1,
+      "decision": "LONG",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272135000000,
+              "side": 1,
+              "entry_us": 1780272135519934,
+              "exit_us": 1780272256048673,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.21,
+              "entry": 82.49,
+              "exit": 82.57,
+              "mid_gross": 0.1331000000000079,
+              "spread_and_impact": 0.03630000000000998,
+              "fee": 0.0998613,
+              "net": -0.0030613000000020707
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272135000000,
+              "side": 1,
+              "entry_us": 1780272135519934,
+              "exit_us": 1780272256048673,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.21,
+              "entry": 82.49,
+              "exit": 82.57,
+              "mid_gross": 0.1331000000000079,
+              "spread_and_impact": 0.03630000000000998,
+              "fee": 0.0998613,
+              "net": -0.0030613000000020707
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272135000000,
+              "side": -1,
+              "entry_us": 1780272135519934,
+              "exit_us": 1780272256048673,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.21,
+              "entry": 82.46,
+              "exit": 82.6,
+              "mid_gross": -0.1331000000000079,
+              "spread_and_impact": 0.03629999999999278,
+              "fee": 0.0998613,
+              "net": -0.2692613000000007
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272135000000,
+              "side": 1,
+              "entry_us": 1780272136502118,
+              "exit_us": 1780272258021900,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.21,
+              "entry": 82.5,
+              "exit": 82.6,
+              "mid_gross": 0.18149999999999827,
+              "spread_and_impact": 0.06050000000000516,
+              "fee": 0.0998855,
+              "net": 0.02111449999999311
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272135000000,
+              "side": 1,
+              "entry_us": 1780272136502118,
+              "exit_us": 1780272258021900,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.21,
+              "entry": 82.5,
+              "exit": 82.6,
+              "mid_gross": 0.18149999999999827,
+              "spread_and_impact": 0.06050000000000516,
+              "fee": 0.0998855,
+              "net": 0.02111449999999311
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1780272135000000,
+              "side": -1,
+              "entry_us": 1780272136502118,
+              "exit_us": 1780272258021900,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 1.21,
+              "entry": 82.45,
+              "exit": 82.65,
+              "mid_gross": -0.18149999999999827,
+              "spread_and_impact": 0.06050000000000516,
+              "fee": 0.09988550000000002,
+              "net": -0.34188550000000345
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S14",
+      "day": "2026-04-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1775066548000000,
+      "trend": -1,
+      "decision": "SHORT",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066548000000,
+              "side": -1,
+              "entry_us": 1775066548523042,
+              "exit_us": 1775066669029479,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.046,
+              "entry": 2129.73,
+              "exit": 2126.35,
+              "mid_gross": 0.1660600000000163,
+              "spread_and_impact": 0.010580000000011275,
+              "fee": 0.09788983999999999,
+              "net": 0.05759016000000504
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066548000000,
+              "side": -1,
+              "entry_us": 1775066548523042,
+              "exit_us": 1775066669029479,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.046,
+              "entry": 2129.73,
+              "exit": 2126.35,
+              "mid_gross": 0.1660600000000163,
+              "spread_and_impact": 0.010580000000011275,
+              "fee": 0.09788983999999999,
+              "net": 0.05759016000000504
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066548000000,
+              "side": 1,
+              "entry_us": 1775066548523042,
+              "exit_us": 1775066637180672,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.046,
+              "entry": 2129.96,
+              "exit": 2124.16,
+              "mid_gross": -0.25621999999999706,
+              "spread_and_impact": 0.010580000000011303,
+              "fee": 0.09784475999999999,
+              "net": -0.36464476000000834
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066548000000,
+              "side": -1,
+              "entry_us": 1775066549510706,
+              "exit_us": 1775066671064527,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.046,
+              "entry": 2128.86,
+              "exit": 2126.66,
+              "mid_gross": 0.14122000000000753,
+              "spread_and_impact": 0.04001999999999499,
+              "fee": 0.09787696000000001,
+              "net": 0.003323040000012531
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066548000000,
+              "side": -1,
+              "entry_us": 1775066549510706,
+              "exit_us": 1775066671064527,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.046,
+              "entry": 2128.86,
+              "exit": 2126.66,
+              "mid_gross": 0.14122000000000753,
+              "spread_and_impact": 0.04001999999999499,
+              "fee": 0.09787696000000001,
+              "net": 0.003323040000012531
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775066548000000,
+              "side": 1,
+              "entry_us": 1775066549510706,
+              "exit_us": 1775066638639788,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.046,
+              "entry": 2129.73,
+              "exit": 2123.84,
+              "mid_gross": -0.23091999999999915,
+              "spread_and_impact": 0.040019999999994976,
+              "fee": 0.09783210999999999,
+              "net": -0.3687721099999941
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "day": "2026-04-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1775023736000000,
+      "trend": 1,
+      "decision": "WAIT",
+      "base": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775023736000000,
+              "side": 1,
+              "entry_us": 1775023736515087,
+              "exit_us": 1775023857089468,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.046,
+              "entry": 2133.87,
+              "exit": 2135.93,
+              "mid_gross": 0.10533999999999832,
+              "spread_and_impact": 0.010580000000000839,
+              "fee": 0.09820539999999998,
+              "net": -0.0034454000000024992
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775023736000000,
+              "side": -1,
+              "entry_us": 1775023736515087,
+              "exit_us": 1775023857089468,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.046,
+              "entry": 2133.64,
+              "exit": 2136.16,
+              "mid_gross": -0.10533999999999832,
+              "spread_and_impact": 0.010580000000000839,
+              "fee": 0.09820539999999998,
+              "net": -0.21412539999999913
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775023736000000,
+              "side": 1,
+              "entry_us": 1775023737501792,
+              "exit_us": 1775023859013451,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.046,
+              "entry": 2134.2,
+              "exit": 2136.25,
+              "mid_gross": 0.1343199999999929,
+              "spread_and_impact": 0.040019999999984526,
+              "fee": 0.09822035,
+              "net": -0.003920349999991635
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775023736000000,
+              "side": -1,
+              "entry_us": 1775023737501792,
+              "exit_us": 1775023859013451,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.046,
+              "entry": 2133.33,
+              "exit": 2137.12,
+              "mid_gross": -0.1343199999999929,
+              "spread_and_impact": 0.04002000000000544,
+              "fee": 0.09822035,
+              "net": -0.27256034999999834
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S22",
+      "day": "2026-04-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1775046986000000,
+      "trend": -1,
+      "decision": "SHORT",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046986000000,
+              "side": -1,
+              "entry_us": 1775046986513953,
+              "exit_us": 1775047107055196,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2125.55,
+              "exit": 2123.99,
+              "mid_gross": 0.08412999999999829,
+              "spread_and_impact": 0.010809999999979475,
+              "fee": 0.09986418999999999,
+              "net": -0.026544189999981177
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046986000000,
+              "side": -1,
+              "entry_us": 1775046986513953,
+              "exit_us": 1775047107055196,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2125.55,
+              "exit": 2123.99,
+              "mid_gross": 0.08412999999999829,
+              "spread_and_impact": 0.010809999999979475,
+              "fee": 0.09986418999999999,
+              "net": -0.026544189999981177
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046986000000,
+              "side": 1,
+              "entry_us": 1775046986513953,
+              "exit_us": 1775047107055196,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2125.78,
+              "exit": 2123.76,
+              "mid_gross": -0.08412999999999829,
+              "spread_and_impact": 0.01081000000000086,
+              "fee": 0.09986419000000002,
+              "net": -0.19480418999999916
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046986000000,
+              "side": -1,
+              "entry_us": 1775046987502176,
+              "exit_us": 1775047109036813,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2125.21,
+              "exit": 2124.36,
+              "mid_gross": 0.0808399999999906,
+              "spread_and_impact": 0.040889999999994875,
+              "fee": 0.099864895,
+              "net": -0.05991489500000427
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046986000000,
+              "side": -1,
+              "entry_us": 1775046987502176,
+              "exit_us": 1775047109036813,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2125.21,
+              "exit": 2124.36,
+              "mid_gross": 0.0808399999999906,
+              "spread_and_impact": 0.040889999999994875,
+              "fee": 0.099864895,
+              "net": -0.05991489500000427
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775046986000000,
+              "side": 1,
+              "entry_us": 1775046987502176,
+              "exit_us": 1775047109036813,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2126.08,
+              "exit": 2123.49,
+              "mid_gross": -0.0808399999999906,
+              "spread_and_impact": 0.04089000000001625,
+              "fee": 0.099864895,
+              "net": -0.22159489500000684
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "S23",
+      "day": "2026-04-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1775004614000000,
+      "trend": 1,
+      "decision": "LONG",
+      "base": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004614000000,
+              "side": 1,
+              "entry_us": 1775004614501574,
+              "exit_us": 1775004735038305,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2105.52,
+              "exit": 2110.16,
+              "mid_gross": 0.22889000000000556,
+              "spread_and_impact": 0.010810000000011533,
+              "fee": 0.09906848000000001,
+              "net": 0.11901151999999401
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004614000000,
+              "side": 1,
+              "entry_us": 1775004614501574,
+              "exit_us": 1775004735038305,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2105.52,
+              "exit": 2110.16,
+              "mid_gross": 0.22889000000000556,
+              "spread_and_impact": 0.010810000000011533,
+              "fee": 0.09906848000000001,
+              "net": 0.11901151999999401
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004614000000,
+              "side": -1,
+              "entry_us": 1775004614501574,
+              "exit_us": 1775004664468846,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.047,
+              "entry": 2105.29,
+              "exit": 2112.35,
+              "mid_gross": -0.3210099999999859,
+              "spread_and_impact": 0.010810000000011533,
+              "fee": 0.09911453999999999,
+              "net": -0.4309345399999974
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      },
+      "stress": {
+        "GPT": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004614000000,
+              "side": 1,
+              "entry_us": 1775004615545225,
+              "exit_us": 1775004737065293,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2105.83,
+              "exit": 2109.84,
+              "mid_gross": 0.22936000000000514,
+              "spread_and_impact": 0.040889999999994875,
+              "fee": 0.09906824500000001,
+              "net": 0.08940175500001026
+            }
+          ]
+        },
+        "direction": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004614000000,
+              "side": 1,
+              "entry_us": 1775004615545225,
+              "exit_us": 1775004737065293,
+              "status": "closed",
+              "reason": "TIME",
+              "qty": 0.047,
+              "entry": 2105.83,
+              "exit": 2109.84,
+              "mid_gross": 0.22936000000000514,
+              "spread_and_impact": 0.040889999999994875,
+              "fee": 0.09906824500000001,
+              "net": 0.08940175500001026
+            }
+          ]
+        },
+        "reverse": {
+          "skips": {},
+          "fills": [
+            {
+              "signal_us": 1775004614000000,
+              "side": -1,
+              "entry_us": 1775004615545225,
+              "exit_us": 1775004665456580,
+              "status": "closed",
+              "reason": "SL",
+              "qty": 0.047,
+              "entry": 2104.96,
+              "exit": 2112.75,
+              "mid_gross": -0.3252400000000034,
+              "spread_and_impact": 0.040889999999994875,
+              "fee": 0.09911618500000001,
+              "net": -0.4652461849999983
+            }
+          ]
+        },
+        "WAIT": {
+          "fills": [],
+          "skips": {
+            "WAIT": 1
+          }
+        }
+      }
+    }
+  ]
+}

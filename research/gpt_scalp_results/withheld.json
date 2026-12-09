@@ -1,0 +1,222 @@
+{
+  "packet_sha256": "ac63a01e804948bf733a3c6028ac568b9bf3c9fa40aaacb2cf3f3abb187a477b",
+  "source_manifest_sha256": "5cc1273a01fb75f89b481134eee5999b077aeed3119f8b3bdd3448520d5da97b",
+  "mapping": {
+    "S01": {
+      "day": "2026-04-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1775066549000000,
+      "trend": -1
+    },
+    "S02": {
+      "day": "2026-05-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1777637673000000,
+      "trend": 1
+    },
+    "S03": {
+      "day": "2026-06-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1780315200000000,
+      "trend": 1
+    },
+    "S04": {
+      "day": "2026-06-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1780348165000000,
+      "trend": -1
+    },
+    "S05": {
+      "day": "2026-06-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1780272266000000,
+      "trend": 1
+    },
+    "S06": {
+      "day": "2026-06-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1780273808000000,
+      "trend": 1
+    },
+    "S07": {
+      "day": "2026-05-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1777620301000000,
+      "trend": -1
+    },
+    "S08": {
+      "day": "2026-06-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1780295112000000,
+      "trend": -1
+    },
+    "S09": {
+      "day": "2026-05-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1777605431000000,
+      "trend": 1
+    },
+    "S10": {
+      "day": "2026-04-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1775025029000000,
+      "trend": -1
+    },
+    "S11": {
+      "day": "2026-05-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1777666887000000,
+      "trend": -1
+    },
+    "S12": {
+      "day": "2026-06-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1780342175000000,
+      "trend": 1
+    },
+    "S13": {
+      "day": "2026-06-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1780315202000000,
+      "trend": 1
+    },
+    "S14": {
+      "day": "2026-04-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1775066548000000,
+      "trend": -1
+    },
+    "S15": {
+      "day": "2026-04-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1775023736000000,
+      "trend": 1
+    },
+    "S16": {
+      "day": "2026-05-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1777605433000000,
+      "trend": 1
+    },
+    "S17": {
+      "day": "2026-05-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1777637674000000,
+      "trend": 1
+    },
+    "S18": {
+      "day": "2026-06-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1780296353000000,
+      "trend": 1
+    },
+    "S19": {
+      "day": "2026-06-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1780342178000000,
+      "trend": 1
+    },
+    "S20": {
+      "day": "2026-05-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1777618236000000,
+      "trend": -1
+    },
+    "S21": {
+      "day": "2026-05-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1777677498000000,
+      "trend": -1
+    },
+    "S22": {
+      "day": "2026-04-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1775046986000000,
+      "trend": -1
+    },
+    "S23": {
+      "day": "2026-04-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1775004614000000,
+      "trend": 1
+    },
+    "S24": {
+      "day": "2026-04-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1775004594000000,
+      "trend": 1
+    },
+    "S25": {
+      "day": "2026-06-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1780295423000000,
+      "trend": -1
+    },
+    "S26": {
+      "day": "2026-04-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1775047046000000,
+      "trend": 1
+    },
+    "S27": {
+      "day": "2026-06-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1780315202000000,
+      "trend": 1
+    },
+    "S28": {
+      "day": "2026-05-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1777603664000000,
+      "trend": 1
+    },
+    "S29": {
+      "day": "2026-05-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1777668743000000,
+      "trend": -1
+    },
+    "S30": {
+      "day": "2026-05-01",
+      "symbol": "ETHUSDT",
+      "signal_us": 1777637556000000,
+      "trend": 1
+    },
+    "S31": {
+      "day": "2026-04-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1775004660000000,
+      "trend": 1
+    },
+    "S32": {
+      "day": "2026-05-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1777618237000000,
+      "trend": -1
+    },
+    "S33": {
+      "day": "2026-04-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1775046609000000,
+      "trend": 1
+    },
+    "S34": {
+      "day": "2026-04-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1775066536000000,
+      "trend": -1
+    },
+    "S35": {
+      "day": "2026-04-01",
+      "symbol": "BTCUSDT",
+      "signal_us": 1775024401000000,
+      "trend": 1
+    },
+    "S36": {
+      "day": "2026-06-01",
+      "symbol": "SOLUSDT",
+      "signal_us": 1780272135000000,
+      "trend": 1
+    }
+  }
+}
