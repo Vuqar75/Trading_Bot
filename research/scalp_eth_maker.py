@@ -11,6 +11,7 @@ import pandas as pd
 from .eth_micro_scalp import Execution, HOLD, SEC, next_quote, tick_adjust
 from .scalp_impulse import TEST, signals
 from .scalp_spot_lead import check_sources, read_quotes
+from .scalp_spread_capture import next_cross
 
 
 def crossed(tape, after, before, side, limit, size):
@@ -23,7 +24,8 @@ def crossed(tape, after, before, side, limit, size):
     return None if not len(found) else int(stamps[start+found[0]])
 
 
-def simulate_maker(quotes, tape, events, orientation, delay, receipt_lag, slip, rules):
+def simulate_maker(quotes, tape, events, orientation, delay, receipt_lag, slip, rules,
+                   *, strict_first=False, target_pct=.0035):
     times, bid, ask, bid_size, ask_size = quotes
     fills, skips = [], Counter()
     free = 0
@@ -35,24 +37,34 @@ def simulate_maker(quotes, tape, events, orientation, delay, receipt_lag, slip, 
             skips['funding_window'] += 1
             continue
         q = next_quote(times, stamp+delay)
-        if q is None:
+        if q is None or (strict_first and ask[q]<=bid[q]):
             skips['post_quote_unavailable'] += 1
             continue
         side = flow*orientation
         entry = (bid if side==1 else ask)[q]
         qty = np.floor(rules.max_notional/entry*1000+1e-8)/1000
         stop = tick_adjust(entry*(1-side*.0025), -side, 0.)
-        target = tick_adjust(entry*(1+side*.0035), side, 0.)
+        target = tick_adjust(entry*(1+side*target_pct), side, 0.)
         protective = tick_adjust(stop, -side, slip)
         if qty*entry < 20 or qty*(abs(entry-protective)+entry*.0002+protective*.0005)>5:
             skips['risk_or_minimum'] += 1
             continue
 
         resting_at = int(times[q])
-        opened = crossed(tape, resting_at, resting_at+10*SEC, side, entry, qty)
+        expiry = resting_at+10*SEC
+        if strict_first:
+            first = next_cross(tape, resting_at, expiry, side, entry)
+            opened = first[0] if first is not None else None
+            if first is not None and first[1]<qty:
+                fills.append({'signal_us':stamp, 'side':side, 'entry_us':opened,
+                              'status':'unknown_entry', 'detail':'possible_partial_entry'})
+                free = opened+HOLD+delay+2*SEC
+                continue
+        else:
+            opened = crossed(tape, resting_at, expiry, side, entry, qty)
         if opened is None:
             skips['no_trade_through_before_expiry'] += 1
-            free = resting_at+10*SEC+receipt_lag
+            free = expiry+receipt_lag
             continue
         deadline = opened+HOLD
         notified = opened+receipt_lag
@@ -64,8 +76,25 @@ def simulate_maker(quotes, tape, events, orientation, delay, receipt_lag, slip, 
         reason = 'SL' if len(hits) else 'TIME'
         tp_quote = next_quote(times, notified+delay)
         target_fill = None
-        if tp_quote is not None and times[tp_quote]<trigger and side*(target-exit_side[tp_quote])>0:
-            target_fill = crossed(tape, int(times[tp_quote]), trigger-receipt_lag-1, -side, target, qty)
+        uncertain = None
+        if (tp_quote is not None and times[tp_quote]<trigger
+                and side*(target-exit_side[tp_quote])>0
+                and (not strict_first or ask[tp_quote]>bid[tp_quote])):
+            posted = int(times[tp_quote])
+            if strict_first:
+                protective_at = max(trigger, notified)+delay
+                close_quote = next_quote(times, protective_at)
+                cancel_until = protective_at if close_quote is None else int(times[close_quote])
+                first = next_cross(tape, posted, cancel_until, -side, target)
+                if first is not None:
+                    if first[0]+receipt_lag>=trigger:
+                        uncertain = 'target_cancel_race'
+                    elif first[1]<qty:
+                        uncertain = 'possible_partial_target'
+                    else:
+                        target_fill = first[0]
+            else:
+                target_fill = crossed(tape, posted, trigger-receipt_lag-1, -side, target, qty)
         if target_fill is not None:
             observed = target_fill+receipt_lag
             finish = next_quote(times, observed)
@@ -78,8 +107,11 @@ def simulate_maker(quotes, tape, events, orientation, delay, receipt_lag, slip, 
         gap = (finish is None or begin>=len(times) or times[begin]-opened>2*SEC
                or np.any(np.diff(times[begin:finish+1])>2*SEC))
         size = bid_size if side==1 else ask_size
-        if gap or (reason!='TP' and qty>size[finish]):
-            fills.append({'signal_us':stamp, 'side':side, 'entry_us':opened, 'status':'unknown_exit'})
+        if uncertain or gap or (reason!='TP' and qty>size[finish]):
+            event = {'signal_us':stamp, 'side':side, 'entry_us':opened, 'status':'unknown_exit'}
+            if uncertain:
+                event['detail'] = uncertain
+            fills.append(event)
             free = deadline+delay+2*SEC
             continue
         free = int(times[finish])
