@@ -2,7 +2,6 @@
 import argparse
 import hashlib
 import json
-from collections import Counter
 from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
@@ -112,6 +111,7 @@ def check_sources(folder, files):
             with (folder/name).open('rb') as f:
                 if hashlib.file_digest(f,'sha256').hexdigest()!=item['sha256']:
                     raise ValueError('source_hash_mismatch')
+
 def evaluate(folder, markets, training, testing, read_case):
     features, labels = [], []
     counts = {}
