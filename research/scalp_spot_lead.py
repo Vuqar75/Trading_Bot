@@ -22,8 +22,8 @@ MARKETS = {
 MODES = (('base', 500_000, .00005), ('stress', 1_500_000, .0002))
 
 
-def read_quotes(folder, day, symbol, venue):
-    q = pd.read_csv(folder / f'{day}-{symbol}-{venue}.csv.gz',
+def read_quotes(folder, day, symbol, venue, *, filename=None):
+    q = pd.read_csv(folder / (filename or f'{day}-{symbol}-{venue}.csv.gz'),
                     dtype={'exchange': 'category', 'symbol': 'category'})
     if set(q['symbol'].unique()) != {symbol} or set(q['exchange'].unique()) != {venue}:
         raise ValueError('quote_market_mismatch')

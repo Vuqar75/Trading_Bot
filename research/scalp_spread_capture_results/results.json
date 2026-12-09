@@ -1,0 +1,442 @@
+{
+  "WIFUSDT": {
+    "2026-10-01": {
+      "evidence": {
+        "valid_grid": 260679,
+        "wide_grid": 197,
+        "maximum_spread_bps": 8.220304151253831,
+        "persistent_wide_grid": 69
+      },
+      "sources": {
+        "raw": 349195,
+        "retained": 349188,
+        "trades": 49993,
+        "funding_events": 6
+      },
+      "base": {
+        "1": {
+          "skips": {
+            "spread_disappeared": 17,
+            "busy": 46,
+            "no_first_fill": 6
+          },
+          "fills": []
+        },
+        "2": {
+          "skips": {
+            "spread_disappeared": 17,
+            "busy": 46,
+            "no_first_fill": 6
+          },
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {
+            "spread_disappeared": 23,
+            "busy": 45,
+            "no_first_fill": 1
+          },
+          "fills": []
+        },
+        "2": {
+          "skips": {
+            "spread_disappeared": 23,
+            "busy": 45,
+            "no_first_fill": 1
+          },
+          "fills": []
+        }
+      }
+    },
+    "2026-11-01": {
+      "evidence": {
+        "valid_grid": 219890,
+        "wide_grid": 3,
+        "maximum_spread_bps": 11.370096645820238,
+        "persistent_wide_grid": 1
+      },
+      "sources": {
+        "raw": 203340,
+        "retained": 203340,
+        "trades": 11671,
+        "funding_events": 6
+      },
+      "base": {
+        "1": {
+          "skips": {
+            "spread_disappeared": 1
+          },
+          "fills": []
+        },
+        "2": {
+          "skips": {
+            "spread_disappeared": 1
+          },
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {
+            "spread_disappeared": 1
+          },
+          "fills": []
+        },
+        "2": {
+          "skips": {
+            "spread_disappeared": 1
+          },
+          "fills": []
+        }
+      }
+    },
+    "2026-12-01": {
+      "evidence": {
+        "valid_grid": 269918,
+        "wide_grid": 22,
+        "maximum_spread_bps": 14.705882352941597,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 340551,
+        "retained": 340551,
+        "trades": 19543,
+        "funding_events": 6
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    }
+  },
+  "1000PEPEUSDT": {
+    "2026-10-01": {
+      "evidence": {
+        "valid_grid": 338402,
+        "wide_grid": 1,
+        "maximum_spread_bps": 12.012556521344385,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 918384,
+        "retained": 918379,
+        "trades": 443645,
+        "funding_events": 3
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-11-01": {
+      "evidence": {
+        "valid_grid": 341038,
+        "wide_grid": 0,
+        "maximum_spread_bps": 4.514765334810781,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 971310,
+        "retained": 971310,
+        "trades": 491601,
+        "funding_events": 3
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-12-01": {
+      "evidence": {
+        "valid_grid": 343623,
+        "wide_grid": 2,
+        "maximum_spread_bps": 19.025172859313415,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 1368775,
+        "retained": 1368775,
+        "trades": 781074,
+        "funding_events": 3
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    }
+  },
+  "ORDIUSDT": {
+    "2026-10-01": {
+      "evidence": {
+        "valid_grid": 229503,
+        "wide_grid": 1,
+        "maximum_spread_bps": 13.192612137203668,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 264848,
+        "retained": 264848,
+        "trades": 35943,
+        "funding_events": 6
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-11-01": {
+      "evidence": {
+        "valid_grid": 163996,
+        "wide_grid": 0,
+        "maximum_spread_bps": 5.780346820808613,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 134557,
+        "retained": 134557,
+        "trades": 12204,
+        "funding_events": 6
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-12-01": {
+      "evidence": {
+        "valid_grid": 200184,
+        "wide_grid": 0,
+        "maximum_spread_bps": 7.719027402548142,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 203397,
+        "retained": 203397,
+        "trades": 14754,
+        "funding_events": 6
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    }
+  },
+  "SOLUSDT": {
+    "2026-10-01": {
+      "evidence": {
+        "valid_grid": 344400,
+        "wide_grid": 0,
+        "maximum_spread_bps": 3.396739130435314,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 1643944,
+        "retained": 1642467,
+        "trades": 248215,
+        "funding_events": 3
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-11-01": {
+      "evidence": {
+        "valid_grid": 344166,
+        "wide_grid": 0,
+        "maximum_spread_bps": 2.120665889088752,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 1184584,
+        "retained": 1184584,
+        "trades": 188112,
+        "funding_events": 3
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-12-01": {
+      "evidence": {
+        "valid_grid": 344989,
+        "wide_grid": 0,
+        "maximum_spread_bps": 4.1059330732910615,
+        "persistent_wide_grid": 0
+      },
+      "sources": {
+        "raw": 1638086,
+        "retained": 1638086,
+        "trades": 242533,
+        "funding_events": 3
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    }
+  }
+}

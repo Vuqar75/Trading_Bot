@@ -1,0 +1,242 @@
+{
+  "2026-10-01-WIFUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/WIFUSDT.csv.gz",
+    "sha256": "375d58f7eb12cfb894e16ef9c53d78d78ff927cc5422bfac6da77e4c688fd115",
+    "size": 4839813
+  },
+  "2026-10-01-WIFUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/WIFUSDT/WIFUSDT-aggTrades-2026-10-01.zip",
+    "sha256": "8eb505793d9ca3359bdd19cd06123a2b584bf2daefc7466278b014f4c4fbd043",
+    "size": 801322
+  },
+  "2026-10-01-WIFUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/WIFUSDT/WIFUSDT-aggTrades-2026-10-01.zip.CHECKSUM",
+    "sha256": "b6e77c27984cbb72fa53e44553b7a8a6831afb8777acddf1197d7551ee6e9724",
+    "size": 99
+  },
+  "2026-10-01-WIFUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=WIFUSDT&startTime=1790812800000&endTime=1790899199999&limit=100",
+    "sha256": "218aba550739bc9d886f35c49a17ecc7984d1dc0ff3683216730015f81849611",
+    "size": 733
+  },
+  "2026-10-01-1000PEPEUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/1000PEPEUSDT.csv.gz",
+    "sha256": "eebb587eefab20c0cb6ca822f548836c5506ea395f6f52edd96e19189e016ddf",
+    "size": 13565599
+  },
+  "2026-10-01-1000PEPEUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/1000PEPEUSDT/1000PEPEUSDT-aggTrades-2026-10-01.zip",
+    "sha256": "85a8397f868289b6685f794da8eab844674b6912d44285b8f9ba542d4b15a6ce",
+    "size": 6668150
+  },
+  "2026-10-01-1000PEPEUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/1000PEPEUSDT/1000PEPEUSDT-aggTrades-2026-10-01.zip.CHECKSUM",
+    "sha256": "b2723b3831c22271a1fdac60d189b9e0b8166a22217e7fd1555fb72ab3f269d1",
+    "size": 104
+  },
+  "2026-10-01-1000PEPEUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=1000PEPEUSDT&startTime=1790812800000&endTime=1790899199999&limit=100",
+    "sha256": "d40e009f66f9ee2c64fffc65abdecc67de770c66d5060a82106db575320b6c42",
+    "size": 384
+  },
+  "2026-10-01-ORDIUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/ORDIUSDT.csv.gz",
+    "sha256": "d93a452982cd7607108c38da3135e991f30a429dd65ac2a25cec5f6b4025177a",
+    "size": 3406120
+  },
+  "2026-10-01-ORDIUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ORDIUSDT/ORDIUSDT-aggTrades-2026-10-01.zip",
+    "sha256": "4953cb7167d4d0344e3e6680fc63189b189b0a40b89e66051ad34e10f1bc5a78",
+    "size": 535132
+  },
+  "2026-10-01-ORDIUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ORDIUSDT/ORDIUSDT-aggTrades-2026-10-01.zip.CHECKSUM",
+    "sha256": "4c87d653cea650cf41a23b82e653c096854023c275c53f6b75d27e9a583dd693",
+    "size": 100
+  },
+  "2026-10-01-ORDIUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ORDIUSDT&startTime=1790812800000&endTime=1790899199999&limit=100",
+    "sha256": "5ff41c9003412c83dfc58b0990803f7d5100174f8d48f0e82489ed326298abb4",
+    "size": 740
+  },
+  "2026-10-01-SOLUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/SOLUSDT.csv.gz",
+    "sha256": "89109b4a2dc0286d1fadd6c29e37b8f53470b2e6fa6c129253b999d2a2c1457f",
+    "size": 22425580
+  },
+  "2026-10-01-SOLUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/SOLUSDT/SOLUSDT-aggTrades-2026-10-01.zip",
+    "sha256": "08dfd2a5645eefce70f3e29e3f39701d07d987b6236690ad7cf98a19a98f5e49",
+    "size": 3717454
+  },
+  "2026-10-01-SOLUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/SOLUSDT/SOLUSDT-aggTrades-2026-10-01.zip.CHECKSUM",
+    "sha256": "1e3530dd46b806d7eb5be1d4455372748d7a1df9aef2d4e7da2ce1b440f37ea8",
+    "size": 99
+  },
+  "2026-10-01-SOLUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOLUSDT&startTime=1790812800000&endTime=1790899199999&limit=100",
+    "sha256": "0e6080e913b6071100df5f08c39a0796a6f30e0888c26582b2c4be4e31c7a3a7",
+    "size": 375
+  },
+  "2026-11-01-WIFUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/WIFUSDT.csv.gz",
+    "sha256": "3ddc5806d3e4e42c9e22f55ef08dd302efe485dc48fc94ba9da83cdf3fa959c4",
+    "size": 2684553
+  },
+  "2026-11-01-WIFUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/WIFUSDT/WIFUSDT-aggTrades-2026-11-01.zip",
+    "sha256": "45ce27be235cdaa70059339a5ff2ccd6ac6b9880fc7ccce8255e3efe467f4b29",
+    "size": 186035
+  },
+  "2026-11-01-WIFUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/WIFUSDT/WIFUSDT-aggTrades-2026-11-01.zip.CHECKSUM",
+    "sha256": "8cd273dfe13c61a65a3168f0c6f71de9bd5a0b36a0461a6662faa260b530469d",
+    "size": 99
+  },
+  "2026-11-01-WIFUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=WIFUSDT&startTime=1793491200000&endTime=1793577599999&limit=100",
+    "sha256": "55b70d43a303f5461929869d73e87580c348ac93305a9b7badd32ba0e2516927",
+    "size": 733
+  },
+  "2026-11-01-1000PEPEUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/1000PEPEUSDT.csv.gz",
+    "sha256": "98a00b2df4292822bfe8d7c40cc80a213a5ea65617c1cc4dafe7e7d91a771096",
+    "size": 13902412
+  },
+  "2026-11-01-1000PEPEUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/1000PEPEUSDT/1000PEPEUSDT-aggTrades-2026-11-01.zip",
+    "sha256": "8f4a2a5ed24a448715c36b6b90f6e28123f7bb7c110eab6e4c565209edece5b6",
+    "size": 7269461
+  },
+  "2026-11-01-1000PEPEUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/1000PEPEUSDT/1000PEPEUSDT-aggTrades-2026-11-01.zip.CHECKSUM",
+    "sha256": "d6b816b03ed918ec6c82e82e6ce8eac3b42be3594daeb68b307bc7958f0ed86d",
+    "size": 104
+  },
+  "2026-11-01-1000PEPEUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=1000PEPEUSDT&startTime=1793491200000&endTime=1793577599999&limit=100",
+    "sha256": "2c042c647ad347af2cc6c025d7cb3d68ed9860c8bcc938822c6c5126d104285a",
+    "size": 383
+  },
+  "2026-11-01-ORDIUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/ORDIUSDT.csv.gz",
+    "sha256": "eb7651d3a029ebe3b679932341374e134a70f4c3e36cf9154f0b209926df543e",
+    "size": 1711520
+  },
+  "2026-11-01-ORDIUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ORDIUSDT/ORDIUSDT-aggTrades-2026-11-01.zip",
+    "sha256": "30b3363593c00a2ca3d7cc957d9184ab92b3dec766c1e5f34c650c73bb11bf7e",
+    "size": 184718
+  },
+  "2026-11-01-ORDIUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ORDIUSDT/ORDIUSDT-aggTrades-2026-11-01.zip.CHECKSUM",
+    "sha256": "dfcd023da04f92a1c2a640720fb860012147719dbcad31594e8319571beff6a6",
+    "size": 100
+  },
+  "2026-11-01-ORDIUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ORDIUSDT&startTime=1793491200000&endTime=1793577599999&limit=100",
+    "sha256": "59878567963cb01c04e8fcf3ac9a576a5099188447e0c8fd862eefa8e9e5ece3",
+    "size": 739
+  },
+  "2026-11-01-SOLUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/SOLUSDT.csv.gz",
+    "sha256": "e8cd4afc103adf440e7bac44566abc2ff295ac289f8c97c87db1876be200587a",
+    "size": 15483912
+  },
+  "2026-11-01-SOLUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/SOLUSDT/SOLUSDT-aggTrades-2026-11-01.zip",
+    "sha256": "f3475b004233665a23291927813e3f18ba97d7affa9aa4c4318f5525c44830ed",
+    "size": 2644625
+  },
+  "2026-11-01-SOLUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/SOLUSDT/SOLUSDT-aggTrades-2026-11-01.zip.CHECKSUM",
+    "sha256": "b1bd90f46d9b5c107212581728abd1d5335141310ac13a6a9eb71eaedb020971",
+    "size": 99
+  },
+  "2026-11-01-SOLUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOLUSDT&startTime=1793491200000&endTime=1793577599999&limit=100",
+    "sha256": "86ef55295b62b6d6c3180b439f4b8ecc8de9e29a8b96faf9ca2db012e510260b",
+    "size": 370
+  },
+  "2026-12-01-WIFUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/WIFUSDT.csv.gz",
+    "sha256": "c226155322b407df0b04eb8c7cf9f03ce851f3debf1dd6aa5fe8b0e5eed6de44",
+    "size": 4534043
+  },
+  "2026-12-01-WIFUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/WIFUSDT/WIFUSDT-aggTrades-2026-12-01.zip",
+    "sha256": "7b4e0c6a40cdb7fee8859cece45a3e78ea276058da51a67f07fce50cd016c1ae",
+    "size": 306320
+  },
+  "2026-12-01-WIFUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/WIFUSDT/WIFUSDT-aggTrades-2026-12-01.zip.CHECKSUM",
+    "sha256": "17fba51de1908584fe4bf0977f6dc7aac5f078ff1ffd3e9b24fe572558469528",
+    "size": 99
+  },
+  "2026-12-01-WIFUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=WIFUSDT&startTime=1796083200000&endTime=1796169599999&limit=100",
+    "sha256": "15b7036043f399f79ac52650724172abe884b371271f6f5ee9d31d809b25a2ce",
+    "size": 733
+  },
+  "2026-12-01-1000PEPEUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/1000PEPEUSDT.csv.gz",
+    "sha256": "3fa7a488541a1ed47da641a2bd17eb3e7b6bdcb9b8808749c681f401eed48635",
+    "size": 20061716
+  },
+  "2026-12-01-1000PEPEUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/1000PEPEUSDT/1000PEPEUSDT-aggTrades-2026-12-01.zip",
+    "sha256": "e43afbb48def067e41c2efa57f2a59d0836725ff5e5481d9130b511e6a28310a",
+    "size": 11657338
+  },
+  "2026-12-01-1000PEPEUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/1000PEPEUSDT/1000PEPEUSDT-aggTrades-2026-12-01.zip.CHECKSUM",
+    "sha256": "590ad82081c2c5df820992e29ba215f9091a880490e0a63e82b57cd60a7ee4d7",
+    "size": 104
+  },
+  "2026-12-01-1000PEPEUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=1000PEPEUSDT&startTime=1796083200000&endTime=1796169599999&limit=100",
+    "sha256": "60d5c211f8599a091b0c25e07e19e25e323f8471b9f06b6a63e9da3dbb94ae1d",
+    "size": 383
+  },
+  "2026-12-01-ORDIUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/ORDIUSDT.csv.gz",
+    "sha256": "21e0bf3ff40689c7b508631a37ae672a44e64881359b34e881524c2005e370a0",
+    "size": 2549104
+  },
+  "2026-12-01-ORDIUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ORDIUSDT/ORDIUSDT-aggTrades-2026-12-01.zip",
+    "sha256": "05b3e7e9db972fd2353e6bb62c45e092fc08fbec4872bc2d2aa5a7d35d3def4e",
+    "size": 227227
+  },
+  "2026-12-01-ORDIUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ORDIUSDT/ORDIUSDT-aggTrades-2026-12-01.zip.CHECKSUM",
+    "sha256": "3fbd8a3e024b7848e2cd63a968c9d5dbb6095f0abb10f93a2cf69e67dbbf0ef6",
+    "size": 100
+  },
+  "2026-12-01-ORDIUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ORDIUSDT&startTime=1796083200000&endTime=1796169599999&limit=100",
+    "sha256": "a46900ec03cc3ae467f1c0825fd0c06505fa0c3de4d9324f33584779c8a2ecc9",
+    "size": 739
+  },
+  "2026-12-01-SOLUSDT.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/SOLUSDT.csv.gz",
+    "sha256": "2cc7baf51fa33a96f6adf218f3409aa2e16dcbadc574924dae22624880bb49f0",
+    "size": 22676038
+  },
+  "2026-12-01-SOLUSDT.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/SOLUSDT/SOLUSDT-aggTrades-2026-12-01.zip",
+    "sha256": "4ac2f4a7c609c0cf016b71751e79398c8d4c3293b966b62e1aadf6e156a5aa47",
+    "size": 3530833
+  },
+  "2026-12-01-SOLUSDT.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/SOLUSDT/SOLUSDT-aggTrades-2026-12-01.zip.CHECKSUM",
+    "sha256": "96b0728046f2474f2ccf86e8f9255ab6289bf133c74d29996a1f5d681bbf891d",
+    "size": 99
+  },
+  "2026-12-01-SOLUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOLUSDT&startTime=1796083200000&endTime=1796169599999&limit=100",
+    "sha256": "712bbb49bf5c59f7de355bb229af13b0d5839a8e846f6c9ed2a200dedc516e1a",
+    "size": 370
+  }
+}
