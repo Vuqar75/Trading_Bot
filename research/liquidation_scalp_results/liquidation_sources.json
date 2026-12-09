@@ -1,0 +1,92 @@
+{
+  "2026-07-01-BTCUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/07/01/BTCUSDT.csv.gz",
+    "sha256": "d5e69e832af0a4fa2a71f01a87f483ec6933cd1cef14b7c06beda9594e5d41b4",
+    "size": 26384
+  },
+  "2026-07-01-ETHUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/07/01/ETHUSDT.csv.gz",
+    "sha256": "98e4e713b492ca05ec00db25e34bbde47b9a9a7d357e12debd8fb2ddcf8d47e7",
+    "size": 22322
+  },
+  "2026-07-01-SOLUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/07/01/SOLUSDT.csv.gz",
+    "sha256": "83a19476acb3aee926a0ed5d41defb19b4feddda0a1b9113b56cbc085b248cfe",
+    "size": 13509
+  },
+  "2026-08-01-BTCUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/08/01/BTCUSDT.csv.gz",
+    "sha256": "6d2d4066440177d6dba4d1ca05cdaf2a5932141695f7266284788f626455df38",
+    "size": 6201
+  },
+  "2026-08-01-ETHUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/08/01/ETHUSDT.csv.gz",
+    "sha256": "e3d5a6febaffeb5f4ffa941093fb74285b7e6851d439a8e9dfeb207536df38fc",
+    "size": 7513
+  },
+  "2026-08-01-SOLUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/08/01/SOLUSDT.csv.gz",
+    "sha256": "c2d0f89bea598e02b2e96108b02a1b3f4d70e7283ef22fe3e91cde9558dbcfb5",
+    "size": 4003
+  },
+  "2026-09-01-BTCUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/09/01/BTCUSDT.csv.gz",
+    "sha256": "6b0582b6e1496215563af1776d2524493a047635f4efc575b70a2109859a975e",
+    "size": 18050
+  },
+  "2026-09-01-ETHUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/09/01/ETHUSDT.csv.gz",
+    "sha256": "e68660db2fce43bc53be6955f5dbaa0b2fb8bbbf3bf6bff6a6c4c9ed4ed0f0e3",
+    "size": 17162
+  },
+  "2026-09-01-SOLUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/09/01/SOLUSDT.csv.gz",
+    "sha256": "02fff5877e4e1ae09984b9474a84d9d9d57182289962853647c62d9daf19bb9f",
+    "size": 9170
+  },
+  "2026-10-01-BTCUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/10/01/BTCUSDT.csv.gz",
+    "sha256": "130b50be16eeb54d44f59788a534818f2806295cb5f8be564cfc0a1113d93a68",
+    "size": 13404
+  },
+  "2026-10-01-ETHUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/10/01/ETHUSDT.csv.gz",
+    "sha256": "69bc96ddfb5851faa0dc5dafa52f3e8f44a95af9129690b936d502504889235b",
+    "size": 12261
+  },
+  "2026-10-01-SOLUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/10/01/SOLUSDT.csv.gz",
+    "sha256": "cd9417d8c1d4867c6b250e54e38b344214a1e3394d745b1a25de898ee177f906",
+    "size": 5692
+  },
+  "2026-11-01-BTCUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/11/01/BTCUSDT.csv.gz",
+    "sha256": "f8852a931b9988407b82eca002ed9ab286b0908ba0e003715652cace4c270647",
+    "size": 6619
+  },
+  "2026-11-01-ETHUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/11/01/ETHUSDT.csv.gz",
+    "sha256": "ba004a214808681c54452c0bb3eb484a52624ff7f6a8f57353583947fad553fa",
+    "size": 6256
+  },
+  "2026-11-01-SOLUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/11/01/SOLUSDT.csv.gz",
+    "sha256": "327f257d694726d8232d81de407836dcb9e9ff10fddc466a420d2d1573394ce8",
+    "size": 4350
+  },
+  "2026-12-01-BTCUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/12/01/BTCUSDT.csv.gz",
+    "sha256": "28b624b5ea1d57bd42168717060f786ac20de9d44a6f059b32eda819c39d1fd2",
+    "size": 23825
+  },
+  "2026-12-01-ETHUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/12/01/ETHUSDT.csv.gz",
+    "sha256": "14d4b18edb9d7acdebbc9479e8a7cfb674cab4191d3bbe2091c63f44dfa38323",
+    "size": 21785
+  },
+  "2026-12-01-SOLUSDT-liq.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/liquidations/2026/12/01/SOLUSDT.csv.gz",
+    "sha256": "ef20541bd6ae1021cde8ac4f14063a48e4f765c6dc24588dd3a745e682018db8",
+    "size": 6547
+  }
+}
