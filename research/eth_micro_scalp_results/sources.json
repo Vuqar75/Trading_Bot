@@ -1,0 +1,47 @@
+{
+  "2026-10-01.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/ETHUSDT.csv.gz",
+    "sha256": "5e70a888ffc46fe6716331c2de67d6336986fa929992d286f44e0c3aab2507e8",
+    "bytes": 30812625
+  },
+  "2026-10-01.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-10-01.zip",
+    "sha256": "acca9bf46c51f08fa63ca8f89a2e58bf3502aece850a4839bc6e7a6654d1ee59",
+    "bytes": 14451217
+  },
+  "2026-10-01.zip.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-10-01.zip.CHECKSUM",
+    "sha256": "cc29758f33db3062b0667a5cebbd99ad9f10f7b918e9b8a21ae1dd7867da6678",
+    "bytes": 99
+  },
+  "2026-11-01.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/ETHUSDT.csv.gz",
+    "sha256": "798bbed224a71fef1e4ece89d2c5255d6cd0526efd43c01d1f55b3b4a26cec7b",
+    "bytes": 20477484
+  },
+  "2026-11-01.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-11-01.zip",
+    "sha256": "0364d84c58b57a79d0ab069611a40b1c17e455587a20cdb17d2c9f814f5d446c",
+    "bytes": 5812244
+  },
+  "2026-11-01.zip.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-11-01.zip.CHECKSUM",
+    "sha256": "e7dd752626d9347eea63174dff026fe49bd66f5cd05a89a89b1d3f9a5b2f3aca",
+    "bytes": 99
+  },
+  "2026-12-01.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/ETHUSDT.csv.gz",
+    "sha256": "e7ce594cd4ff332aa5194ee89986435db802097735bd2b76a36bf0baa57eb246",
+    "bytes": 35319557
+  },
+  "2026-12-01.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-12-01.zip",
+    "sha256": "00a722ba1fc4ce47e9e815bf9c63fe20d1ae2526fc1a08cba4b2efaa4bf60569",
+    "bytes": 19409314
+  },
+  "2026-12-01.zip.CHECKSUM": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-12-01.zip.CHECKSUM",
+    "sha256": "525288a67c66bdf80a1b983fe0b39970e6b3df69447019087d544765efd3748d",
+    "bytes": 99
+  }
+}
