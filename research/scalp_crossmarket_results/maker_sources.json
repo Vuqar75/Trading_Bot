@@ -1,0 +1,32 @@
+{
+  "2026-07-01.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-07-01.zip",
+    "sha256": "c1111f352a9eb57f5d1904a4c72ad5f90a967d8d3a43fe5bf19594d0bb82ac2c",
+    "size": 19114861
+  },
+  "2026-08-01.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-08-01.zip",
+    "sha256": "b39caa7a4cec114505f16366f7f413712779f47fd81f5c7cda0001bf9c10cd25",
+    "size": 6083108
+  },
+  "2026-09-01.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-09-01.zip",
+    "sha256": "3c3440d01bf6dac778c803393cc8c592ab2e4be568c2fb7b6f1aab09d741c1aa",
+    "size": 15222094
+  },
+  "2026-10-01.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-10-01.zip",
+    "sha256": "acca9bf46c51f08fa63ca8f89a2e58bf3502aece850a4839bc6e7a6654d1ee59",
+    "size": 14451217
+  },
+  "2026-11-01.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-11-01.zip",
+    "sha256": "0364d84c58b57a79d0ab069611a40b1c17e455587a20cdb17d2c9f814f5d446c",
+    "size": 5812244
+  },
+  "2026-12-01.zip": {
+    "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-12-01.zip",
+    "sha256": "00a722ba1fc4ce47e9e815bf9c63fe20d1ae2526fc1a08cba4b2efaa4bf60569",
+    "size": 19409314
+  }
+}

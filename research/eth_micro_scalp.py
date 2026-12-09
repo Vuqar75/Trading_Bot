@@ -4,6 +4,7 @@ import hashlib
 import json
 from collections import Counter
 from datetime import datetime, timezone
+from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
@@ -60,9 +61,28 @@ def opportunities(day_start, quotes, trades, lag):
             yield int(stamp), side
 
 
-def tick_adjust(price, side, cost):
-    units = price * (1+side*cost) * 100
-    return (np.ceil(units-1e-8) if side == 1 else np.floor(units+1e-8))/100
+@dataclass(frozen=True)
+class Execution:
+    tick: float = .01
+    step: float = .001
+    minimum: float = 20
+    hold: int = HOLD
+    collateral: float | None = None
+    leverage: int = 1
+    stop_pct: float = .002
+    target_pct: float = .003
+
+    @property
+    def max_notional(self):
+        if self.collateral is None:
+            return 100
+        return min(100, self.collateral / (1/self.leverage + .0026))
+
+
+def tick_adjust(price, side, cost, tick=.01):
+    scale = round(1/tick)
+    units = price * (1+side*cost) * scale
+    return (np.ceil(units-1e-8) if side == 1 else np.floor(units+1e-8))/scale
 
 
 def next_quote(receipt, stamp):
@@ -72,7 +92,7 @@ def next_quote(receipt, stamp):
     return idx
 
 
-def simulate(quotes, events, orientation, latency, slip):
+def simulate(quotes, events, orientation, latency, slip, *, rules=Execution()):
     receipt, bid, ask, bid_size, ask_size = quotes
     fills = []
     skips = Counter()
@@ -82,7 +102,7 @@ def simulate(quotes, events, orientation, latency, slip):
             skips['occupied'] += 1
             continue
         # The scheduled funding time is exact to within an operational margin.
-        if (stamp-2*SEC)//(8*3600*SEC) != (stamp+HOLD+6*SEC)//(8*3600*SEC):
+        if (stamp-2*SEC)//(8*3600*SEC) != (stamp+rules.hold+6*SEC)//(8*3600*SEC):
             skips['funding_window'] += 1
             continue
         start = next_quote(receipt, stamp+latency)
@@ -90,10 +110,11 @@ def simulate(quotes, events, orientation, latency, slip):
             skips['entry_quote_unavailable'] += 1
             continue
         side = flow*orientation
-        entry = tick_adjust((ask if side == 1 else bid)[start], side, slip)
-        qty = np.floor(100/entry*1000+1e-8)/1000
-        adverse_exit = tick_adjust(entry*(1-side*.002), -side, slip)
-        if qty*entry < 20 or qty*(abs(entry-adverse_exit)+(entry+adverse_exit)*.0005) > 5:
+        entry = tick_adjust((ask if side == 1 else bid)[start], side, slip, rules.tick)
+        scale = round(1/rules.step)
+        qty = np.floor(rules.max_notional/entry*scale+1e-8)/scale
+        adverse_exit = tick_adjust(entry*(1-side*rules.stop_pct), -side, slip, rules.tick)
+        if qty*entry < rules.minimum or qty*(abs(entry-adverse_exit)+(entry+adverse_exit)*.0005) > 5:
             skips['risk_or_minimum'] += 1
             continue
         if qty > (ask_size if side == 1 else bid_size)[start]:
@@ -101,12 +122,12 @@ def simulate(quotes, events, orientation, latency, slip):
             continue
 
         opened = int(receipt[start])
-        deadline = opened+HOLD
+        deadline = opened+rules.hold
         ending = int(np.searchsorted(receipt, deadline))
         close_side = bid if side == 1 else ask
         current = close_side[start:ending]
-        stops = side*(current-entry) <= -entry*.002
-        targets = side*(current-entry) >= entry*.003
+        stops = side*(current-entry) <= -entry*rules.stop_pct
+        targets = side*(current-entry) >= entry*rules.target_pct
         hits = np.flatnonzero(stops | targets)
         if len(hits):
             offset = int(hits[0])
@@ -121,7 +142,7 @@ def simulate(quotes, events, orientation, latency, slip):
             fills.append({'signal_us': stamp, 'side': side, 'entry_us': opened, 'status': 'unknown_exit'})
             free = deadline + latency + SEC
             continue
-        exit_ = tick_adjust(close_side[finish], -side, slip)
+        exit_ = tick_adjust(close_side[finish], -side, slip, rules.tick)
         raw = side*qty*((bid[finish]+ask[finish]-bid[start]-ask[start])/2)
         gross = side*qty*(exit_-entry)
         fee = qty*(entry+exit_)*.0005

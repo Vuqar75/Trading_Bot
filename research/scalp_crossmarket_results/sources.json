@@ -1,0 +1,122 @@
+{
+  "2026-09-01-BTCUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/09/01/BTCUSDT.csv.gz",
+    "sha256": "d458e7dbc10aa0b626379c0a9904a43efe6fe49587de47dfba9b79d0ca892055",
+    "size": 9309013
+  },
+  "2026-09-01-BTCUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/09/01/BTCUSDT.csv.gz",
+    "sha256": "9ba4b4763cf5ad96f501815764eefdfb840ae97bbed6f2c7d019e303da4cd4c8",
+    "size": 24635179
+  },
+  "2026-09-01-ETHUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/09/01/ETHUSDT.csv.gz",
+    "sha256": "fdf439e53705143765e31d4b9c8dbcfdef4ce9f1ff1347de83d3a6e871b6b614",
+    "size": 7301501
+  },
+  "2026-09-01-ETHUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/09/01/ETHUSDT.csv.gz",
+    "sha256": "b997a8d9d2aa93bb2f427f0a06232816082c1a48804f23e404524e0b88693ed3",
+    "size": 29367897
+  },
+  "2026-09-01-SOLUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/09/01/SOLUSDT.csv.gz",
+    "sha256": "a7e974921eb8135cf6fe2a86d4669f7ca81ce30f91248c60df582544c8c7bbc1",
+    "size": 5092004
+  },
+  "2026-09-01-SOLUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/09/01/SOLUSDT.csv.gz",
+    "sha256": "e0b7671876fe2df6c05f97f64450d99fa71c3ef0585784a79d94c03a74b93cc8",
+    "size": 20119039
+  },
+  "2026-10-01-BTCUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/10/01/BTCUSDT.csv.gz",
+    "sha256": "c40e1dffc1101944e27ab02f719ff5eb07b2305a09a6a5bdf1782e2856bb6080",
+    "size": 9250841
+  },
+  "2026-10-01-BTCUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/BTCUSDT.csv.gz",
+    "sha256": "b7b1cabb3899db6d1a91ba87920a6a4a5dd5786a3fe2eb133ea781ec84c94d34",
+    "size": 24034504
+  },
+  "2026-10-01-ETHUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/10/01/ETHUSDT.csv.gz",
+    "sha256": "f04f97ac12bf97dcbaeed14bb6dda58afa2878fbe32b3664c2a5335ec5c1989c",
+    "size": 7143136
+  },
+  "2026-10-01-ETHUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/ETHUSDT.csv.gz",
+    "sha256": "5e70a888ffc46fe6716331c2de67d6336986fa929992d286f44e0c3aab2507e8",
+    "size": 30812625
+  },
+  "2026-10-01-SOLUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/10/01/SOLUSDT.csv.gz",
+    "sha256": "31d56e815552312406d7d9fc910a85fa2e3385dfbb62308c04e374a944fe6a0c",
+    "size": 5607516
+  },
+  "2026-10-01-SOLUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/SOLUSDT.csv.gz",
+    "sha256": "89109b4a2dc0286d1fadd6c29e37b8f53470b2e6fa6c129253b999d2a2c1457f",
+    "size": 22425580
+  },
+  "2026-11-01-BTCUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/11/01/BTCUSDT.csv.gz",
+    "sha256": "9ce90899c3c354c6dadaf0bb6410a041f3c56cc8cff6c5669c34ac5fc1f072f6",
+    "size": 6036835
+  },
+  "2026-11-01-BTCUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/BTCUSDT.csv.gz",
+    "sha256": "d06e2c9e412b2de4b38c1880a515a7cf85a9aea4c02966fa5f900762e155788b",
+    "size": 17613470
+  },
+  "2026-11-01-ETHUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/11/01/ETHUSDT.csv.gz",
+    "sha256": "e1107e13034ea47afdb7c28327ba8d4d17f2031d9b757e31676406a4f66b6fe8",
+    "size": 4498776
+  },
+  "2026-11-01-ETHUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/ETHUSDT.csv.gz",
+    "sha256": "798bbed224a71fef1e4ece89d2c5255d6cd0526efd43c01d1f55b3b4a26cec7b",
+    "size": 20477484
+  },
+  "2026-11-01-SOLUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/11/01/SOLUSDT.csv.gz",
+    "sha256": "89b2a2fc57ef49644705c83a2da50d387d0b777fb1babc2200b006de50725ab0",
+    "size": 2777336
+  },
+  "2026-11-01-SOLUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/SOLUSDT.csv.gz",
+    "sha256": "e8cd4afc103adf440e7bac44566abc2ff295ac289f8c97c87db1876be200587a",
+    "size": 15483912
+  },
+  "2026-12-01-BTCUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/12/01/BTCUSDT.csv.gz",
+    "sha256": "eb959d8cf7294dd5ccdb7e043756ffe8c38989a1fc3dbe8bfab10bf242810634",
+    "size": 12043359
+  },
+  "2026-12-01-BTCUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/BTCUSDT.csv.gz",
+    "sha256": "9daa8ca446b88f44c0abc7483c318b505c5aa33217b64386e339b27bebb62d93",
+    "size": 32487085
+  },
+  "2026-12-01-ETHUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/12/01/ETHUSDT.csv.gz",
+    "sha256": "40e5eaf7ee5e6b9e0660d476fe5da123ef2bfe47474f8dbd0014ae114ad98253",
+    "size": 11262025
+  },
+  "2026-12-01-ETHUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/ETHUSDT.csv.gz",
+    "sha256": "e7ce594cd4ff332aa5194ee89986435db802097735bd2b76a36bf0baa57eb246",
+    "size": 35319557
+  },
+  "2026-12-01-SOLUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/12/01/SOLUSDT.csv.gz",
+    "sha256": "71d088c024b6d4e872961e65139db1f71d34e8982bc4e1234a62639279586b89",
+    "size": 5479407
+  },
+  "2026-12-01-SOLUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/SOLUSDT.csv.gz",
+    "sha256": "2cc7baf51fa33a96f6adf218f3409aa2e16dcbadc574924dae22624880bb49f0",
+    "size": 22676038
+  }
+}

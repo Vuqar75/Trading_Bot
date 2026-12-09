@@ -1,0 +1,62 @@
+{
+  "2026-07-01-BTCUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/07/01/BTCUSDT.csv.gz",
+    "sha256": "ff66c4ced54ac9c0a3bfcf79ca941717323bcc0f7c50a452bf9c3b45e8e36ed2",
+    "size": 25766346
+  },
+  "2026-07-01-BTCUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1782864000000&endTime=1782950399999&limit=100",
+    "sha256": "9460a0c046f278a23179dd292dc1b60d1a55f91a47e59ce34c61260a17acf968",
+    "size": 379
+  },
+  "2026-07-01-ETHUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/07/01/ETHUSDT.csv.gz",
+    "sha256": "48d5a212f802506e7aac3b5a5142afb2f8aae45a48084abd549bedeb53ff65e5",
+    "size": 31148462
+  },
+  "2026-07-01-ETHUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1782864000000&endTime=1782950399999&limit=100",
+    "sha256": "3f543455f2edf00521034eed0f5293f613cc10c3fc1c7c51df22eb106f882edd",
+    "size": 376
+  },
+  "2026-07-01-SOLUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/07/01/SOLUSDT.csv.gz",
+    "sha256": "9ccd93eaddd66d3d07c66a4944e74c7e32bbbcb624761b62aa2a861007287274",
+    "size": 24978180
+  },
+  "2026-07-01-SOLUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOLUSDT&startTime=1782864000000&endTime=1782950399999&limit=100",
+    "sha256": "0247227c744c9a8179ad2d9885bd1761fdb167a962b20c81876d492affdcac6f",
+    "size": 370
+  },
+  "2026-08-01-BTCUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/08/01/BTCUSDT.csv.gz",
+    "sha256": "8cf82a51568270dfaf303d8df725596b1748a8dfc79fbc1bc2a0f687dcd2e3b1",
+    "size": 12937638
+  },
+  "2026-08-01-BTCUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1785542400000&endTime=1785628799999&limit=100",
+    "sha256": "b42549cea510df706b82265b3098132e71c8ff7b45466092f07de817927120b8",
+    "size": 379
+  },
+  "2026-08-01-ETHUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/08/01/ETHUSDT.csv.gz",
+    "sha256": "bbd78cb682d9b1b264980978561cec7d78cbacbdac16713d35358551424413e0",
+    "size": 17071715
+  },
+  "2026-08-01-ETHUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1785542400000&endTime=1785628799999&limit=100",
+    "sha256": "f93cd7f216b4af156d2664b37ac23929ee1a635197202191414cbcfc51dcaf29",
+    "size": 376
+  },
+  "2026-08-01-SOLUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/08/01/SOLUSDT.csv.gz",
+    "sha256": "a191d0e582d4e7a4e815751c32f47d3fbdf2d01b655343f9eab94941eec40731",
+    "size": 14992031
+  },
+  "2026-08-01-SOLUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOLUSDT&startTime=1785542400000&endTime=1785628799999&limit=100",
+    "sha256": "f2d2d8e1a75202a8c8e8d9d689934f9c1d20c59e41f295796769c26e81aeca06",
+    "size": 370
+  }
+}
