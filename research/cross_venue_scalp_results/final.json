@@ -1,0 +1,998 @@
+{
+  "BTCUSDT": {
+    "2026-04-01": {
+      "sources": {
+        "binance": {
+          "raw": 1206410,
+          "retained": 1206410
+        },
+        "bybit": {
+          "raw": 1594762,
+          "retained": 1594752
+        },
+        "okx": {
+          "raw": 2557922,
+          "retained": 2557894
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 323236,
+        "max_entry_edge_bps": 15.370549497144559,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 337424,
+        "max_entry_edge_bps": 11.736916357170113,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 322705,
+        "max_entry_edge_bps": 11.096756130919427,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-06-01": {
+      "sources": {
+        "binance": {
+          "raw": 1856790,
+          "retained": 1856787
+        },
+        "bybit": {
+          "raw": 1385460,
+          "retained": 1385460
+        },
+        "okx": {
+          "raw": 633209,
+          "retained": 633209
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 315644,
+        "max_entry_edge_bps": 10.651896037494613,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 322742,
+        "max_entry_edge_bps": 18.176739609865322,
+        "points_above_bps": {
+          "15": 2,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 307082,
+        "max_entry_edge_bps": 10.003005075238658,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-09-01": {
+      "sources": {
+        "binance": {
+          "raw": 1893504,
+          "retained": 1893500
+        },
+        "bybit": {
+          "raw": 1378094,
+          "retained": 1377980
+        },
+        "okx": {
+          "raw": 698508,
+          "retained": 698496
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 321045,
+        "max_entry_edge_bps": 17.48062015503926,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 331574,
+        "max_entry_edge_bps": 13.630490956071384,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 318333,
+        "max_entry_edge_bps": 11.495009153434932,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-11-01": {
+      "sources": {
+        "binance": {
+          "raw": 1439837,
+          "retained": 1439837
+        },
+        "bybit": {
+          "raw": 649728,
+          "retained": 649728
+        },
+        "okx": {
+          "raw": 563434,
+          "retained": 563434
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 264343,
+        "max_entry_edge_bps": 7.047740110097678,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 309828,
+        "max_entry_edge_bps": 5.53937399920823,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 264175,
+        "max_entry_edge_bps": 4.4208551599700385,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-12-01": {
+      "sources": {
+        "binance": {
+          "raw": 2418973,
+          "retained": 2418973
+        },
+        "bybit": {
+          "raw": 2034885,
+          "retained": 2034885
+        },
+        "okx": {
+          "raw": 795162,
+          "retained": 795161
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 337316,
+        "max_entry_edge_bps": 10.559125363380772,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 341835,
+        "max_entry_edge_bps": 14.485885054082992,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 337174,
+        "max_entry_edge_bps": 20.3304791394876,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    }
+  },
+  "ETHUSDT": {
+    "2026-04-01": {
+      "sources": {
+        "binance": {
+          "raw": 1309329,
+          "retained": 1309329
+        },
+        "bybit": {
+          "raw": 1260007,
+          "retained": 1259968
+        },
+        "okx": {
+          "raw": 2985867,
+          "retained": 2985841
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 309961,
+        "max_entry_edge_bps": 15.830121254982732,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 341137,
+        "max_entry_edge_bps": 35.5507549252132,
+        "points_above_bps": {
+          "15": 5,
+          "25": 3,
+          "35": 1
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 308812,
+        "max_entry_edge_bps": 33.142259648597516,
+        "points_above_bps": {
+          "15": 6,
+          "25": 3,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-06-01": {
+      "sources": {
+        "binance": {
+          "raw": 1950379,
+          "retained": 1950342
+        },
+        "bybit": {
+          "raw": 1330035,
+          "retained": 1329996
+        },
+        "okx": {
+          "raw": 707241,
+          "retained": 707241
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 314235,
+        "max_entry_edge_bps": 33.18764806796936,
+        "points_above_bps": {
+          "15": 3,
+          "25": 1,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 335032,
+        "max_entry_edge_bps": 28.79039572781128,
+        "points_above_bps": {
+          "15": 2,
+          "25": 1,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 314712,
+        "max_entry_edge_bps": 27.24879064356145,
+        "points_above_bps": {
+          "15": 1,
+          "25": 1,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-09-01": {
+      "sources": {
+        "binance": {
+          "raw": 2091873,
+          "retained": 2091869
+        },
+        "bybit": {
+          "raw": 1135479,
+          "retained": 1135479
+        },
+        "okx": {
+          "raw": 754614,
+          "retained": 754614
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 303598,
+        "max_entry_edge_bps": 13.520699448867912,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 338471,
+        "max_entry_edge_bps": 12.387378087554968,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 309169,
+        "max_entry_edge_bps": 12.078584751402666,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-11-01": {
+      "sources": {
+        "binance": {
+          "raw": 1542508,
+          "retained": 1542508
+        },
+        "bybit": {
+          "raw": 859047,
+          "retained": 859005
+        },
+        "okx": {
+          "raw": 610251,
+          "retained": 610251
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 299359,
+        "max_entry_edge_bps": 8.338443755211422,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 323657,
+        "max_entry_edge_bps": 11.91847407954194,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 298889,
+        "max_entry_edge_bps": 7.060610232112463,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-12-01": {
+      "sources": {
+        "binance": {
+          "raw": 2406457,
+          "retained": 2406457
+        },
+        "bybit": {
+          "raw": 1986769,
+          "retained": 1986541
+        },
+        "okx": {
+          "raw": 826239,
+          "retained": 826238
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 337054,
+        "max_entry_edge_bps": 16.673245626956934,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 343874,
+        "max_entry_edge_bps": 18.50302294610584,
+        "points_above_bps": {
+          "15": 2,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 338330,
+        "max_entry_edge_bps": 20.68737408665866,
+        "points_above_bps": {
+          "15": 3,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    }
+  },
+  "SOLUSDT": {
+    "2026-04-01": {
+      "sources": {
+        "binance": {
+          "raw": 1088257,
+          "retained": 1088257
+        },
+        "bybit": {
+          "raw": 1089623,
+          "retained": 1089582
+        },
+        "okx": {
+          "raw": 2272702,
+          "retained": 2272702
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 309171,
+        "max_entry_edge_bps": 27.283511269275973,
+        "points_above_bps": {
+          "15": 3,
+          "25": 1,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 338800,
+        "max_entry_edge_bps": 10.71683734222395,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 307669,
+        "max_entry_edge_bps": 21.778584392013745,
+        "points_above_bps": {
+          "15": 3,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-06-01": {
+      "sources": {
+        "binance": {
+          "raw": 1712151,
+          "retained": 1712148
+        },
+        "bybit": {
+          "raw": 958546,
+          "retained": 958546
+        },
+        "okx": {
+          "raw": 537292,
+          "retained": 537292
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 285790,
+        "max_entry_edge_bps": 8.621751447224213,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 307733,
+        "max_entry_edge_bps": 11.212158963498364,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 279909,
+        "max_entry_edge_bps": 17.350353203617885,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-09-01": {
+      "sources": {
+        "binance": {
+          "raw": 1455018,
+          "retained": 1455016
+        },
+        "bybit": {
+          "raw": 986945,
+          "retained": 986945
+        },
+        "okx": {
+          "raw": 655704,
+          "retained": 655696
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 297666,
+        "max_entry_edge_bps": 15.140809528617627,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 325986,
+        "max_entry_edge_bps": 19.186105220641014,
+        "points_above_bps": {
+          "15": 2,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 296641,
+        "max_entry_edge_bps": 16.790123456791317,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-11-01": {
+      "sources": {
+        "binance": {
+          "raw": 1184584,
+          "retained": 1184584
+        },
+        "bybit": {
+          "raw": 719808,
+          "retained": 719808
+        },
+        "okx": {
+          "raw": 548039,
+          "retained": 548039
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 277919,
+        "max_entry_edge_bps": 13.60401841774772,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 312762,
+        "max_entry_edge_bps": 14.911066141229945,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 275931,
+        "max_entry_edge_bps": 9.585685376505282,
+        "points_above_bps": {
+          "15": 0,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    },
+    "2026-12-01": {
+      "sources": {
+        "binance": {
+          "raw": 1638086,
+          "retained": 1638086
+        },
+        "bybit": {
+          "raw": 986276,
+          "retained": 986276
+        },
+        "okx": {
+          "raw": 681519,
+          "retained": 681517
+        }
+      },
+      "binance_bybit": {
+        "paired_grid_points": 300147,
+        "max_entry_edge_bps": 19.283746556473247,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "binance_okx": {
+        "paired_grid_points": 332000,
+        "max_entry_edge_bps": 16.45639056500281,
+        "points_above_bps": {
+          "15": 1,
+          "25": 0,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "bybit_okx": {
+        "paired_grid_points": 302179,
+        "max_entry_edge_bps": 28.649386084584894,
+        "points_above_bps": {
+          "15": 4,
+          "25": 1,
+          "35": 0
+        },
+        "persistent_points": 0
+      },
+      "base": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      },
+      "stress": {
+        "1": {
+          "skips": {},
+          "fills": []
+        },
+        "2": {
+          "skips": {},
+          "fills": []
+        }
+      }
+    }
+  }
+}
