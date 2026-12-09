@@ -112,7 +112,7 @@ def check_sources(folder, files):
                 if hashlib.file_digest(f,'sha256').hexdigest()!=item['sha256']:
                     raise ValueError('source_hash_mismatch')
 
-def evaluate(folder, markets, training, testing, read_case):
+def evaluate(folder, markets, training, testing, read_case, *, minimum_training_rows=1):
     features, labels = [], []
     counts = {}
     for idx, (symbol, spec) in enumerate(markets.items()):
@@ -123,13 +123,15 @@ def evaluate(folder, markets, training, testing, read_case):
             labels.extend(y)
             counts[symbol+':'+day] = {'events': len(events), 'label_rows': len(y)}
             del perp
-    model = make_model().fit(features, labels)
+    model = make_model().fit(features, labels) if len(labels) >= minimum_training_rows else None
     output = {}
     for idx, (symbol, spec) in enumerate(markets.items()):
         output[symbol] = {}
         for day in testing:
             perp, events, stats = read_case(folder, day, symbol, idx)
-            predictions = predict_actions(model, events)
+            predictions = (predict_actions(model, events) if model is not None else
+                           [{'time_us': t, 'expected_long_bps': None, 'expected_short_bps': None,
+                             'direction': 0} for t, _, _ in events])
             rules = {'follow': [(t,s) for t,s,_ in events],
                      'fade': [(t,-s) for t,s,_ in events],
                      'AI': [(p['time_us'],p['direction']) for p in predictions if p['direction']],
@@ -143,7 +145,7 @@ def evaluate(folder, markets, training, testing, read_case):
                         for name, chosen in rules.items()}
             output[symbol][day] = case_result
             del perp
-    return {'training':counts, 'results':output}
+    return {'training':counts, 'model_trained':model is not None, 'results':output}
 
 
 def run(folder):

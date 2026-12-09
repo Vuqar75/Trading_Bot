@@ -1,0 +1,122 @@
+{
+  "2026-09-01-XRPUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/09/01/XRPUSDT.csv.gz",
+    "sha256": "f55152317e2f942f43a704d22e11eb7e591771e3ecf54741ca51e92ccda202a0",
+    "size": 4679294
+  },
+  "2026-09-01-XRPUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/09/01/XRPUSDT.csv.gz",
+    "sha256": "a5c277d5098e23f9e0b1ebe49d2448c9c5c51d56f542065ac50a23fe8b84b4e7",
+    "size": 17954128
+  },
+  "2026-09-01-XRPUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=XRPUSDT&startTime=1788220800000&endTime=1788307199999&limit=100",
+    "sha256": "953b6d530d72bed912cb49d27d76087530417a728f320c1850c5e9e2fdae904e",
+    "size": 367
+  },
+  "2026-09-01-DOGEUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/09/01/DOGEUSDT.csv.gz",
+    "sha256": "58179b388ffc93b1148698d5704dd4f9d327e612fd363bd1b0ccd4adf447ee2c",
+    "size": 3518420
+  },
+  "2026-09-01-DOGEUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/09/01/DOGEUSDT.csv.gz",
+    "sha256": "22756dda1eb38c4bc5c2c37b8498e79b561102ef7e94c636e8bc29897ba168bc",
+    "size": 13567755
+  },
+  "2026-09-01-DOGEUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=DOGEUSDT&startTime=1788220800000&endTime=1788307199999&limit=100",
+    "sha256": "d5dfaa4d12a669df8d9c6dfab8fe37fbb98d0586ab5ff86d226c5fe1da8c4791",
+    "size": 370
+  },
+  "2026-10-01-XRPUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/10/01/XRPUSDT.csv.gz",
+    "sha256": "2781c8b5e32de1a4795751326dde73ca30c4dc03d5f380e5d9ed7482e1d9272b",
+    "size": 5694474
+  },
+  "2026-10-01-XRPUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/XRPUSDT.csv.gz",
+    "sha256": "f1384b260ee33bcc6e535320293463939270bb141a6b4e1ca996cc935d1710d4",
+    "size": 22919626
+  },
+  "2026-10-01-XRPUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=XRPUSDT&startTime=1790812800000&endTime=1790899199999&limit=100",
+    "sha256": "0c337fbe0f2054e4acf6323872b5807273da8ab9f3690b5218f7c164505aff2b",
+    "size": 367
+  },
+  "2026-10-01-DOGEUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/10/01/DOGEUSDT.csv.gz",
+    "sha256": "4b0a2b3abcefbcf3ce17e278d7b89ab364d7a182027b3af51a4230ae1c7f168f",
+    "size": 5209388
+  },
+  "2026-10-01-DOGEUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/DOGEUSDT.csv.gz",
+    "sha256": "b83ba6a3a05c7d96dc4be8697b67a63b4370f27a3a0bc4b5a18177243f1b780a",
+    "size": 18640585
+  },
+  "2026-10-01-DOGEUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=DOGEUSDT&startTime=1790812800000&endTime=1790899199999&limit=100",
+    "sha256": "85f5146ec829ac56774142b476c2f5f068a100066b3474ee59f7ba9dccff4168",
+    "size": 370
+  },
+  "2026-11-01-XRPUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/11/01/XRPUSDT.csv.gz",
+    "sha256": "3f42c4112c84931b9550a42c010b30bff7a1bf2a751fc165535ac4f42282a61a",
+    "size": 2561079
+  },
+  "2026-11-01-XRPUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/XRPUSDT.csv.gz",
+    "sha256": "a3d3f904886ee63cb8c2ac4b2a23ebf48b8d8dcfce8986ccdc8dd07229396397",
+    "size": 13956176
+  },
+  "2026-11-01-XRPUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=XRPUSDT&startTime=1793491200000&endTime=1793577599999&limit=100",
+    "sha256": "2fbd5a1e691c484b7207950b9d6445c78f06054f62681c03d25ee14e87d205eb",
+    "size": 367
+  },
+  "2026-11-01-DOGEUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/11/01/DOGEUSDT.csv.gz",
+    "sha256": "97eef2540f6f621473ddb92411b2afb2c76c88120a14ef194e3e846b7c787eda",
+    "size": 2145448
+  },
+  "2026-11-01-DOGEUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/DOGEUSDT.csv.gz",
+    "sha256": "b51e164f770b905909d7aa14b910b0bd3101820512bb31f9f87fd3e73aa7938d",
+    "size": 10350486
+  },
+  "2026-11-01-DOGEUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=DOGEUSDT&startTime=1793491200000&endTime=1793577599999&limit=100",
+    "sha256": "29536f8e904aedf23dc66b30f531d73df82bce4bd59bda6aa44c52504a7f9ee7",
+    "size": 370
+  },
+  "2026-12-01-XRPUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/12/01/XRPUSDT.csv.gz",
+    "sha256": "bb4362f6ba026953116d88c06bd9b0a42a0558fc0a742056d43682bb33f04e6f",
+    "size": 4686999
+  },
+  "2026-12-01-XRPUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/XRPUSDT.csv.gz",
+    "sha256": "168cb6033692bd14046fe4e0bedbd77bdd35d30cc46d6a145da5fb730d6be560",
+    "size": 21677836
+  },
+  "2026-12-01-XRPUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=XRPUSDT&startTime=1796083200000&endTime=1796169599999&limit=100",
+    "sha256": "18a727c1bea7b6a2f76d8b54f8852a7bea09bb930afff16715ed8a46ca03f375",
+    "size": 367
+  },
+  "2026-12-01-DOGEUSDT-binance.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance/quotes/2026/12/01/DOGEUSDT.csv.gz",
+    "sha256": "5bae98cf92c86ebd600af0510230be935c9607a49b1fc31d6886c149cdaf3407",
+    "size": 3651971
+  },
+  "2026-12-01-DOGEUSDT-binance-futures.csv.gz": {
+    "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/DOGEUSDT.csv.gz",
+    "sha256": "d32c5cf5544f62708308041f30b4eb37d3e1f2ed8530b1b87efb7f92c9996b3f",
+    "size": 16254946
+  },
+  "2026-12-01-DOGEUSDT-funding.json": {
+    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=DOGEUSDT&startTime=1796083200000&endTime=1796169599999&limit=100",
+    "sha256": "2e41a3abb43f2cc06349f68a310a052178fabfe7d3f14d99cfc1612b861ac974",
+    "size": 371
+  }
+}
