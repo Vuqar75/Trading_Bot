@@ -12,17 +12,18 @@ MINUTE = 60000
 SPLIT = pd.Timestamp('2026-10-01', tz='UTC').value // 1000000
 
 
-def load(folder, asset, hashes):
+def load(folder, asset, hashes, *, taker=False):
+    columns = [0, 1, 2, 3, 4, 5, 9] if taker else list(range(6))
     frames = []
     for path in sorted(folder.glob(f'{asset}USDT-1m-*.zip')):
         hashes[path.name] = hashlib.sha256(path.read_bytes()).hexdigest()
-        frames.append(pd.read_csv(path).iloc[:, :6].to_numpy(float))
+        frames.append(pd.read_csv(path).iloc[:, columns].to_numpy(float))
     tail = folder / f'{asset}.json'
     if tail.exists():
         hashes[tail.name] = hashlib.sha256(tail.read_bytes()).hexdigest()
-        frames.append(np.array(json.loads(tail.read_text())[:-1], dtype=float)[:, :6])
+        frames.append(np.array(json.loads(tail.read_text())[:-1], dtype=float)[:, columns])
     rows = np.concatenate(frames)
-    stamp, op, high, low, close, volume = rows.T
+    stamp, op, high, low, close, volume = rows[:, :6].T
     if (not np.isfinite(rows).all() or np.any(np.diff(stamp) != MINUTE)
             or stamp[0] % (5*MINUTE) or np.any(low <= 0) or np.any(volume < 0)
             or np.any(low > np.minimum(op, close)) or np.any(high < np.maximum(op, close))):
