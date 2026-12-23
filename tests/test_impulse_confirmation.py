@@ -21,3 +21,17 @@ class ConfirmationTest(unittest.TestCase):
         self.assertEqual(action[idx], 1)
         rows[300:305,6] = .05
         self.assertEqual(confirmed(rows, 'ETH')[1][idx], 0)
+
+    def test_actual_direction_includes_sign_of_impulse(self):
+        from research.impulse_confirmation import evaluate, collect
+        from research.regime5 import SPLIT
+
+        rows = np.tile([0.,100.,100.01,99.99,100.,1.,.5], (400,1))
+        rows[:,0] = SPLIT + np.arange(400)*MINUTE
+        rows[299,2:5] = [100.01,98.99,99.]
+        signal, cases, rule = collect(rows, 'ETH')
+        scores = np.zeros((2,len(rule),2))
+        scores[:,signal[0]==305,0] = 20
+        outcome = evaluate('ETH',signal,cases,rule,scores,SPLIT)['stress']
+        self.assertEqual(outcome['long_only']['2']['count'], 0)
+        self.assertEqual(outcome['short_only']['2']['trades'][0]['side'], -1)

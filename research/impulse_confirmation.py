@@ -56,6 +56,9 @@ def evaluate(asset, signal, cases, rule, scores, split):
     direction = np.where(worst[:, 0]>worst[:, 1], 1, -1)
     policies = {'breakout':(rule==1).astype(int), 'reversal':-(rule==-1).astype(int),
                 'paired':np.where(best>0, direction, 0), 'reserve':np.where(best>10, direction, 0)}
+    # Independent accounts prevent a discarded side from blocking a later entry.
+    policies['short_only'] = np.where(policies['reserve']*signal[2] < 0, policies['reserve'], 0)
+    policies['long_only'] = np.where(policies['reserve']*signal[2] > 0, policies['reserve'], 0)
     result = {'events':int(test.sum())}
     for mode, sides in cases.items():
         result[mode] = {}
@@ -63,19 +66,19 @@ def evaluate(asset, signal, cases, rule, scores, split):
             frame = pd.concat([frame.loc[test & (action==sign)] for frame, sign in
                                zip(sides, (1,-1), strict=True)]).sort_index()
             frame['stamp_index'] = minute[frame.index]
-            frame['score'] = best[frame.index] if name in ('paired','reserve') else None
+            frame['score'] = best[frame.index] if name not in ('breakout','reversal') else None
             frame['prob'] = None
             result[mode][name] = {str(gear): account(frame, asset, 'simple', leverage=gear, split=split)
                                   for gear in (1,2)}
     return result
 
 
-def run(folder, first_month=10):
+def run(folder, first_month=10, year=2026):
     hashes = {}
     data = {asset:collect(load(folder, asset, hashes, taker=True), asset) for asset in ('BTC','ETH')}
     samples = {asset:(sig, cases) for asset,(sig,cases,_) in data.items()}
-    predictions = [forecast(samples, first_month=first_month, scenario=mode) for mode in ('base','stress')]
-    split = pd.Timestamp(2026, first_month, 1, tz='UTC').value//1000000
+    predictions = [forecast(samples, first_month=first_month, scenario=mode, year=year) for mode in ('base','stress')]
+    split = pd.Timestamp(year, first_month, 1, tz='UTC').value//1000000
     return {'hashes':hashes, **{asset:evaluate(asset, *data[asset], np.stack([p[i] for p in predictions]), split)
                                for i,asset in enumerate(data)}}
 
@@ -85,6 +88,7 @@ if __name__ == '__main__':
     parser.add_argument('folder', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--first-month', choices=(4,10), type=int, default=10)
+    parser.add_argument('--year', type=int, default=2026)
     args = parser.parse_args()
-    raw = json.dumps(run(args.folder, args.first_month), allow_nan=False).encode()
+    raw = json.dumps(run(args.folder, args.first_month, args.year), allow_nan=False).encode()
     args.output.write_bytes(gzip.compress(raw, mtime=0))
