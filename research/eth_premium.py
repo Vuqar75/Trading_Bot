@@ -38,7 +38,7 @@ def read_month(folder, symbol, month, hashes):
     return df
 
 
-def first_entry(spot, future, due):
+def first_entry(spot, future, due, notional=45):
     eligible = (spot.volume>=1) & (future.volume>=1)
     premium = (future.close/spot.close-1).where(eligible)
     floor = premium.rolling(5, min_periods=5).min()
@@ -47,7 +47,7 @@ def first_entry(spot, future, due):
     if found.empty:
         return None
     last = found.index[0]
-    qty = np.floor(95000 / max(spot.close[last], future.close[last]))/1000
+    qty = np.floor(notional*1000 / max(spot.close[last], future.close[last]))/1000
     return dict(signal=str(last+MINUTE), qty=float(qty), min_premium=float(found.iloc[0]))
 
 
@@ -79,7 +79,7 @@ def replay(spot, future, due, order, stress):
                      | (future.volume.loc[start:finish]==0)).sum()))
 
 
-def quarter(folder, year, month, hashes):
+def quarter(folder, year, month, hashes, notional):
     due = expiry(year, month)
     symbol = SPOT+'_'+due.strftime('%y%m%d')
     months = [f'{year}-{i:02}' for i in range(month-2,month+1)]
@@ -87,7 +87,7 @@ def quarter(folder, year, month, hashes):
     def history(name):
         return pd.concat([read_month(folder,name,m,hashes) for m in months]).reindex(grid)
     spot, future = history(SPOT), history(symbol)
-    order = first_entry(spot, future, due)
+    order = first_entry(spot, future, due, notional)
     case = {'symbol':symbol, 'order':order,
             'missing_minutes':int((spot.close.isna() | future.close.isna()).sum())}
     if order:
@@ -96,14 +96,14 @@ def quarter(folder, year, month, hashes):
     return case
 
 
-def run(folder):
+def run(folder, notional=45):
     hashes, cases = {}, []
     for year in range(2022,2027):
         for month in (3,6,9,12):
             if year==2026 and month==12:
                 continue
             try:
-                cases.append(quarter(folder,year,month,hashes))
+                cases.append(quarter(folder,year,month,hashes,notional))
             except FileNotFoundError as err:
                 cases.append({'unavailable':Path(err.filename).name})
     return {'hashes':hashes,'cases':cases}
@@ -113,5 +113,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('folder',type=Path)
     parser.add_argument('output',type=Path)
+    parser.add_argument("--notional", type=int, choices=(45,95), default=45)
     args = parser.parse_args()
-    args.output.write_text(json.dumps(run(args.folder), indent=2, allow_nan=False)+'\n')
+    args.output.write_text(json.dumps(run(args.folder, args.notional), indent=2, allow_nan=False)+'\n')
