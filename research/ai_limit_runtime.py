@@ -4,6 +4,8 @@ No Telegram poller or real exchange order transport. The paper loop never calls
 an LLM; model downtime cannot stop its persisted protective exits.
 """
 from contextlib import nullcontext
+from copy import deepcopy
+import logging
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from collections import deque
@@ -222,15 +224,15 @@ class Poller:
         if not ready:b.hold_unconfirmed_filters(symbol)
         return ready
 
-    def cycle(self):
+    def cycle(self, *, include_snapshot=True):
         self.book.protection_phase_context={'cycle_started_ns':time.monotonic_ns(),
                                             'prior_cycles':list(self.phase_history)[-2:]}
         self.ioc_observation=None
         if getattr(self.feed,'streaming',False):
             with self.book.grouped_transaction():
-                result=self._cycle()
+                result=self._cycle(include_snapshot=include_snapshot)
         else:
-            result=self._cycle()
+            result=self._cycle(include_snapshot=include_snapshot)
         capture=self.ioc_capture
         if capture is not None and capture.plan is not None and not capture.complete:
             if self.ioc_observation is None:
@@ -239,7 +241,7 @@ class Poller:
                 capture.observe(*self.ioc_observation)
         return result
 
-    def _cycle(self):
+    def _cycle(self, *, include_snapshot=True):
         b=self.book;self.full_page_pending=False;active=b.active();priority=[active[0]['symbol']] if active else []
         symbols=priority if priority else list(self.symbols)
         for symbol in symbols:
@@ -547,7 +549,9 @@ class Poller:
         phase_start=time.monotonic_ns();b.pulse();phase_end=time.monotonic_ns()
         self.loop_phase['pulse_finance_ms']=(phase_end-phase_start)//1000000;phase_start=phase_end
         self.funding_ready();phase_end=time.monotonic_ns();self.loop_phase['funding_check_ms']=(phase_end-phase_start)//1000000
-        phase_start=time.monotonic_ns();result=b.snapshot();self.loop_phase['poller_snapshot_ms']=(time.monotonic_ns()-phase_start)//1000000
+        phase_start = time.monotonic_ns()
+        result = b.snapshot() if include_snapshot else {}
+        self.loop_phase['poller_snapshot_ms'] = (time.monotonic_ns()-phase_start)//1000000
         result['market_errors']={s:b.get('market_error:'+s) for s in SYMBOLS};result['funding_error']=b.get('funding_error')
         result['last_trade_gap']=b.get('last_trade_gap')
         result['quote_feeds']={s:b.get('quote_stream:'+s) for s in symbols if b.get('quote_stream:'+s) is not None}
@@ -608,12 +612,39 @@ class ResponseReader:
         return result
 
 class Publisher:
-    def __init__(self):self.next_ns=0
-    def publish(self,path,result,*,force=False):
-        now=time.monotonic_ns()
-        if force or now>=self.next_ns:
-            atomic(path,result);self.next_ns=now+250000000;return True
-        return False
+    """Rate-limit snapshots and allow at most one outstanding disk write."""
+
+    def __init__(self, *, background=False):
+        self.pool = ThreadPoolExecutor(max_workers=1, thread_name_prefix='orders-publish') if background else None
+        self.pending = None
+        self.next_ns = 0
+
+    def publish(self, path, result, *, force=False):
+        if self.pending is not None:
+            if not force and not self.pending.done():
+                return False
+            try:
+                self.pending.result()
+            except OSError as error:
+                # Retain the prior timestamp so heartbeat and analyst detect stale data.
+                logging.error('orders_publish_failed errno=%s', error.errno)
+            self.pending = None
+        now = time.monotonic_ns()
+        if not force and now < self.next_ns:
+            return False
+        self.next_ns = now + 250_000_000
+        if force or self.pool is None:
+            atomic(path, result)
+        else:
+            # Freeze mutable feed reports before returning to the poller.
+            self.pending = self.pool.submit(atomic, path, deepcopy(result))
+        return True
+
+    def close(self):
+        if self.pool is not None:
+            self.pool.shutdown(wait=True)
+        if self.pending is not None:
+            self.pending.result()
 
 
 def uid(value):
@@ -685,13 +716,13 @@ def main():
                 if args.ioc_shadow_journal:
                     from .ai_limit_ioc_shadow import Capture
                     capture=Capture(args.ioc_shadow_journal)
-                worker=Poller(book,feed.start(),symbols=args.symbols,ioc_capture=capture);backup=BackupJob(book.root);next_backup=0;reader=ResponseReader(require_trend_alignment=args.require_trend_alignment);publisher=Publisher()
+                worker=Poller(book,feed.start(),symbols=args.symbols,ioc_capture=capture);backup=BackupJob(book.root);next_backup=0;reader=ResponseReader(require_trend_alignment=args.require_trend_alignment);publisher=Publisher(background=True)
                 try:
                     while running[0]:
                         if probe is not None:probe.begin()
                         loop_start=time.monotonic_ns();phase={'started_ns':loop_start};worker.loop_phase=phase
                         mark=time.monotonic_ns()
-                        with probe.phase('main_poller') if probe else nullcontext():result=worker.cycle()
+                        with probe.phase('main_poller') if probe else nullcontext():result=worker.cycle(include_snapshot=False)
                         now=time.monotonic_ns();phase['poller_total_ms']=(now-mark)//1000000;mark=now
                         if Path(args.response).exists():
                             try:
@@ -729,6 +760,7 @@ def main():
                     backup.close()
                     if probe is not None:probe.close()
                     worker.close()
+                    publisher.close()
             elif args.action=='pause':book.pause(True);result=book.snapshot()
             elif args.action=='resume':book.pause(False);result=book.snapshot()
             elif args.action=='close':book.request_close(args.plan_id);result=book.snapshot()
