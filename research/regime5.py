@@ -88,7 +88,7 @@ def replay(rows, asset, signals, stress, wide):
                              unit_net=net, bps=net/entry*10000))
 
 
-def account(frame, asset, policy):
+def account(frame, asset, policy, *, leverage=1):
     free = 0
     trades = []
     for r in frame.itertuples():
@@ -96,7 +96,7 @@ def account(frame, asset, policy):
             continue
         if policy != 'simple' and r.score <= 0:
             continue
-        lev = 2 if policy == 'adaptive' and r.prob >= .6 and r.score >= 10 else 1
+        lev = 2 if policy == 'adaptive' and r.prob >= .6 and r.score >= 10 else leverage
         cap = min(100, 60/(1/lev+.0026))
         qty = np.floor(min(cap/r.entry, 5/(abs(r.entry-r.stop)+.002*r.entry))*1000)/1000
         if qty*r.entry < (50 if asset == 'BTC' else 20):
