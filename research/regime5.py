@@ -89,11 +89,11 @@ def replay(rows, asset, signals, stress, wide):
                              unit_net=net, bps=net/entry*10000))
 
 
-def account(frame, asset, policy, *, leverage=1):
+def account(frame, asset, policy, *, leverage=1, split=SPLIT):
     free = 0
     trades = []
     for r in frame.itertuples():
-        if r.stamp < SPLIT or r.stamp < free:
+        if r.stamp < split or r.stamp < free:
             continue
         if policy != 'simple' and r.score <= 0:
             continue
@@ -110,9 +110,11 @@ def account(frame, asset, policy, *, leverage=1):
     pnl = np.array([t['net'] for t in trades])
     equity = 1000+np.r_[0, pnl.cumsum()]
     peaks = np.maximum.accumulate(equity)
+    first_month = pd.Timestamp(split, unit='ms', tz='UTC')
+    months = pd.date_range(first_month, periods=3, freq='MS').strftime('%Y-%m')
     return dict(count=len(trades), net=pnl.sum(), without_best=pnl.sum()-pnl.max(initial=0),
                 closed_dd_pct=float(((peaks-equity)/peaks).max()*100),
-                monthly=[sum(t['net'] for t in trades if t['time'][5:7] == m) for m in ('10','11','12')],
+                monthly=[sum(t['net'] for t in trades if t['time'][:7] == m) for m in months],
                 trades=trades)
 
 

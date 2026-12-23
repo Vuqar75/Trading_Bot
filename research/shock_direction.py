@@ -42,13 +42,13 @@ def outcomes(rows, asset, signal, stress):
             for sign in (1, -1)]
 
 
-def forecast(samples):
+def forecast(samples, *, first_month=10, scenario='stress'):
     times = np.concatenate([sig[1] for sig, _ in samples.values()])
     x = np.vstack([sig[4] for sig, _ in samples.values()])
-    labels = np.vstack([np.column_stack([v.bps for v in cases['stress']])
+    labels = np.vstack([np.column_stack([v.bps for v in cases[scenario]])
                         for _, cases in samples.values()])
     scores = np.full_like(labels, np.nan)
-    for month in (10, 11, 12):
+    for month in range(first_month, first_month+3):
         start = pd.Timestamp(2026, month, 1, tz='UTC')
         end = start + pd.offsets.MonthBegin()
         train = times+32*MINUTE < start.value//1000000

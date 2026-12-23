@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from .regime5 import MINUTE, SPLIT, account, load, replay
+from .regime5 import MINUTE, account, load, replay
 from .shock_direction import events, forecast
 
 
@@ -46,9 +46,9 @@ def collect(rows, asset):
     return signal, cases, rule
 
 
-def evaluate(asset, signal, cases, rule, scores):
+def evaluate(asset, signal, cases, rule, scores, split):
     minute, stamp = signal[:2]
-    test = stamp >= SPLIT
+    test = stamp >= split
     if not np.isfinite(scores[:, test]).all():
         raise ValueError('missing out-of-sample score')
     worst = scores.min(axis=0)
@@ -65,18 +65,18 @@ def evaluate(asset, signal, cases, rule, scores):
             frame['stamp_index'] = minute[frame.index]
             frame['score'] = best[frame.index] if name in ('paired','reserve') else None
             frame['prob'] = None
-            result[mode][name] = {str(gear): account(frame, asset, 'simple', leverage=gear)
+            result[mode][name] = {str(gear): account(frame, asset, 'simple', leverage=gear, split=split)
                                   for gear in (1,2)}
     return result
 
 
-def run(folder):
+def run(folder, first_month=10):
     hashes = {}
     data = {asset:collect(load(folder, asset, hashes, taker=True), asset) for asset in ('BTC','ETH')}
-    # The existing trainer reads its label pair from the 'stress' key.
-    predictions = [forecast({asset:(sig, {'stress':cases[mode]})
-                             for asset,(sig,cases,_) in data.items()}) for mode in ('base','stress')]
-    return {'hashes':hashes, **{asset:evaluate(asset, *data[asset], np.stack([p[i] for p in predictions]))
+    samples = {asset:(sig, cases) for asset,(sig,cases,_) in data.items()}
+    predictions = [forecast(samples, first_month=first_month, scenario=mode) for mode in ('base','stress')]
+    split = pd.Timestamp(2026, first_month, 1, tz='UTC').value//1000000
+    return {'hashes':hashes, **{asset:evaluate(asset, *data[asset], np.stack([p[i] for p in predictions]), split)
                                for i,asset in enumerate(data)}}
 
 
@@ -84,6 +84,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('folder', type=Path)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--first-month', choices=(4,10), type=int, default=10)
     args = parser.parse_args()
-    raw = json.dumps(run(args.folder), allow_nan=False).encode()
+    raw = json.dumps(run(args.folder, args.first_month), allow_nan=False).encode()
     args.output.write_bytes(gzip.compress(raw, mtime=0))
