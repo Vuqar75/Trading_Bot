@@ -1,0 +1,45 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BTC и ETH · Разбор паттернов</title>
+<style>
+*{box-sizing:border-box}body{background:#0c1622;color:#eff5fa;margin:0 auto;max-width:1120px;padding:3vw;font:16px/1.45 system-ui}h1{font-size:clamp(22px,4vw,36px);margin:6px 0}small,footer,#when{color:#a5bcd1}nav,.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}button,select,.stats div{border:1px solid #344960;background:#152435;color:inherit;border-radius:9px;padding:10px;font:inherit}button,select{cursor:pointer}button:hover{border-color:#8bd1ee}select{max-width:100%}.stats div{flex:1;min-width:117px}.stats b{display:block;font-size:19px}svg{width:100%;min-width:660px;background:#101e2e;border-radius:12px}article{overflow:auto}footer{border-top:1px solid #32475c;padding-top:16px;margin-top:16px;font-size:14px}#summary{font-size:18px}#when{margin-bottom:14px}.pill{color:#88dafa;font-weight:600;letter-spacing:2px;font-size:12px}
+</style>
+<div class="pill">ИСТОРИЧЕСКАЯ СИМУЛЯЦИЯ · 2024–2025</div>
+<h1>Флаги, треугольники и плечи</h1>
+<div id="summary"></div>
+<nav><select id="model" aria-label="Фигура"><option value="">Все фигуры</option><option value="flag">Флаг</option><option value="triangle">Треугольник</option><option value="shoulders">Голова и плечи</option></select><select id="asset" aria-label="Пара"><option value="">Все пары</option><option>BTCUSDT</option><option>ETHUSDT</option></select>
+<select id="reason" aria-label="Причина выхода"><option value="">Все выходы</option><option>TP</option><option>SL</option><option>TIME</option></select>
+<button id="prev" aria-label="Предыдущая">←</button><select id="trade" aria-label="Сделка"></select><button id="next" aria-label="Следующая">→</button></nav>
+<h2 id="label"></h2><div id="when"></div>
+<article><svg id="chart" viewBox="0 0 980 390" role="img" aria-label="График цены с уровнями"></svg></article>
+<small>С — сигнал после закрытия свечи · В — бар входа · × — цена выхода с проскальзыванием</small>
+<section class="stats" id="stats"></section>
+<footer>Без лучшей сделки общий результат отрицательный. Только исследование. Показаны сделки базового счёта. Прогноз в базисных пунктах относится к стрессовому сценарию при исполнении. Условное исполнение по минутным свечам не учитывает биржевую очередь. Все суммы в USDT. Время по Баку.</footer>
+<script>
+const all=/*DATA*/, $=id=>document.getElementById(id),fmt=(x,n=2)=>x.toFixed(n),date=ms=>new Date(ms+14400000).toISOString().slice(0,16).replace('T',' '),time=m=>date(Date.UTC(2023,0,1)+60000*m)
+let rows=[]
+function filter(){
+ rows=all.filter(r=>(!$("model").value||r.kind===$("model").value)&&(!$('asset').value||r.symbol===$('asset').value)&&(!$('reason').value||r.reason===$('reason').value))
+ $('trade').innerHTML=rows.map((r,i)=>'<option value="'+i+'">'+(i+1)+' · '+date(Date.parse(r.utc))+' · '+r.symbol+' · '+r.reason+'</option>').join('')
+ $('summary').textContent='Сделок в выборке — '+rows.length+' · Net '+fmt(rows.reduce((s,r)=>s+r.net,0))+' USDT'
+ show()
+}
+function show(){
+ let r=rows[+$('trade').value]
+ $('label').textContent=r?r.symbol+' · '+(r.side>0?'LONG':'SHORT')+' · '+r.bar+' мин · '+({flag:'Флаг',triangle:'Треугольник',shoulders:r.side>0?'Перевёрнутая голова и плечи':'Голова и плечи'})[r.kind]:'Нет сделок'
+ for(let id of ['chart','when','stats']) $(id).innerHTML=''
+ if(!r)return
+ $('when').textContent='Сигнал '+date(Date.parse(r.utc))+'  ·  Вход '+time(r.fill)+'  ·  Выход '+time(r.end-1)+' ('+r.reason+')'
+ const b=r.bars,n=b.length,L=Math.min(r.stop,r.target,r.exit,...b.map(x=>x[2])),H=Math.max(r.stop,r.target,r.exit,...b.map(x=>x[1]))
+ const x=i=>24+(i+.5)*766/n,y=p=>320-255*(p-L)/(H-L),w=Math.min(18,460/n)
+ let html='',line=(a,c,z,e,color,dash='')=>html+='<line x1="'+a+'" y1="'+c+'" x2="'+z+'" y2="'+e+'" stroke="'+color+'" stroke-dasharray="'+dash+'"/>',txt=(a,c,t,col)=>html+='<text x="'+a+'" y="'+c+'" font-size="16" fill="'+col+'">'+t+'</text>'
+ for(let i=0;i<6;i++)line(15,65+i*51,789,65+i*51,'#22374c')
+ b.forEach(([o,h,l,c],i)=>{let col=c>=o?'#52d7ba':'#f8887f';line(x(i),y(h),x(i),y(l),col);html+='<rect x="'+(x(i)-w/2)+'" y="'+y(Math.max(o,c))+'" width="'+w+'" height="'+Math.max(1,Math.abs(y(o)-y(c)))+'" fill="'+col+'"/>'})
+ ;[[r.target,'TP','#52d7ba'],[r.stop,'SL','#ff9389'],[r.entry,'Вход','#ffd783']].forEach(([p,t,c])=>{line(15,y(p),799,y(p),c,'6 4');txt(805,y(p)+5,t+' '+fmt(p),c)})
+ r.markers.forEach((m,i)=>{line(x(m),45,x(m),340,'#8ca3b9','3 5');txt(x(m)-6,i===1?366:32,['С','В'][i],'#def1ff')})
+ txt(x(n-1)-6,y(r.exit)+5,'×','#fff');$('chart').innerHTML=html
+ $('stats').innerHTML=[['Выход',fmt(r.exit)],['Объём',r.qty],['Комиссии',fmt(r.fees,4)],['Funding',fmt(r.funding,4)],['Net',fmt(r.net,4)],['Стресс',fmt(r.stress,4)],['ИИ, б.п.',fmt(r.stress_bp)]].map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')
+}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
+function step(s){if(rows.length){$('trade').selectedIndex=($('trade').selectedIndex+s+rows.length)%rows.length;show()}}
+$('trade').onchange=show;$('model').onchange=$('asset').onchange=$('reason').onchange=filter;filter()
+</script></html>
