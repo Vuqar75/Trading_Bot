@@ -1,1 +1,1 @@
-{"schema":1,"id":"V2-20261228-002","kind":"offline_research","task_ref":"33917e4534c80a97cea983ee2be7e02323a469fc","task_path":"V2_STREAM_WINDOWS.md","summary":"Offline Windows SQLite transfer validation on synthetic data only"}
+{"schema":1,"id":"V2-20261228-003","kind":"offline_research","task_ref":"d7d68b38280da09469ecf63a4ecbad8a66598110","task_path":"V2_SHOCK_LOCAL.md","summary":"Offline BTC and ETH synchronized shock reversal versus continuation on existing minute archives"}
