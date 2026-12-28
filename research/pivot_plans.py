@@ -83,19 +83,19 @@ def scan(v, asset, width, d):
             break
 
 
-def simulate(p, v, cost, equity=1000.):
+def simulate(p, v, cost, equity=1000., *, rules=None):
     d,limit,stop,tp = p['side'],p['entry'],p['stop'],p['target']
     start = p['t']+1
     expiry = start+3*p['bar']
-    tick = TICKS[p['asset']]
+    tick,step,min_qty,minimum = rules if rules is not None else (TICKS[p['asset']],.001,.001,MINIMUM[p['asset']])
     fee = .0005*cost
     def exit_fill(price):
         return (int(price)*(10000-d*2*cost)+(9999 if d<0 else 0))//10000
     protected = exit_fill(stop)
     unit = tick*(d*(limit-protected)+fee*(limit+protected))
-    lots = int(min(100/(limit*tick),min(equity,1000)*.0025/unit)*1000)
-    qty = lots/1000
-    if qty*limit*tick < MINIMUM[p['asset']]:
+    lots = int(min(100/(limit*tick),min(equity,1000)*.0025/unit)/step)
+    qty = lots*step
+    if qty<min_qty or qty*limit*tick < minimum:
         return dict(reason='size',end=start)
     assert qty*unit<=min(equity,1000)*.0025+1e-8 and qty*limit*tick<=100+1e-8
     if d*(round(v[start,0]/tick)-limit)<=0:
@@ -151,7 +151,7 @@ def predict(plans, labels, boundary, next_boundary):
     return dict(zip(test,zip(chance,returns))),dict(training=len(train),filled=len(filled))
 
 
-def account(plans,bars,scores,ml,cost):
+def account(plans,bars,scores,ml,cost, *, runner=None):
     equity=peak=1000.
     day=busy=-1
     dd=0.
@@ -172,7 +172,7 @@ def account(plans,bars,scores,ml,cost):
             day,opening=t//1440,equity
         if equity<=.99*opening:
             continue
-        outcome=simulate(p,bars[p['asset']],cost,equity)
+        outcome=simulate(p,bars[p['asset']],cost,equity) if runner is None else runner(p,cost,equity)
         busy=outcome['end']
         if 'net' not in outcome:
             why=outcome['reason']

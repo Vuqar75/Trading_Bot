@@ -13,9 +13,9 @@ from research.pivot_plans import load, TICKS
 ROOT=Path(__file__).parent
 
 
-def check(v,p,r,m):
+def check(v,p,r,m,*,tick=None):
     side=p['side']
-    tick=TICKS[r['asset']]
+    tick=TICKS[r['asset']] if tick is None else tick
     origin=p['minute']+1
     assert side*(v[origin,0]-p['entry'])>0
     bad,good=(2,1) if side==1 else (1,2)

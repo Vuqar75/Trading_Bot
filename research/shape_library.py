@@ -65,9 +65,10 @@ def levels(lo,hi,c,atr):
             yield 'learned',i,c[i]-np.ceil(.5*atr[i]),lo[i-5:i+1].min(),hi[i-23:i+1].max()-lo[i-23:i+1].min(),12
 
 
-def scan(v,asset,width,d):
-    tick=TICKS[asset]
-    b=np.rint(candles(v,width)/tick).astype(np.int64)
+def scan(v,asset,width,d,*,tick=None,aggregated=False):
+    tick=TICKS[asset] if tick is None else tick
+    stride=width if aggregated else 1
+    b=np.rint((v[:,:4] if aggregated else candles(v,width))/tick).astype(np.int64)
     lo,hi=(b[:,2],b[:,1]) if d==1 else (-b[:,1],-b[:,2])
     close=b[:,3]*d
     previous=np.r_[close[0],close[:-1]]
@@ -84,7 +85,7 @@ def scan(v,asset,width,d):
             continue
         def context(size):
             k=t//size*size
-            return d*(v[k-1,3]/v[k-size-1,3]-1)
+            return d*(v[k//stride-1,3]/v[(k-size)//stride-1,3]-1)
         seq=close[i-23:i+1]
         yield dict(kind=kind,asset=asset,side=d,bar=width,t=t,distance=hold,
                    horizon=t+1+width*(3+hold),entry=entry,stop=stop,target=target,
