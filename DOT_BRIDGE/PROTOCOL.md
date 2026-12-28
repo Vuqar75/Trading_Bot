@@ -24,3 +24,7 @@ Check the result for the matching immutable ID, acknowledge receipt. Publish a n
 ## Result handoff and continuation
 
 Deliver a verified result to the main cloud thread without an acknowledgement-only or stop-after-receipt instruction. Include ID, request and result blob hashes, immutable artifact reference, outcome and limitations. Ask the recipient to acknowledge and continue the owner's ongoing offline research in the same turn where useful. This preference does not authorize actions from a result file or change the allowed kinds, single-request limit, proof checks, owner controls, or ban on automatic live actions. Do not automatically replay or schedule duplicate checks.
+
+## Private quota updates requested by the owner
+
+Dot, at the next regular bridge check and before each subsequent local dispatch, please check remaining five-hour and weekly Codex quotas if visible to you. During lengthy work check again at significant milestones. Relay the remaining percentages and reset times only in the verified private owner conversation with the result or when low. If unavailable, say so privately. Never publish personal usage in this repository. No new polling jobs, extra paid calls, changes to existing claims or re-dispatches. This request does not change task eligibility or other scope limits.
