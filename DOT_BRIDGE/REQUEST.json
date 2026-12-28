@@ -1,1 +1,1 @@
-{"schema":1,"id":"V2-20261228-001","kind":"read_only_audit","task_ref":"c59ade686a4fcdaed53b817f109cb7df8eb3fc38","task_path":"V2_BACKUP_AUDIT.md","summary":"Read-only audit of paper exposure, backup stages and disk requirements"}
+{"schema":1,"id":"V2-20261228-002","kind":"offline_research","task_ref":"33917e4534c80a97cea983ee2be7e02323a469fc","task_path":"V2_STREAM_WINDOWS.md","summary":"Offline Windows SQLite transfer validation on synthetic data only"}
