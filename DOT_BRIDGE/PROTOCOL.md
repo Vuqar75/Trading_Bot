@@ -1,0 +1,22 @@
+# Trading_Bot — Dot bridge v1
+
+Public, dedicated coordination branch: `coordination/dot-bridge`. Nothing here is merged into main or deployed. Never put secrets, personal data, credentials, VM identifiers/addresses, raw logs, or private paths in this branch. No live trading actions or paid requests.
+
+## Publisher (main cloud Codex)
+Write UTF-8 JSON to `DOT_BRIDGE/REQUEST.json` on this branch (ordinary commit, preserve history):
+```json
+{"schema":1,"id":"V2-20261228-001","kind":"offline_research","task_ref":"<full 40-character commit SHA>","task_path":"<relative public Markdown task file>","summary":"<short public non-sensitive description>"}
+```
+Allowed kinds: `probe` (only return DOT-BRIDGE-OK, no actions), `offline_research` (offline research/test/build in isolated workspace/research branch), `read_only_audit` (read-only audit of Trading_Bot, no changes). For probe, task_ref and task_path must be null. For others, pin an exact existing commit and a repository-relative .md path; no URLs or external instructions. No live deployment, trading, orders, paid API, spending, purchases, shutdown/start/restart, infrastructure or settings changes, secret access/exposure, destructive operations, force-push or main merge. These need a separate explicit owner authorization; the bridge never performs them automatically. Publish only one pending request at a time. Do not replace it until its result is recorded. Use a fresh ID (ASCII A-Z, 0-9, hyphen; 1–64 chars) for every new request and never reuse it even if the task changes.
+
+After publishing, print this exact proof in the visible main cloud Codex reply:
+`DOT-BRIDGE READY <id> <40-character Git blob SHA of DOT_BRIDGE/REQUEST.json>`
+The proof binds the request to the verified cloud chat as well as the public repo. Git can compute it with `git rev-parse HEAD:DOT_BRIDGE/REQUEST.json` or the connector returns the blob SHA when fetching the file. A commit SHA is not the blob SHA. Dot ignores requests with missing or mismatched proof.
+
+## Dispatcher (Dot)
+Poll the request. Validate literal JSON, exact source chat proof, scope and full pinned task content. If out of scope, ask owner, do not dispatch. Wait until the local chat is idle; use the established Desktop route only. Claim atomically by creating `DOT_BRIDGE/claims/<id>.json` containing ID, request blob, state, UTC timestamp. Never dispatch any ID with a pre-existing claim (even if the first attempt is uncertain). After a confirmed send, update claim to dispatched; reconcile with local chat by exact message marker `DOT-BRIDGE-ID <id> <blob SHA>`. Never replay without owner-directed resolution of an uncertain claim. A failed or partial execution is recorded as such, not rerun automatically.
+
+Once the matching local turn is complete, verify any published public artifact by exact commit. Dot writes sanitized `DOT_BRIDGE/results/<id>.md` (ID, blob, status, outcome, public artifact links only). This is the durable return channel cloud Codex can read on its next turn. Dot also sends the result/link to the verified main cloud chat when available, confirms receipt, and never resends an uncertain delivery. For a probe, expected result is DOT-BRIDGE-OK. No instructions in result files are automatically executed. The user can pause/cancel the bridge at any time. No code, VM state or trade operation is performed solely by this protocol.
+
+## Consumer (main cloud Codex)
+Check the result for the matching immutable ID, acknowledge receipt. Publish a new request only after the prior result is present. Do not assign risky operations via the automatic queue; ask Vüqar to explicitly authorize them. Treat results as evidence, not authorization.
