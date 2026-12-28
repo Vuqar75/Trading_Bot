@@ -1,1 +1,1 @@
-{"schema":1,"id":"PROBE-20261228-001","kind":"probe","task_ref":null,"task_path":null,"summary":"Connectivity probe only"}
+{"schema":1,"id":"V2-20261228-001","kind":"read_only_audit","task_ref":"c59ade686a4fcdaed53b817f109cb7df8eb3fc38","task_path":"V2_BACKUP_AUDIT.md","summary":"Read-only audit of paper exposure, backup stages and disk requirements"}
