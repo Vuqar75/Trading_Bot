@@ -1,0 +1,136 @@
+{
+  "1": {
+    "all_entries": {
+      "n": 982,
+      "stops": 513,
+      "doubles": 6,
+      "early": 6,
+      "before_bp": 30.0178783556759,
+      "after_bp": -0.24280423936204698,
+      "raw_time_bp": -0.25394589715127774,
+      "actual_gross_bp": -0.7119854285174777,
+      "time_net_bp": -14.284526742686298,
+      "actual_net_bp": -14.75095739436217,
+      "sl_effect_bp": -0.466430651675871
+    },
+    "long": {
+      "n": 492,
+      "stops": 229,
+      "doubles": 4,
+      "early": 4,
+      "before_bp": 30.01778289766494,
+      "after_bp": 3.225116575124818,
+      "raw_time_bp": 3.214801114896216,
+      "actual_gross_bp": 1.5546488246067593,
+      "time_net_bp": -10.891839106799498,
+      "actual_net_bp": -12.519783762315186,
+      "sl_effect_bp": -1.6279446555156885
+    },
+    "short": {
+      "n": 490,
+      "stops": 284,
+      "doubles": 2,
+      "early": 2,
+      "before_bp": 30.0179742033114,
+      "after_bp": -3.724879832683552,
+      "raw_time_bp": -3.736851060268355,
+      "actual_gross_bp": -2.987871250021813,
+      "time_net_bp": -17.691062083209374,
+      "actual_net_bp": -16.99123785756036,
+      "sl_effect_bp": 0.6998242256490074
+    },
+    "unambiguous": {
+      "n": 976,
+      "stops": 507,
+      "doubles": 0,
+      "early": 0,
+      "before_bp": 30.017803993134248,
+      "after_bp": -0.6111692309071466,
+      "raw_time_bp": -0.623090742700989,
+      "actual_gross_bp": -0.34741600946023066,
+      "time_net_bp": -14.654027404560987,
+      "actual_net_bp": -14.386499589440843,
+      "sl_effect_bp": 0.26752781512014256
+    },
+    "stopped": {
+      "n": 513,
+      "stops": 513,
+      "doubles": 6,
+      "early": 6,
+      "before_bp": 30.018012738422733,
+      "after_bp": -59.114782094970835,
+      "raw_time_bp": -59.14281380273713,
+      "actual_gross_bp": -60.019606823792884,
+      "time_net_bp": -73.16794984201371,
+      "actual_net_bp": -74.06080539746338,
+      "sl_effect_bp": -0.8928555554496777
+    }
+  },
+  "2": {
+    "all_entries": {
+      "n": 982,
+      "stops": 513,
+      "doubles": 6,
+      "early": 6,
+      "before_bp": 30.0178783556759,
+      "after_bp": -0.24280423936204698,
+      "raw_time_bp": -0.25463815558951863,
+      "actual_gross_bp": -0.7124400435153027,
+      "time_net_bp": -28.288157495763922,
+      "actual_net_bp": -28.752729218169694,
+      "sl_effect_bp": -0.46457172240577377
+    },
+    "long": {
+      "n": 492,
+      "stops": 229,
+      "doubles": 4,
+      "early": 4,
+      "before_bp": 30.01778289766494,
+      "after_bp": 3.225116575124818,
+      "raw_time_bp": 3.2141713226683497,
+      "actual_gross_bp": 1.5543428130328243,
+      "time_net_bp": -24.88677504444485,
+      "actual_net_bp": -26.51199270361298,
+      "sl_effect_bp": -1.6252176591681324
+    },
+    "short": {
+      "n": 490,
+      "stops": 284,
+      "doubles": 2,
+      "early": 2,
+      "before_bp": 30.0179742033114,
+      "after_bp": -3.724879832683552,
+      "raw_time_bp": -3.737606039881093,
+      "actual_gross_bp": -2.9884750749881186,
+      "time_net_bp": -31.70342314076185,
+      "actual_net_bp": -31.002611596051132,
+      "sl_effect_bp": 0.7008115447107173
+    },
+    "unambiguous": {
+      "n": 976,
+      "stops": 507,
+      "doubles": 0,
+      "early": 0,
+      "before_bp": 30.017803993134248,
+      "after_bp": -0.6111692309071466,
+      "raw_time_bp": -0.6238315378746073,
+      "actual_gross_bp": -0.3478982697299601,
+      "time_net_bp": -28.657851634484786,
+      "actual_net_bp": -28.388414383092563,
+      "sl_effect_bp": 0.2694372513922227
+    },
+    "stopped": {
+      "n": 513,
+      "stops": 513,
+      "doubles": 6,
+      "early": 6,
+      "before_bp": 30.018012738422733,
+      "after_bp": -59.114782094970835,
+      "raw_time_bp": -59.14455907814954,
+      "actual_gross_bp": -60.020897194997715,
+      "time_net_bp": -87.17787736434562,
+      "actual_net_bp": -88.06717450158241,
+      "sl_effect_bp": -0.8892971372367842
+    }
+  }
+}
