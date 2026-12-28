@@ -47,9 +47,9 @@ def forecast(x, years, moves):
     return magnitude, prob, threshold, side
 
 
-def trade(v, t, d, equity, factor):
-    k, end = t+1, t+60
-    raw = int(round(v[k, 0]*100))
+def trade(v, t, d, equity, factor, trigger=None):
+    end = t+60
+    k, raw = trigger if trigger else (t+1, int(round(v[t+1, 0]*100)))
     def fill(p, side):
         return (int(p)*(10000+side*2*factor)+(9999 if side > 0 else 0))//10000
     entry = fill(raw, d)
@@ -86,7 +86,7 @@ def trade(v, t, d, equity, factor):
         low=min(low,net), reason=reason, duration=int(j-k))
 
 
-def account(grid, v, slots, sides, cost):
+def account(grid, v, slots, sides, cost, execute=trade):
     equity = peak = 1000.
     dd = 0.
     day = None
@@ -98,7 +98,7 @@ def account(grid, v, slots, sides, cost):
             day, opening = grid[t].date(), equity
         if equity <= .99*opening:
             continue
-        r = trade(v, int(t), int(d), equity, cost)
+        r = execute(v, int(t), int(d), equity, cost)
         if r is None:
             continue
         dd = max(dd, 100*(peak-equity-r['low'])/peak)
