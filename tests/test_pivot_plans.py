@@ -58,3 +58,18 @@ class Pivot(unittest.TestCase):
         self.v[796,:4]=[102,103,100,102]
         r=account([self.p,self.p],[None,self.v],{0:(.5,1),1:(.5,2)},True,1)
         self.assertEqual([i['index'] for i in r['ledger']],[1])
+
+    def test_variants(self):
+        from research.pivot_choice import change
+        for side in (1,-1):
+            p=self.p.copy()
+            if side<0:
+                p.update(side=-1,**{k:20000-p[k] for k in ('entry','stop','target')})
+            deep,near=change(p,'deep'),change(p,'near')
+            self.assertEqual(deep['stop'],p['stop'])
+            self.assertEqual(near['entry'],p['entry'])
+            self.assertTrue(side*(p['entry']-deep['entry'])>0)
+            self.assertTrue(side*(near['stop']-p['stop'])>0)
+            for v in (deep,near):
+                self.assertEqual(v['target'],p['target'])
+                self.assertLess(v['risk_bp'],p['risk_bp'])

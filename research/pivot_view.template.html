@@ -6,7 +6,7 @@
 <div class="pill">ИСТОРИЧЕСКАЯ СИМУЛЯЦИЯ · 2024–2025</div>
 <h1>Двойное дно и двойная вершина</h1>
 <div id="summary"></div>
-<nav><select id="asset" aria-label="Пара"><option value="">Все пары</option><option>BTCUSDT</option><option>ETHUSDT</option></select>
+<nav><select id="model" aria-label="Модель"><option value="best">ИИ · выбор двух вариантов</option><option value="original">ИИ · исходная геометрия</option></select><select id="asset" aria-label="Пара"><option value="">Все пары</option><option>BTCUSDT</option><option>ETHUSDT</option></select>
 <select id="reason" aria-label="Причина выхода"><option value="">Все выходы</option><option>TP</option><option>SL</option><option>TIME</option></select>
 <button id="prev" aria-label="Предыдущая">←</button><select id="trade" aria-label="Сделка"></select><button id="next" aria-label="Следующая">→</button></nav>
 <h2 id="label"></h2><div id="when"></div>
@@ -18,14 +18,14 @@
 const all=/*DATA*/, $=id=>document.getElementById(id),fmt=(x,n=2)=>x.toFixed(n),date=ms=>new Date(ms+14400000).toISOString().slice(0,16).replace('T',' '),time=m=>date(Date.UTC(2023,0,1)+60000*m)
 let rows=[]
 function filter(){
- rows=all.filter(r=>(!$('asset').value||r.symbol===$('asset').value)&&(!$('reason').value||r.reason===$('reason').value))
+ rows=all.filter(r=>(("original"===r.mode)===($("model").value==="original"))&&(!$('asset').value||r.symbol===$('asset').value)&&(!$('reason').value||r.reason===$('reason').value))
  $('trade').innerHTML=rows.map((r,i)=>'<option value="'+i+'">'+(i+1)+' · '+date(Date.parse(r.utc))+' · '+r.symbol+' · '+r.reason+'</option>').join('')
- $('summary').textContent='В выборке '+rows.length+' из '+all.length+' сделок · Net '+fmt(rows.reduce((s,r)=>s+r.net,0))+' USDT'
+ $('summary').textContent='Сделок в выборке — '+rows.length+' · Net '+fmt(rows.reduce((s,r)=>s+r.net,0))+' USDT'
  show()
 }
 function show(){
  let r=rows[+$('trade').value]
- $('label').textContent=r?r.symbol+' · '+(r.side>0?'LONG · Двойное дно':'SHORT · Двойная вершина')+' · '+r.bar+' мин':'Нет сделок'
+ $('label').textContent=r?r.symbol+' · '+(r.side>0?'LONG · Двойное дно':'SHORT · Двойная вершина')+' · '+r.bar+' мин · '+({near:'Стоп за шеей',deep:'Глубокий откат',original:'По шее'})[r.mode]:'Нет сделок'
  for(let id of ['chart','when','stats']) $(id).innerHTML=''
  if(!r)return
  $('when').textContent='Сигнал '+date(Date.parse(r.utc))+'  ·  Вход '+time(r.fill)+'  ·  Выход '+time(r.end-1)+' ('+r.reason+')'
@@ -41,5 +41,5 @@ function show(){
 }
 $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
 function step(s){if(rows.length){$('trade').selectedIndex=($('trade').selectedIndex+s+rows.length)%rows.length;show()}}
-$('trade').onchange=show;$('asset').onchange=$('reason').onchange=filter;filter()
+$('trade').onchange=show;$('model').onchange=$('asset').onchange=$('reason').onchange=filter;filter()
 </script></html>

@@ -13,8 +13,10 @@ def build(bars, out):
     here=Path(__file__).parent
     r=json.loads(gzip.decompress((here/'pivot_plans.json.gz').read_bytes()))
     plans={p['index']:p for p in r['plans']}
-    selected=r['ml1']['ledger']
+    alt=json.loads(gzip.decompress((here/'pivot_choice.json.gz').read_bytes()))
+    selected=r['ml1']['ledger']+alt['ml1']['ledger']
     stress={t['index']:t['net'] for t in r['ml2']['ledger']}
+    alt_stress={t['index']:t['net'] for t in alt['ml2']['ledger']}
     shapes={}
     frames={}
     for a,v in enumerate(bars):
@@ -26,7 +28,7 @@ def build(bars, out):
     rows=[]
     for t in selected:
         i=t['index']
-        p=plans[i]
+        p=t if 'mode' in t else plans[i]
         w=p['bar']
         s=int((pd.Timestamp(p['utc'])-pd.Timestamp('2023-01-01',tz='UTC')).total_seconds()/60)
         pat=shapes[t['asset'],w,t['side'],s]
@@ -36,7 +38,7 @@ def build(bars, out):
         if t['end']%w:
             tail=bars[t['asset']][end*w:t['end']]
             history.append([tail[0,0],tail[:,1].max(),tail[:,2].min(),tail[-1,3]])
-        rows.append({**p,**t,'stress':stress[i],'bars':history,
+        rows.append({**p,**t,'mode':t.get('mode','original'),'stress':(alt_stress if 'mode' in t else stress)[i],'bars':history,
               'markers':[pat['first']//w-start,pat['second']//w-start,s//w-start-1,t['fill']//w-start]})
     page=(here/'pivot_view.template.html').read_text()
     out.write_text(page.replace('/*DATA*/',json.dumps(rows,separators=(',',':'))),encoding='utf-8')
