@@ -42,3 +42,11 @@ class TestTransfer(unittest.TestCase):
         a = panel_features(v)
         v[30:] = 10
         np.testing.assert_equal(a[:30],panel_features(v)[:30])
+
+    def test_delayed_does_not_capture_old_price(self):
+        self.v[1,:4] = 1900
+        r = fill(self.v,'ETHUSDT',0,1,1,1000,delayed=True)
+        self.assertEqual(r['gross'],0)
+        self.assertLess(r['net'],0)
+        self.v[2,2] = 1850
+        self.assertEqual(fill(self.v,'ETHUSDT',0,1,1,1000,delayed=True)['reason'],'SL')

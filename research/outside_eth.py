@@ -48,9 +48,12 @@ def crossed(v,symbol,t,side):
     return side*(extreme-limit(v,symbol,t,side))<0
 
 
-def fill(v, symbol, t, side, cost, equity, minute=False, passive=False):
+def fill(v, symbol, t, side, cost, equity, minute=False, passive=False, delayed=False):
     tick,step,minimum,notional = RULES[symbol]
     k,end = t+1,t+(60 if minute else 3)
+    if delayed:
+        assert not minute and not passive
+        k += 1
     raw = round(v[k,0]/tick)
     if passive:
         assert not minute
@@ -94,7 +97,7 @@ def fill(v, symbol, t, side, cost, equity, minute=False, passive=False):
                 low=min(low,net),bp=net*10000/(size*entry*tick),reason=reason)
 
 
-def ledger(grid,data,signals,cost,minute,passive=False):
+def ledger(grid,data,signals,cost,minute,passive=False,delayed=False):
     peak = equity = 1000.
     day = None
     rows = []
@@ -111,7 +114,7 @@ def ledger(grid,data,signals,cost,minute,passive=False):
         if passive and not crossed(data[sym],sym,t,d):
             missed += 1
             continue
-        r = fill(data[sym],sym,t,d,cost,equity,minute,passive)
+        r = fill(data[sym],sym,t,d,cost,equity,minute,passive,delayed)
         if r is None:
             rejected += 1
             continue
@@ -228,6 +231,21 @@ def comparison(grid,data,signals):
     return out
 
 
+def delayed_entry(grid,data,signals):
+    selected = {}
+    paths = []
+    for t,(score,sym,d) in signals.items():
+        if crossed(data[sym],sym,t,d):
+            continue
+        selected[t] = signals[t]
+        a,b,c = data[sym][t+1:t+4,0]
+        paths.append([d*(b/a-1)*10000,d*(c/b-1)*10000])
+    return dict(n=len(paths),mean_bp=np.mean(paths,axis=0).tolist(),
+                median_bp=np.median(paths,axis=0).tolist(),
+                base=ledger(grid,data,selected,1,False,delayed=True),
+                stress=ledger(grid,data,selected,2,False,delayed=True))
+
+
 def panel(data,compare=False):
     grid = pd.date_range('2023-01-01',periods=len(data[0]),freq='15min',tz='UTC')
     assert grid[-1].year==2025
@@ -260,11 +278,15 @@ def panel(data,compare=False):
                             others=report(grid,others,signals))
         if compare:
             result[year]['limit'] = comparison(grid,others,signals)
+            result[year]['delay'] = delayed_entry(grid,others,signals)
     return result
 
 
 if __name__=='__main__':
     minute_root,quarter_root,outdir = map(Path,sys.argv[1:])
     bars,extra,_ = inputs(minute_root)
-    for name,r in [('btc',btc(bars,extra)),('15m',panel(archives(quarter_root)))]:
+    market = panel(archives(quarter_root),True)
+    results = {key:{year:r.pop(key) for year,r in market.items()} for key in ('limit','delay')}
+    results.update(btc=btc(bars,extra), **{'15m':market})
+    for name,r in results.items():
         (outdir/f'outside_{name}.json').write_text(json.dumps(r,indent=2,allow_nan=False)+'\n')
