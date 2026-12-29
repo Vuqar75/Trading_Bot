@@ -1,0 +1,69 @@
+{
+  "symbol": "ETHUSDT",
+  "years": {
+    "2021": {
+      "1": {
+        "reason": "ENTRY_LIMIT",
+        "spot": "14.68460",
+        "perp": "14.68920",
+        "net": "0"
+      },
+      "2": {
+        "reason": "ENTRY_LIMIT",
+        "spot": "14.68760",
+        "perp": "14.68620",
+        "net": "0"
+      }
+    }
+  },
+  "sha256": {
+    "spot/ETHUSDT-1h-2021-01.zip": "01d6bb8175fb847a256ca1cc14dce06194a86c740d7edc951a5d2835aba9b577",
+    "spot/ETHUSDT-1h-2021-02.zip": "f2e871ec862f36045bfa06a05210832d6b772a101a62b18bc7acddf906083b44",
+    "spot/ETHUSDT-1h-2021-03.zip": "64d15bc69f1788ccfa775cea47bf2f614a2ccb4eccf66257f512c8cd99d497ad",
+    "spot/ETHUSDT-1h-2021-04.zip": "299b928009158743a92860a66c75ba898243ecbdfa8ef9b346c0a7fd553bcbff",
+    "spot/ETHUSDT-1h-2021-05.zip": "56707e7dbceacc194a6ecd31ea2b2a75a5c5f428182e63055217188c7e47c89d",
+    "spot/ETHUSDT-1h-2021-06.zip": "e5244f5f095543d47d24a617c67292cf5daf95cc403407f5fff2fbd394580512",
+    "spot/ETHUSDT-1h-2021-07.zip": "7048eb9eec2a091a3550f16870b93165eb21885ba6e217dac28682aebf248241",
+    "spot/ETHUSDT-1h-2021-08.zip": "9e390848fe76625e72b8f4eac86d405ed33c79ca9d79d9af14266c54d9d215af",
+    "spot/ETHUSDT-1h-2021-09.zip": "c10a61248a5c92280e35beadcfdf33220fdc0561ab1973893a4fe5a3335d3b78",
+    "spot/ETHUSDT-1h-2021-10.zip": "332cdaac0de88dd2452c0ed2561f86e99ebba6f89d9db69b35aa9f52acafe805",
+    "spot/ETHUSDT-1h-2021-11.zip": "fc8093a34678bd6ce4436c411127a69f245b2d5cfa6208aee67ffda504a70664",
+    "spot/ETHUSDT-1h-2021-12.zip": "7cec67435b94112e7d1a8ec45b4d0167735102d12cb8649699aedf5018b09a80",
+    "klines/ETHUSDT-1h-2021-01.zip": "52b01b6937e57c3299003a91ec93fe8c2560b1ee6cacb24a60c110bf696b6118",
+    "klines/ETHUSDT-1h-2021-02.zip": "d2833fb9bbbf66cf2f829af2c767f70283e01c3c471858a038e342798aae7d24",
+    "klines/ETHUSDT-1h-2021-03.zip": "4f5a456703c8d48f947917dd7cb5f07503bd31bfdb60ec9a68b391b70f52666c",
+    "klines/ETHUSDT-1h-2021-04.zip": "b522173710fb0aa70bff13c54ad6b3b889edb79b42278246796c5da7c4bfce7f",
+    "klines/ETHUSDT-1h-2021-05.zip": "e43c840fdde7903f99fcbc1311e75cd6cc58b4c302c48a017100747922eefd8c",
+    "klines/ETHUSDT-1h-2021-06.zip": "625a8c04b76cc9fa096599bd1498b24b28ea31d9900dfddb86995046bd6b2ebf",
+    "klines/ETHUSDT-1h-2021-07.zip": "bd4ffb6a1e7eb374915222129b5270ff0e7eb94c5b355ecc75ba491e4cc7b0b9",
+    "klines/ETHUSDT-1h-2021-08.zip": "56bfd83ab6a604ffb57aa318805e813c04335a08219eac63f3c4750442c1a9c9",
+    "klines/ETHUSDT-1h-2021-09.zip": "e29a6a88a2c28b30651cf45e46d5b67f1bd8f8ec42812ad5b4a7a72468dfa3c6",
+    "klines/ETHUSDT-1h-2021-10.zip": "515de2962ce7c53706f6dcd489b50bade65148e8d59af1d0711134a6450e912c",
+    "klines/ETHUSDT-1h-2021-11.zip": "d61dcde383cefa67bd3febb54690d28db408cc7cfb4b4c99f4c00710f5e5b3ad",
+    "klines/ETHUSDT-1h-2021-12.zip": "764bae4807411d6683b72085aeeb1bcd168654fbcb88e8f1a81a307240761c1a",
+    "markPriceKlines/ETHUSDT-1h-2021-01.zip": "28112bf60b5cec120406b92a235ee107cdafbec89c22ed9b90bfe69d3e8a6d51",
+    "markPriceKlines/ETHUSDT-1h-2021-02.zip": "521e74c84cda16cb189d02c83ee4b7c9ae74430721f0020fc65a312a8134b8ba",
+    "markPriceKlines/ETHUSDT-1h-2021-03.zip": "5b0b6acb24c77a35d8f4459cbaa5c1b45fde7e9b062e6054d2c9277baf2fcaf2",
+    "markPriceKlines/ETHUSDT-1h-2021-04.zip": "eb0b77c2f3f483a1b311ea54f9f9200ea0745dbbc44f601a14d015a69a10b3eb",
+    "markPriceKlines/ETHUSDT-1h-2021-05.zip": "74c0131b01e5bb2d9df34995f06c12b201504f9da7b1906986fc153369cfcb37",
+    "markPriceKlines/ETHUSDT-1h-2021-06.zip": "01f470842a7ff6d48f9ef2fdfa5b6b1d080f4abfc36f1df9b1c29cbc0fa4aef3",
+    "markPriceKlines/ETHUSDT-1h-2021-07.zip": "f151ba5903a4697f559cc711d554688cdd2891251d586492f441b02cf50791fa",
+    "markPriceKlines/ETHUSDT-1h-2021-08.zip": "5082896f63283d0555203db4bdd044c219bf2120bc01eee6494424f8c10dc922",
+    "markPriceKlines/ETHUSDT-1h-2021-09.zip": "797a255197404d82ef73b8c6151b67db8e6356d394f0cdcf8a319984d480f06b",
+    "markPriceKlines/ETHUSDT-1h-2021-10.zip": "ad209b848a25b07ac18b0eac05ea69933f8d1f06c302a860623cf34e26a36fbb",
+    "markPriceKlines/ETHUSDT-1h-2021-11.zip": "4c98669c386bfb0ceb90056005ded404a7d2bc68df89ebfa2caaeefffad4160f",
+    "markPriceKlines/ETHUSDT-1h-2021-12.zip": "7c15a005c4dd21a0b41d767b1c0e881f7687ffe9fe580d37632965b2c797b52e",
+    "fundingRate/ETHUSDT-fundingRate-2021-01.zip": "4c18c1df8904dea9770aeba5326d26b3fa9a3ffac4891f5f7125d4be2da847c0",
+    "fundingRate/ETHUSDT-fundingRate-2021-02.zip": "15e9a939f253a11fc1af2858bb3844f3d39019ccf7efa66a9456f0f60afba3dd",
+    "fundingRate/ETHUSDT-fundingRate-2021-03.zip": "2bcaadc8206cb8d76a26f0f3cbf97020b747545b0e75c3dd8a3b195b435478a5",
+    "fundingRate/ETHUSDT-fundingRate-2021-04.zip": "2fee34e8b9b6e828d01bab0df1c67104f7a98f3c063668c8db627b802ffa5a95",
+    "fundingRate/ETHUSDT-fundingRate-2021-05.zip": "21809ef6691a1441bd55ba4af4494a038d1a399ae0ae432e80cb41b47d71f3bd",
+    "fundingRate/ETHUSDT-fundingRate-2021-06.zip": "8e58ccf8f52c69c55754492daafadab92d4ca8c8bd027f4532582d06e9f36063",
+    "fundingRate/ETHUSDT-fundingRate-2021-07.zip": "f8f538bedf642052e428cd25f3134784de6e62a136e76f6a07ea6e79dfc9c39d",
+    "fundingRate/ETHUSDT-fundingRate-2021-08.zip": "0120b284bde23d077e1e26e5e4b56fd3e2d1d82a3a7fe0e9de26825b9fc9c0db",
+    "fundingRate/ETHUSDT-fundingRate-2021-09.zip": "4b4a94cdafbb8fea7762c266aa79b183700b7c9dcf7e981f7fdbe9372f2eec66",
+    "fundingRate/ETHUSDT-fundingRate-2021-10.zip": "4dfb8698f6951b2c66229e1c687977eae0778bb703d6268232da2ceb3e9b5e6d",
+    "fundingRate/ETHUSDT-fundingRate-2021-11.zip": "d9a7e22a237717f23d4b0505f14613359b7ea7831b23a78653a891cbbe3d521c",
+    "fundingRate/ETHUSDT-fundingRate-2021-12.zip": "788d5c57e7cbc8e6b94ed4d7672618a85311edf1d7f0888083410d0d3389d811"
+  }
+}

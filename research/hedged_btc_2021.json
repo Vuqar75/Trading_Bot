@@ -1,0 +1,252 @@
+{
+  "symbol": "BTCUSDT",
+  "years": {
+    "2021": {
+      "1": {
+        "exit_utc": "2021-12-31T23:00:00+00:00",
+        "stop": false,
+        "missing": [
+          [
+            "2021-02-11T03:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-02-11T04:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-03-06T02:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-20T02:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-20T03:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-25T05:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-25T06:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-25T07:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-08-13T02:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-08-13T03:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-08-13T04:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-08-13T05:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-09-29T07:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-09-29T08:00:00+00:00",
+            "spot"
+          ]
+        ],
+        "fills_spot": [
+          "29000.93",
+          "46294.71"
+        ],
+        "fills_perp": [
+          "29009.10",
+          "46307.40"
+        ],
+        "settlement_count": 1094,
+        "negative_count": 80,
+        "funding": "15.3413466335425919002",
+        "by_month": [
+          "2.1026971731150116666",
+          "3.4013600413531654488",
+          "1.7967207157512156057",
+          "2.6797032640947730097",
+          "1.2251040409982180827",
+          "0.0977895064111645853",
+          "-0.0479063210749722862",
+          "0.5419742018581479498",
+          "0.5377858625493181026",
+          "1.2159832425751351919",
+          "1.3336477651816121507",
+          "0.4564871407298023926"
+        ],
+        "raw_basis": "0.02573000000",
+        "impact": "0.03025000000",
+        "fees": "0.112953890",
+        "without_funding": "-0.117473890",
+        "net": "15.2238727435425919002",
+        "excluding_best_funding_month": "11.8225127021894264514",
+        "hourly_drawdown_pct": "0.0490012",
+        "min_futures_equity": "473.0569199257926679477"
+      },
+      "2": {
+        "exit_utc": "2021-12-31T23:00:00+00:00",
+        "stop": false,
+        "missing": [
+          [
+            "2021-02-11T03:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-02-11T04:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-03-06T02:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-20T02:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-20T03:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-25T05:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-25T06:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-04-25T07:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-08-13T02:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-08-13T03:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-08-13T04:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-08-13T05:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-09-29T07:00:00+00:00",
+            "spot"
+          ],
+          [
+            "2021-09-29T08:00:00+00:00",
+            "spot"
+          ]
+        ],
+        "fills_spot": [
+          "29006.73",
+          "46285.45"
+        ],
+        "fills_perp": [
+          "29003.30",
+          "46316.70"
+        ],
+        "settlement_count": 1094,
+        "negative_count": 80,
+        "funding": "15.3413466335425919002",
+        "by_month": [
+          "2.1026971731150116666",
+          "3.4013600413531654488",
+          "1.7967207157512156057",
+          "2.6797032640947730097",
+          "1.2251040409982180827",
+          "0.0977895064111645853",
+          "-0.0479063210749722862",
+          "0.5419742018581479498",
+          "0.5377858625493181026",
+          "1.2159832425751351919",
+          "1.3336477651816121507",
+          "0.4564871407298023926"
+        ],
+        "raw_basis": "0.02573000000",
+        "impact": "0.06041000000",
+        "fees": "0.225904360",
+        "without_funding": "-0.260584360",
+        "net": "15.0807622735425919002",
+        "excluding_best_funding_month": "11.6794022321894264514",
+        "hourly_drawdown_pct": "0.0497420",
+        "min_futures_equity": "473.0366211757926679477"
+      }
+    }
+  },
+  "sha256": {
+    "spot/BTCUSDT-1h-2021-01.zip": "a2fa12bec12d942e58dbc7fb223973bd2173dfccf8e09edc501bda40b3c3638e",
+    "spot/BTCUSDT-1h-2021-02.zip": "8cd20f5058dc7585cfa874a3ab0e5fd0096f369c182d8fda80dc16495050e018",
+    "spot/BTCUSDT-1h-2021-03.zip": "748783e9715835dd334fbc0cbbff0518962ebbcbe0430acb65f2f506193bad2d",
+    "spot/BTCUSDT-1h-2021-04.zip": "e5a33803814e6771c4c85e8f2e28e90e46d40f14ca3180a8c10c305cf07fab74",
+    "spot/BTCUSDT-1h-2021-05.zip": "728503d417904afff17b403e66f74c18ed0067d3f8e4215130c8a97180c9fccc",
+    "spot/BTCUSDT-1h-2021-06.zip": "9ea9585cf2c938044d2d1b613f451ff9482bd7d2a38da2c9d22cf0c9f00f65ac",
+    "spot/BTCUSDT-1h-2021-07.zip": "993a88728e31b4c4e6f3b28442ab251de5ee434fe06865e1b57063a4f91fc8d9",
+    "spot/BTCUSDT-1h-2021-08.zip": "5cadb462255761842326a2c4b5fe2a91c8a2135c3ba6dd5f0969877f0722f4be",
+    "spot/BTCUSDT-1h-2021-09.zip": "0d344f8ab39d910c148b89fada91256afcb3e8b20eb812ebc158ac8ac527ea07",
+    "spot/BTCUSDT-1h-2021-10.zip": "8065fe2ddd9992398b49fb76e83a60e51392e1ecd4b46c438c075d3e5f6e2291",
+    "spot/BTCUSDT-1h-2021-11.zip": "64d376e949c3518c3b526cac41322114a2e7287395e9089f0da34e25079c2940",
+    "spot/BTCUSDT-1h-2021-12.zip": "b01133a69b22aa7904742a06a892ff3811152377f61e23977051a937afe2fbaa",
+    "klines/BTCUSDT-1h-2021-01.zip": "00de1eb2f3e3bc7f21b7ab321f1681385726fe7ba55306a7337acfd8f81fedfa",
+    "klines/BTCUSDT-1h-2021-02.zip": "c5739d16db0aa917f9b4f196cf1dc3c9741b2889253c029571dcd2d00e83ccbb",
+    "klines/BTCUSDT-1h-2021-03.zip": "518891de0fa643092cac84143c9b35a7cbcebfc75ae0846ce36c8e3adab1929f",
+    "klines/BTCUSDT-1h-2021-04.zip": "0fdf8d01fa2eae368a63dcf709e6e6c5b0fd79bbe83b2f086aefbe2a7890924f",
+    "klines/BTCUSDT-1h-2021-05.zip": "c209747915a1451a7b51d80d92e68332622c1dd1b9517dc7723f78cfa4f28ab9",
+    "klines/BTCUSDT-1h-2021-06.zip": "5134cef4361e0819b721776da6e99f715141d122e3cfbf4be729e3dfc153ac33",
+    "klines/BTCUSDT-1h-2021-07.zip": "97241c02191fd4694daf9836269e6f8ed04ef5bf858414de5a3354678552b54d",
+    "klines/BTCUSDT-1h-2021-08.zip": "4c8290ad0baa9fcf37d45b893e8cae1a1e3b9ef77987a9d9abd64e44ab7deb09",
+    "klines/BTCUSDT-1h-2021-09.zip": "22c55191129632daf70611af13e8f2b0f34a5e79f4876f41744a9848c43b9864",
+    "klines/BTCUSDT-1h-2021-10.zip": "d3b55f8ae3689efe9bccc1d9b7082bda39fa7fa194e4c1197a63d1473ca57b4e",
+    "klines/BTCUSDT-1h-2021-11.zip": "a013f6adfd3012130c0b0bc58895373ae478cd38c646ac87957b855682c7f069",
+    "klines/BTCUSDT-1h-2021-12.zip": "f1dff81c6e322f7d5cee3c0808efd4e35b33e371f04ba613054264d9621318f1",
+    "markPriceKlines/BTCUSDT-1h-2021-01.zip": "df709e82ca000cb568a0fc854d76762ebcf5186db68a4c18e38a5162f32fea18",
+    "markPriceKlines/BTCUSDT-1h-2021-02.zip": "bbea9b6b55a831436a8828150b1581367969a5e8e86d0677c1a5c65ed6bc5870",
+    "markPriceKlines/BTCUSDT-1h-2021-03.zip": "c728b7686c6e671ea473b71c5e6b7d77150f72bde6358c4e9b432f6928a6df42",
+    "markPriceKlines/BTCUSDT-1h-2021-04.zip": "dc5c906151d629706cffe85ff793cb0a91c1d43695fc8587241cd4563720c1b9",
+    "markPriceKlines/BTCUSDT-1h-2021-05.zip": "d4ffc2a08c947f972f49e868831edc5d83a3aed2c2845dd0175c786a58648676",
+    "markPriceKlines/BTCUSDT-1h-2021-06.zip": "582c1e1c0928949e7b916a1685894b90f3b1afd8db8861f062fdb55456ceac4e",
+    "markPriceKlines/BTCUSDT-1h-2021-07.zip": "569b41a00797933a3e2dd9ceaed3e2d4f7bc0526ce2dd06d1190835732958ca7",
+    "markPriceKlines/BTCUSDT-1h-2021-08.zip": "305ee21ca167ead156efdb0380a81644b46273e1bdbe13dfa5f5256737f19f52",
+    "markPriceKlines/BTCUSDT-1h-2021-09.zip": "601ddd081139f3c5f256a823c7965130c7aeb2a2ac39dbdef059efdbc8669218",
+    "markPriceKlines/BTCUSDT-1h-2021-10.zip": "d1b1800f086a78ce21282d4363a4fccb817b210bde9f6773c08d94c50c7336b2",
+    "markPriceKlines/BTCUSDT-1h-2021-11.zip": "0a1e1b534300846caaa2e5abaf91f1ad349cd5d269aa6814b4d70c69456c8d1e",
+    "markPriceKlines/BTCUSDT-1h-2021-12.zip": "6f48453d80e4222086ecae9ddddf701402b0ca591171e9ae4ca5ce98813612e7",
+    "BTCUSDT-1h-2021-07-01.zip": "231ed215935a1fc3a6da4d070403a25db75338ed61c45ef082343aac2b214aef",
+    "BTCUSDT-1h-2021-07-24.zip": "920e7592ea11fe2bd5d2fba9fc76cb955a40eccdf74c25e25ee8f92b3eedcfc7",
+    "BTCUSDT-1h-2021-07-25.zip": "a0bc1410fd38b9e75b98647de17787ee089baa5786d0fd6be79752356c5991fc",
+    "BTCUSDT-1h-2021-07-26.zip": "b4e9e023889d89b63824774f8589e5139872341e05a0e6dc81f35f4d5688de94",
+    "BTCUSDT-1h-2021-07-27.zip": "b95041bc59b91bcb82ca3b3c70d3b8ffea99d3aae5ced415876dc20e1695d4ce",
+    "fundingRate/BTCUSDT-fundingRate-2021-01.zip": "cff916dc4b638ec3de97828e8911cd91cf7d7a3d0836ec0175869c374e66823d",
+    "fundingRate/BTCUSDT-fundingRate-2021-02.zip": "819a7b107443686adb313fc5fc223302a29f3981e1d1bd9828ad0ade65a8a8af",
+    "fundingRate/BTCUSDT-fundingRate-2021-03.zip": "2125fd300848938c7b992b8f7b7b5007d5b277a4ff1ebda7da083b40242729da",
+    "fundingRate/BTCUSDT-fundingRate-2021-04.zip": "9cd888e3b0a1954813d0062c2e60426fdc8e34a7f258f6838371ec67f535b028",
+    "fundingRate/BTCUSDT-fundingRate-2021-05.zip": "ed934afb9cf84df6ecae742e755147333a84244836a66b51523abc66dd5f63af",
+    "fundingRate/BTCUSDT-fundingRate-2021-06.zip": "7b8d9bfb8816636b800764dafb2aa2307d19166c695bfa245adbf7d01d61f766",
+    "fundingRate/BTCUSDT-fundingRate-2021-07.zip": "8ab3df641d3bcf40527491f8e26d046ad2b662d1950ead9555ad32975571b7fe",
+    "fundingRate/BTCUSDT-fundingRate-2021-08.zip": "7eb681cc45b94176f4b9192a62c3a1925d79031ba001cea2d8dec6ff6e5b9c35",
+    "fundingRate/BTCUSDT-fundingRate-2021-09.zip": "03f25a7c25eef18d5f5b5b7bb0b664cab7a210b409f37e95a54e141808a0752d",
+    "fundingRate/BTCUSDT-fundingRate-2021-10.zip": "f25820d6add687addbca3ef43bee58f70853a6da53832a0c1bc22d00dc8ec64a",
+    "fundingRate/BTCUSDT-fundingRate-2021-11.zip": "e2e6b2d7218607e7e4a38137d50f553c2cfb901275c19edf567024c1cc6de85f",
+    "fundingRate/BTCUSDT-fundingRate-2021-12.zip": "bf3ce484faf41d7dccfd38c5cc3d8de34d8297df30ab10784e874cc10fd1b310"
+  }
+}

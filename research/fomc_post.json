@@ -1,0 +1,1446 @@
+{
+  "events": [
+    {
+      "utc": "2022-01-26T19:00:00+00:00",
+      "moves": [
+        "643.02",
+        "87.10"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 11,
+          "entry": "2697.70",
+          "exit": "2680.17",
+          "fee": "0.053778700",
+          "net": "-0.404378700"
+        },
+        {
+          "reason": "SL",
+          "minute": 11,
+          "entry": "2699.05",
+          "exit": "2680.17",
+          "fee": "0.107584400",
+          "net": "-0.485184400"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 8,
+          "entry": "2695.00",
+          "exit": "2712.53",
+          "fee": "0.054075300",
+          "net": "-0.404675300"
+        },
+        {
+          "reason": "SL",
+          "minute": 8,
+          "entry": "2693.65",
+          "exit": "2712.53",
+          "fee": "0.108123600",
+          "net": "-0.485723600"
+        }
+      ]
+    },
+    {
+      "utc": "2022-03-16T18:00:00+00:00",
+      "moves": [
+        "-519.00",
+        "-37.88"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "2650.88",
+          "exit": "2668.12",
+          "fee": "0.053190000",
+          "net": "-0.397990000"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "2649.55",
+          "exit": "2668.12",
+          "fee": "0.106353400",
+          "net": "-0.477753400"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2653.54",
+          "exit": "2651.15",
+          "fee": "0.053046900",
+          "net": "-0.100846900"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2654.87",
+          "exit": "2649.82",
+          "fee": "0.106093800",
+          "net": "-0.207093800"
+        }
+      ]
+    },
+    {
+      "utc": "2022-05-04T18:00:00+00:00",
+      "moves": [
+        "48.60",
+        "6.59"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "2869.31",
+          "exit": "2850.66",
+          "fee": "0.057199700",
+          "net": "-0.430199700"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "2870.74",
+          "exit": "2850.66",
+          "fee": "0.114428000",
+          "net": "-0.516028000"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2866.43",
+          "exit": "2857.97",
+          "fee": "0.057244000",
+          "net": "0.111956000"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2865.00",
+          "exit": "2859.40",
+          "fee": "0.114488000",
+          "net": "-0.002488000"
+        }
+      ]
+    },
+    {
+      "utc": "2022-06-15T18:00:00+00:00",
+      "moves": [
+        "-392.50",
+        "-36.09"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "1069.58",
+          "exit": "1076.54",
+          "fee": "0.021461200",
+          "net": "-0.160661200"
+        },
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "1069.04",
+          "exit": "1076.53",
+          "fee": "0.042911400",
+          "net": "-0.192711400"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "1070.66",
+          "exit": "1063.70",
+          "fee": "0.021343600",
+          "net": "-0.160543600"
+        },
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "1071.20",
+          "exit": "1063.70",
+          "fee": "0.042698000",
+          "net": "-0.192698000"
+        }
+      ]
+    },
+    {
+      "utc": "2022-07-27T18:00:00+00:00",
+      "moves": [
+        "330.30",
+        "44.85"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "1537.71",
+          "exit": "1527.71",
+          "fee": "0.030654200",
+          "net": "-0.230654200"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "1538.48",
+          "exit": "1527.71",
+          "fee": "0.061323800",
+          "net": "-0.276723800"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 9,
+          "entry": "1536.17",
+          "exit": "1546.16",
+          "fee": "0.030823300",
+          "net": "-0.230623300"
+        },
+        {
+          "reason": "SL",
+          "minute": 9,
+          "entry": "1535.40",
+          "exit": "1546.16",
+          "fee": "0.061631200",
+          "net": "-0.276831200"
+        }
+      ]
+    },
+    {
+      "utc": "2022-09-21T18:00:00+00:00",
+      "moves": [
+        "-906.20",
+        "-72.47"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 19,
+          "entry": "1327.21",
+          "exit": "1335.85",
+          "fee": "0.026630600",
+          "net": "-0.199430600"
+        },
+        {
+          "reason": "SL",
+          "minute": 19,
+          "entry": "1326.55",
+          "exit": "1335.85",
+          "fee": "0.053248000",
+          "net": "-0.239248000"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "1328.55",
+          "exit": "1319.91",
+          "fee": "0.026484600",
+          "net": "-0.199284600"
+        },
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "1329.21",
+          "exit": "1319.91",
+          "fee": "0.052982400",
+          "net": "-0.238982400"
+        }
+      ]
+    },
+    {
+      "utc": "2022-11-02T18:00:00+00:00",
+      "moves": [
+        "187.10",
+        "25.26"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1591.00",
+          "exit": "1612.69",
+          "fee": "0.032036900",
+          "net": "0.401763100"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1591.80",
+          "exit": "1611.88",
+          "fee": "0.064073600",
+          "net": "0.337526400"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "1589.40",
+          "exit": "1599.74",
+          "fee": "0.031891400",
+          "net": "-0.238691400"
+        },
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "1588.60",
+          "exit": "1599.73",
+          "fee": "0.063766600",
+          "net": "-0.286366600"
+        }
+      ]
+    },
+    {
+      "utc": "2022-12-14T19:00:00+00:00",
+      "moves": [
+        "-235.70",
+        "-13.25"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1318.19",
+          "exit": "1316.58",
+          "fee": "0.026347700",
+          "net": "0.005852300"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1317.53",
+          "exit": "1317.24",
+          "fee": "0.052695400",
+          "net": "-0.046895400"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 25,
+          "entry": "1319.51",
+          "exit": "1310.93",
+          "fee": "0.026304400",
+          "net": "-0.197904400"
+        },
+        {
+          "reason": "SL",
+          "minute": 8,
+          "entry": "1320.17",
+          "exit": "1310.93",
+          "fee": "0.052622000",
+          "net": "-0.237422000"
+        }
+      ]
+    },
+    {
+      "utc": "2023-02-01T19:00:00+00:00",
+      "moves": [
+        "-84.90",
+        "-6.61"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 8,
+          "entry": "1573.21",
+          "exit": "1583.45",
+          "fee": "0.031566600",
+          "net": "-0.236366600"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "1572.42",
+          "exit": "1583.44",
+          "fee": "0.063117200",
+          "net": "-0.283517200"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1574.79",
+          "exit": "1576.63",
+          "fee": "0.031514200",
+          "net": "0.005285800"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1575.58",
+          "exit": "1575.84",
+          "fee": "0.063028400",
+          "net": "-0.057828400"
+        }
+      ]
+    },
+    {
+      "utc": "2023-03-22T18:00:00+00:00",
+      "moves": [
+        "105.70",
+        "8.39"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 8,
+          "entry": "1807.23",
+          "exit": "1795.48",
+          "fee": "0.036027100",
+          "net": "-0.271027100"
+        },
+        {
+          "reason": "SL",
+          "minute": 8,
+          "entry": "1808.13",
+          "exit": "1795.48",
+          "fee": "0.072072200",
+          "net": "-0.325072200"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1805.41",
+          "exit": "1790.39",
+          "fee": "0.035958000",
+          "net": "0.264442000"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1804.51",
+          "exit": "1791.28",
+          "fee": "0.071915800",
+          "net": "0.192684200"
+        }
+      ]
+    },
+    {
+      "utc": "2023-05-03T18:00:00+00:00",
+      "moves": [
+        "-11.30",
+        "5.74"
+      ],
+      "side": 0,
+      "follow": [
+        {
+          "reason": "WAIT",
+          "net": "0"
+        },
+        {
+          "reason": "WAIT",
+          "net": "0"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "WAIT",
+          "net": "0"
+        },
+        {
+          "reason": "WAIT",
+          "net": "0"
+        }
+      ]
+    },
+    {
+      "utc": "2023-06-14T18:00:00+00:00",
+      "moves": [
+        "-100.90",
+        "-9.25"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1731.34",
+          "exit": "1731.41",
+          "fee": "0.034627500",
+          "net": "-0.036027500"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1730.47",
+          "exit": "1732.28",
+          "fee": "0.069255000",
+          "net": "-0.105455000"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "1733.08",
+          "exit": "1721.82",
+          "fee": "0.034549000",
+          "net": "-0.259749000"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "1733.95",
+          "exit": "1721.82",
+          "fee": "0.069115400",
+          "net": "-0.311715400"
+        }
+      ]
+    },
+    {
+      "utc": "2023-07-26T18:00:00+00:00",
+      "moves": [
+        "56.30",
+        "4.33"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1862.97",
+          "exit": "1862.66",
+          "fee": "0.037256300",
+          "net": "-0.043456300"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1863.90",
+          "exit": "1861.73",
+          "fee": "0.074512600",
+          "net": "-0.117912600"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 14,
+          "entry": "1861.09",
+          "exit": "1873.20",
+          "fee": "0.037342900",
+          "net": "-0.279542900"
+        },
+        {
+          "reason": "SL",
+          "minute": 14,
+          "entry": "1860.16",
+          "exit": "1873.20",
+          "fee": "0.074667200",
+          "net": "-0.335467200"
+        }
+      ]
+    },
+    {
+      "utc": "2023-09-20T18:00:00+00:00",
+      "moves": [
+        "-24.60",
+        "0.31"
+      ],
+      "side": 0,
+      "follow": [
+        {
+          "reason": "WAIT",
+          "net": "0"
+        },
+        {
+          "reason": "WAIT",
+          "net": "0"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "WAIT",
+          "net": "0"
+        },
+        {
+          "reason": "WAIT",
+          "net": "0"
+        }
+      ]
+    },
+    {
+      "utc": "2023-11-01T18:00:00+00:00",
+      "moves": [
+        "3",
+        "-0.59"
+      ],
+      "side": 0,
+      "follow": [
+        {
+          "reason": "WAIT",
+          "net": "0"
+        },
+        {
+          "reason": "WAIT",
+          "net": "0"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "WAIT",
+          "net": "0"
+        },
+        {
+          "reason": "WAIT",
+          "net": "0"
+        }
+      ]
+    },
+    {
+      "utc": "2023-12-13T19:00:00+00:00",
+      "moves": [
+        "227.70",
+        "13.45"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2236.45",
+          "exit": "2234.48",
+          "fee": "0.044709300",
+          "net": "-0.084109300"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2237.57",
+          "exit": "2233.36",
+          "fee": "0.089418600",
+          "net": "-0.173618600"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2234.21",
+          "exit": "2236.72",
+          "fee": "0.044709300",
+          "net": "-0.094909300"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2233.09",
+          "exit": "2237.84",
+          "fee": "0.089418600",
+          "net": "-0.184418600"
+        }
+      ]
+    },
+    {
+      "utc": "2024-01-31T19:00:00+00:00",
+      "moves": [
+        "7.80",
+        "4.49"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 15,
+          "entry": "2341.54",
+          "exit": "2326.32",
+          "fee": "0.046678600",
+          "net": "-0.351078600"
+        },
+        {
+          "reason": "SL",
+          "minute": 15,
+          "entry": "2342.71",
+          "exit": "2326.32",
+          "fee": "0.093380600",
+          "net": "-0.421180600"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2339.18",
+          "exit": "2313.20",
+          "fee": "0.046523800",
+          "net": "0.473076200"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2338.01",
+          "exit": "2314.36",
+          "fee": "0.093047400",
+          "net": "0.379952600"
+        }
+      ]
+    },
+    {
+      "utc": "2024-03-20T18:00:00+00:00",
+      "moves": [
+        "420.20",
+        "23.61"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 17,
+          "entry": "3343.32",
+          "exit": "3321.59",
+          "fee": "0.066649100",
+          "net": "-0.501249100"
+        },
+        {
+          "reason": "SL",
+          "minute": 16,
+          "entry": "3344.99",
+          "exit": "3321.59",
+          "fee": "0.133331600",
+          "net": "-0.601331600"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3339.96",
+          "exit": "3326.93",
+          "fee": "0.066668900",
+          "net": "0.193931100"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3338.29",
+          "exit": "3328.59",
+          "fee": "0.133337600",
+          "net": "0.060662400"
+        }
+      ]
+    },
+    {
+      "utc": "2024-05-01T18:00:00+00:00",
+      "moves": [
+        "636.60",
+        "42.02"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 19,
+          "entry": "2958.96",
+          "exit": "2939.73",
+          "fee": "0.058986900",
+          "net": "-0.443586900"
+        },
+        {
+          "reason": "SL",
+          "minute": 19,
+          "entry": "2960.44",
+          "exit": "2939.73",
+          "fee": "0.118003400",
+          "net": "-0.532203400"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "2956.00",
+          "exit": "2975.23",
+          "fee": "0.059312300",
+          "net": "-0.443912300"
+        },
+        {
+          "reason": "SL",
+          "minute": 6,
+          "entry": "2954.52",
+          "exit": "2975.22",
+          "fee": "0.118594800",
+          "net": "-0.532594800"
+        }
+      ]
+    },
+    {
+      "utc": "2024-06-12T18:00:00+00:00",
+      "moves": [
+        "-543.00",
+        "-30.25"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 15,
+          "entry": "3575.59",
+          "exit": "3598.85",
+          "fee": "0.071744400",
+          "net": "-0.536944400"
+        },
+        {
+          "reason": "SL",
+          "minute": 15,
+          "entry": "3573.80",
+          "exit": "3598.84",
+          "fee": "0.143452800",
+          "net": "-0.644252800"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3579.17",
+          "exit": "3589.91",
+          "fee": "0.071690800",
+          "net": "0.143109200"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3580.96",
+          "exit": "3588.11",
+          "fee": "0.143381400",
+          "net": "-0.000381400"
+        }
+      ]
+    },
+    {
+      "utc": "2024-07-31T18:00:00+00:00",
+      "moves": [
+        "-176.90",
+        "-13.82"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3306.65",
+          "exit": "3292.66",
+          "fee": "0.065993100",
+          "net": "0.213806900"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3305.00",
+          "exit": "3294.31",
+          "fee": "0.131986200",
+          "net": "0.081813800"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 10,
+          "entry": "3309.97",
+          "exit": "3288.46",
+          "fee": "0.065984300",
+          "net": "-0.496184300"
+        },
+        {
+          "reason": "SL",
+          "minute": 10,
+          "entry": "3311.62",
+          "exit": "3288.45",
+          "fee": "0.132001400",
+          "net": "-0.595401400"
+        }
+      ]
+    },
+    {
+      "utc": "2024-09-18T18:00:00+00:00",
+      "moves": [
+        "286.20",
+        "7.36"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 8,
+          "entry": "2327.91",
+          "exit": "2312.78",
+          "fee": "0.046406900",
+          "net": "-0.349006900"
+        },
+        {
+          "reason": "SL",
+          "minute": 8,
+          "entry": "2329.07",
+          "exit": "2312.78",
+          "fee": "0.092837000",
+          "net": "-0.418637000"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 18,
+          "entry": "2325.57",
+          "exit": "2340.70",
+          "fee": "0.046662700",
+          "net": "-0.349262700"
+        },
+        {
+          "reason": "SL",
+          "minute": 18,
+          "entry": "2324.41",
+          "exit": "2340.70",
+          "fee": "0.093302200",
+          "net": "-0.419102200"
+        }
+      ]
+    },
+    {
+      "utc": "2024-11-07T19:00:00+00:00",
+      "moves": [
+        "-381.70",
+        "-10.40"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "2867.29",
+          "exit": "2885.94",
+          "fee": "0.057532300",
+          "net": "-0.430532300"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "2865.86",
+          "exit": "2885.94",
+          "fee": "0.115036000",
+          "net": "-0.516636000"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2870.17",
+          "exit": "2870.03",
+          "fee": "0.057402000",
+          "net": "-0.060202000"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2871.60",
+          "exit": "2868.59",
+          "fee": "0.114803800",
+          "net": "-0.175003800"
+        }
+      ]
+    },
+    {
+      "utc": "2024-12-18T19:00:00+00:00",
+      "moves": [
+        "-576.40",
+        "-16.81"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3866.80",
+          "exit": "3842.06",
+          "fee": "0.077088600",
+          "net": "0.417711400"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3864.87",
+          "exit": "3843.98",
+          "fee": "0.154177000",
+          "net": "0.263623000"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "3870.68",
+          "exit": "3845.53",
+          "fee": "0.077162100",
+          "net": "-0.580162100"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "3872.61",
+          "exit": "3845.52",
+          "fee": "0.154362600",
+          "net": "-0.696162600"
+        }
+      ]
+    },
+    {
+      "utc": "2025-01-29T19:00:00+00:00",
+      "moves": [
+        "-683.80",
+        "-35.15"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3095.22",
+          "exit": "3064.98",
+          "fee": "0.061602000",
+          "net": "0.543198000"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3093.67",
+          "exit": "3066.51",
+          "fee": "0.123203600",
+          "net": "0.419996400"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "SL",
+          "minute": 9,
+          "entry": "3098.32",
+          "exit": "3078.19",
+          "fee": "0.061765100",
+          "net": "-0.464365100"
+        },
+        {
+          "reason": "SL",
+          "minute": 9,
+          "entry": "3099.87",
+          "exit": "3078.18",
+          "fee": "0.123561000",
+          "net": "-0.557361000"
+        }
+      ]
+    },
+    {
+      "utc": "2025-03-19T18:00:00+00:00",
+      "moves": [
+        "-61.30",
+        "0.44"
+      ],
+      "side": 0,
+      "follow": [
+        {
+          "reason": "WAIT",
+          "net": "0"
+        },
+        {
+          "reason": "WAIT",
+          "net": "0"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "WAIT",
+          "net": "0"
+        },
+        {
+          "reason": "WAIT",
+          "net": "0"
+        }
+      ]
+    },
+    {
+      "utc": "2025-05-07T18:00:00+00:00",
+      "moves": [
+        "284.80",
+        "10.38"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "1803.61",
+          "exit": "1791.89",
+          "fee": "0.035955000",
+          "net": "-0.270355000"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "1804.51",
+          "exit": "1791.88",
+          "fee": "0.071927800",
+          "net": "-0.324527800"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1801.79",
+          "exit": "1803.44",
+          "fee": "0.036052300",
+          "net": "-0.069052300"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "1800.89",
+          "exit": "1804.34",
+          "fee": "0.072104600",
+          "net": "-0.141104600"
+        }
+      ]
+    },
+    {
+      "utc": "2025-06-18T18:00:00+00:00",
+      "moves": [
+        "-292.50",
+        "-11.03"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2484.39",
+          "exit": "2492.95",
+          "fee": "0.049773400",
+          "net": "-0.220973400"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2483.15",
+          "exit": "2494.20",
+          "fee": "0.099547000",
+          "net": "-0.320547000"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2486.89",
+          "exit": "2490.45",
+          "fee": "0.049773400",
+          "net": "0.021426600"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "2488.13",
+          "exit": "2489.20",
+          "fee": "0.099546600",
+          "net": "-0.078146600"
+        }
+      ]
+    },
+    {
+      "utc": "2025-07-30T18:00:00+00:00",
+      "moves": [
+        "-129.00",
+        "-5.81"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 10,
+          "entry": "3790.33",
+          "exit": "3814.98",
+          "fee": "0.076053100",
+          "net": "-0.569053100"
+        },
+        {
+          "reason": "SL",
+          "minute": 10,
+          "entry": "3788.43",
+          "exit": "3814.98",
+          "fee": "0.152068200",
+          "net": "-0.683068200"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3794.13",
+          "exit": "3803.41",
+          "fee": "0.075975400",
+          "net": "0.109624600"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3796.03",
+          "exit": "3801.51",
+          "fee": "0.151950800",
+          "net": "-0.042350800"
+        }
+      ]
+    },
+    {
+      "utc": "2025-09-17T18:00:00+00:00",
+      "moves": [
+        "649.60",
+        "75.46"
+      ],
+      "side": 1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 10,
+          "entry": "4504.62",
+          "exit": "4475.35",
+          "fee": "0.089799700",
+          "net": "-0.675199700"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "4506.87",
+          "exit": "4475.34",
+          "fee": "0.179644200",
+          "net": "-0.810244200"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "4500.10",
+          "exit": "4494.59",
+          "fee": "0.089946900",
+          "net": "0.020253100"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "4497.85",
+          "exit": "4496.84",
+          "fee": "0.179893800",
+          "net": "-0.159693800"
+        }
+      ]
+    },
+    {
+      "utc": "2025-10-29T18:00:00+00:00",
+      "moves": [
+        "-239.20",
+        "-15.94"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3986.88",
+          "exit": "3989.78",
+          "fee": "0.079766600",
+          "net": "-0.137766600"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3984.89",
+          "exit": "3991.77",
+          "fee": "0.159533200",
+          "net": "-0.297133200"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3990.88",
+          "exit": "3985.78",
+          "fee": "0.079766600",
+          "net": "-0.181766600"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3992.87",
+          "exit": "3983.79",
+          "fee": "0.159533200",
+          "net": "-0.341133200"
+        }
+      ]
+    },
+    {
+      "utc": "2025-12-10T19:00:00+00:00",
+      "moves": [
+        "-479.70",
+        "-19.00"
+      ],
+      "side": -1,
+      "follow": [
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "3369.77",
+          "exit": "3391.69",
+          "fee": "0.067614600",
+          "net": "-0.506014600"
+        },
+        {
+          "reason": "SL",
+          "minute": 7,
+          "entry": "3368.08",
+          "exit": "3391.68",
+          "fee": "0.135195200",
+          "net": "-0.607195200"
+        }
+      ],
+      "reverse": [
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3373.15",
+          "exit": "3371.12",
+          "fee": "0.067442700",
+          "net": "-0.108042700"
+        },
+        {
+          "reason": "TIME",
+          "minute": 29,
+          "entry": "3374.84",
+          "exit": "3369.43",
+          "fee": "0.134885400",
+          "net": "-0.243085400"
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "20220126.html": "2eb01feeb7c4a5f6b208966756238261f54f860e29261d32141467ebef4c8c4f",
+    "klines/BTCUSDT-1m-2022-01.zip": "9cdbcf68903434c850f9bec60d8174c2cfd105dd24a7566965b442ec15124e04",
+    "klines/ETHUSDT-1m-2022-01.zip": "6b1f5eef19ba80942734c04dd77cf177c7d82bfcc165424a6b9ad005e30df787",
+    "20220316.html": "776a61dab4ec984e6eef0c2f2fe50fa3f1e10fdcabd299ea84a108d0532a089d",
+    "klines/BTCUSDT-1m-2022-03.zip": "4532faf2f92d205fac79b7d25327d2045843b60a4494e00b0962e6b7f028bc06",
+    "klines/ETHUSDT-1m-2022-03.zip": "8dd4fbcefdc6ed44f580daadf7ee180a2206d2c56062efa4e9c29170509b7528",
+    "20220504.html": "f9f36bdb2660403ff1095736041de7a23109d77d41187206e1e5a68cdb2a2be6",
+    "klines/BTCUSDT-1m-2022-05.zip": "768bdbbd11b08d935b3753ecfee7f1e351a346c71b11cf68a4a51296d694f368",
+    "klines/ETHUSDT-1m-2022-05.zip": "ace5b3685a0e64d51b44e8c8028c04f74f4158728e1091c0ee6485e0af8c4a28",
+    "20220615.html": "290d9b857960d7d4619a85b94fdc8a89214d0ac573dac7f79ac93f6028852dc6",
+    "klines/BTCUSDT-1m-2022-06.zip": "8587319eaf1b1f6d73fd34446acdecdc72c47b23ecfd2d88e2a6dd2a35470565",
+    "klines/ETHUSDT-1m-2022-06.zip": "fe28507344a66f351fff61708981dff001cccf5d07f6d1036431c9222a03df7b",
+    "20220727.html": "3589517c8a4805ce7943819fe695c5e04b8adc10be73f833266c104d1731f39d",
+    "klines/BTCUSDT-1m-2022-07.zip": "6fc45fa135a6be85679a6ab0b1268fbd1f8258079295cd134b9a4c535c6b6b65",
+    "klines/ETHUSDT-1m-2022-07.zip": "f74f6765b85cf5ecd3e566ad7c2bcd403a0cf13197a988a832b44f20d7208ca1",
+    "20220921.html": "3b31f5afd1e3ed78027d895dc4ee238e7f32e7700aa76496206c28a646ab273f",
+    "klines/BTCUSDT-1m-2022-09.zip": "fa1adecbe41b530c12f481882115511297ac7b78a9a7ae9d9d21b11c745649a4",
+    "klines/ETHUSDT-1m-2022-09.zip": "a063208820fa69a391071daf2ba30a2eebafc41f1de2b4dac34752980004d83c",
+    "20221102.html": "d6fffff0e08c5e0a030c64df7f33086fad9a76ad4d88533111e9fee06140be5b",
+    "klines/BTCUSDT-1m-2022-11.zip": "96916aba47f230a9bc68cd3fd98d0d352e1fd8f23c16c515107c4d965a2067a3",
+    "klines/ETHUSDT-1m-2022-11.zip": "28c780ededdc1f725869a5bc91edbaf570941b8d3e9fdd8ad815d32d74e07c16",
+    "20221214.html": "98063c88b32e677eaf1abdaa47e11fb074554388d63c2d81319579dbb005f67f",
+    "klines/BTCUSDT-1m-2022-12.zip": "0f4788019cdb29f4db7b03d9efefce099d7adf49c0daf70a144b814b292bf577",
+    "klines/ETHUSDT-1m-2022-12.zip": "1e426fd43bd84ab244e8a47630d7b09084455dc68eee32eb5ccecd9950c68af6",
+    "20230201.html": "c71f87f95ddc8f8afa8ef2ce36128b4e83da4f3d5ac0fd50574bfbef01a546d9",
+    "klines/BTCUSDT-1m-2023-02.zip": "b62ca5df57b1715109cb1fd57097529b28410fb36b0db5bd41dbefe7e070db68",
+    "klines/ETHUSDT-1m-2023-02.zip": "e19b3ba0cfb3121d51d0617a0b0f6889233d8d4e6ce6f391e573adfce2385c88",
+    "20230322.html": "49bd5a2f5aa34c981e5c06c51a3cb906e09ef7c7d242c57a289d768e39fbf632",
+    "klines/BTCUSDT-1m-2023-03.zip": "1cb47aae71e941d3e9d333f9c96723eb35c8b4a7ec90e819c59a7c02f89b03bb",
+    "klines/ETHUSDT-1m-2023-03.zip": "277ce2cc1c7175df2d19ccebe081ff286bc3ef6eb028c698f86c4eca1b9b4989",
+    "20230503.html": "6fc024748ec7a5a87da75222268b1ec69abe6ac12b3e289e20307ac858712ce3",
+    "klines/BTCUSDT-1m-2023-05.zip": "cf9e0ab390e3872ddb9d807ad161933a28e374e09dbee2b9addf659856d1e656",
+    "klines/ETHUSDT-1m-2023-05.zip": "5d75bb047ecbb013fabefd80e883b3dd6d21cd98bfbedb208147e5b2e7c395d6",
+    "20230614.html": "dd83bfa28c5a1081cc01a9546e715d71ca94e00f2b7b41429a26f65e89ea81fc",
+    "klines/BTCUSDT-1m-2023-06.zip": "8dac3fe301198e752b257817542a7ded393dbe00b604f67aba6bc0090778ae95",
+    "klines/ETHUSDT-1m-2023-06.zip": "726c301fe41f23a79eed5a09ff556ffb9dbdfb54ce2a66fe2737ae61c33d07c1",
+    "20230726.html": "ffdf48bfef54577ea32a3e5058bc41228de578d76f5d294bc5b2229a779e362e",
+    "klines/BTCUSDT-1m-2023-07.zip": "5cc84c767c9f4d1fa3cb3d33bd009a0b5e3a445e9c89ad2ef259c90b0365cbc3",
+    "klines/ETHUSDT-1m-2023-07.zip": "cd3bcf0ed40e17b4c4cbce1f6af1c8fe2be309db2fecdfc7436f7c453a15e177",
+    "20230920.html": "d4b67bd36315fb3d23407ff18926bf5d78bfd7359898c158ce0bddb0e2d65f7d",
+    "klines/BTCUSDT-1m-2023-09.zip": "ea43f6e612b54e165c47ea30955b8d9e825b1d3ad1846f12c03ad0f0fced9029",
+    "klines/ETHUSDT-1m-2023-09.zip": "1d57af68d4f8d652bb6a4d78cd50b6ceecb4aff4b19a2cb59c7d1cba005dc386",
+    "20231101.html": "cf70a203a2ee9a18d4ff9e84ed1456936efc1376dd501bf69ad2ea3faa7d92d5",
+    "klines/BTCUSDT-1m-2023-11.zip": "63aa156170b2316927ae4c4928cc78866934a02b4bbc14c730b5fe4790383a80",
+    "klines/ETHUSDT-1m-2023-11.zip": "5eeb6b99e8dc6889fe9d317f373f4f587c4c8d35de9ee2854a6471d6fd7b3e1b",
+    "20231213.html": "d7bc7b944e86194759cb4a94ef0a7b30be0acd7c43cda4c4c41b47a0b50467c3",
+    "klines/BTCUSDT-1m-2023-12.zip": "947ea9b1c5dfa301f1d5ff89d28f3ee49bc73eef2cfa1f0dc4024048458eb60b",
+    "klines/ETHUSDT-1m-2023-12.zip": "6ebf84e9b991619d772af5d9835175c5e456688c33c72affa35b3aecbac30d09",
+    "20240131.html": "3d09628cea5a8a8d99715be82bafdece58b40064de21074bd626cea904164fe6",
+    "klines/BTCUSDT-1m-2024-01.zip": "21eeac04a76a7a35b10467e5e752fb2f8cff77cdeb57df6b50a23ce8d69bb190",
+    "klines/ETHUSDT-1m-2024-01.zip": "7fa68ec5fedc6eef175ed0af6e9f252062f6ceaca016106c265e6e4b724b5ef2",
+    "20240320.html": "f5dc0480eb638457f29617d55914ec2b5db4d96396b8ec20120b5f48ab8c9b50",
+    "klines/BTCUSDT-1m-2024-03.zip": "040b8e448e4243072b88b0d9908dfebed91bba943b75f4e831fa5337a2e1dab9",
+    "klines/ETHUSDT-1m-2024-03.zip": "dd10515a9b010920bac628f2ec600405ff8e41de7d0f81694fbf391ca54b86b2",
+    "20240501.html": "19b55b51172485e25217a0868900b094615fa2e47336e0e146c15e6ff9032354",
+    "klines/BTCUSDT-1m-2024-05.zip": "42de617ed643def54b5a2c3fceb7cd2edec91aafaa01104a097b2ded5c5122d4",
+    "klines/ETHUSDT-1m-2024-05.zip": "d512aa43b5b6a5168fa1b6242fe4cf01c88e51c78bb9f4d202f0ca2e42338f96",
+    "20240612.html": "46b5b0163befeee0a89f981c8653ffba621629a38750e2d7df3a19ba30217b15",
+    "klines/BTCUSDT-1m-2024-06.zip": "93499da4990fec5471bb0d73c91116e7d20a8b2697d7a4491665d6d1b8e85c85",
+    "klines/ETHUSDT-1m-2024-06.zip": "57e4b010904bbd754ee951ada7d9edd34bc4242379ae49fb66352e2c5f5cb525",
+    "20240731.html": "ea7b3e2f32dd420386c3c6c39ecb97760f1be1e5df910ae2f59f485f2450dbfa",
+    "klines/BTCUSDT-1m-2024-07.zip": "97f9cd5104a33828c5c2d8d03a2796d600102ab88737d1c6da515b9609540c3c",
+    "klines/ETHUSDT-1m-2024-07.zip": "34a3729eb2f6dd1563715e085eb936a4034357d95cba2605b96cf1cb5c533b65",
+    "20240918.html": "4bb28fec12e97cb88f687bf1e7683a9fdc5dba2a8b5ddea68d3389f3feb6300b",
+    "klines/BTCUSDT-1m-2024-09.zip": "16fe2e13728236bfbd3efee99671612daadeea3b62dfd55d8874feae9faa4946",
+    "klines/ETHUSDT-1m-2024-09.zip": "317e18ce04f6312b4a3de3b5504bef2001a92bf72cb8e4988e160ee327c9c737",
+    "20241107.html": "ad984da2d7ee5a8f09a91c00a64bea641debff235fdd28c6acee8a45aa1dc85e",
+    "klines/BTCUSDT-1m-2024-11.zip": "9c3dad038f4b043ec51d4200f57d15a0a07b3fc32b3ea3dca6a96543b9624941",
+    "klines/ETHUSDT-1m-2024-11.zip": "4170f68dd576e8af35ecc9b19808dcb673c0423838bd560c7c4c1fabefdad5ad",
+    "20241218.html": "742f88e96d013fc6efeb7ba20a9af0e1928eec829609b5191318e233f1d5acbe",
+    "klines/BTCUSDT-1m-2024-12.zip": "bfce141d2a152c2b94d85b797fe18ebfa195fa0e6091a7ccc06663ae1309466f",
+    "klines/ETHUSDT-1m-2024-12.zip": "82018947075e35e5ac0a771bb97a22118008db2c6fb6a94f8c1a2c4ebb34d12b",
+    "20250129.html": "943493c900642e7e041bbdc5e78286d2b39712628bff2a03eb9c493485db6b31",
+    "klines/BTCUSDT-1m-2025-01.zip": "b69ca5b2c2d1ae00d68d2790d09138cb2a44085ff19e0da5dc98b569ea7e489e",
+    "klines/ETHUSDT-1m-2025-01.zip": "05e33ba3568c5381a36764097ea93917a7f1a93fadd1a0018e64bedb042526f6",
+    "20250319.html": "668cab9258697d67b2c2a162924bdf148ed269bf289c5f66336c7da1255db79f",
+    "klines/BTCUSDT-1m-2025-03.zip": "4837163333c9c9978255b8870a5a6de1bc48bd22a6c72fef54665a8d4e70b4df",
+    "klines/ETHUSDT-1m-2025-03.zip": "82351bb41febb62d3680c761cf7cf9e29182435d9b4843e674ded63de3b29a32",
+    "20250507.html": "84018bd2b9815194840138b0139efb1e1b5a5ca2fb14d67cd1c53fbe7d24fadc",
+    "klines/BTCUSDT-1m-2025-05.zip": "7acab7e40a74db53a2d6c35373ebe327eefa85b98f8c92fbe58755881e3841ee",
+    "klines/ETHUSDT-1m-2025-05.zip": "a2560653e2f602444d2201e44e77cdba6e48233649d22fb7e8c703ce9fc6277a",
+    "20250618.html": "135ac9933b653ecf74c969c5124593db650f894b478a4a6b6daefbb506b33475",
+    "klines/BTCUSDT-1m-2025-06.zip": "78872b32c4d0bbc2d89a0459539b90cff47de08a9a56fdf8d233943a32e78efc",
+    "klines/ETHUSDT-1m-2025-06.zip": "189aa2e5daf3621f6f7f9fd58df763e0667592f3baf407270e0ad42399155c69",
+    "20250730.html": "ece78fe933da780e9dead651db2c8234480b1c8aa5e11218caffde8960464cb5",
+    "klines/BTCUSDT-1m-2025-07.zip": "cf5fe0891c80e68d2d613eb5457100b7d886eee8cc913ccdd96ef45e757a5aaf",
+    "klines/ETHUSDT-1m-2025-07.zip": "e3af3ee3ac3251d313ad8987169d5c02bfd8c094bf047bbce9373eaf19ee479c",
+    "20250917.html": "8c504e6d220cabd28b9c0c325b1ea058c8bbbf819c5838cb0fa0102066382f27",
+    "klines/BTCUSDT-1m-2025-09.zip": "c296ba45c215934e9750ca82846c7b5d14be661649d8e4423eac834cf57330dc",
+    "klines/ETHUSDT-1m-2025-09.zip": "dc1f5e05a0b873accd0ed2a854ee14086da03b08a581198b20b5658042c6dc5f",
+    "20251029.html": "15816816c2a76542d6e029f190c7fe31f7b4486dc780635e9515c5587aa41e5e",
+    "klines/BTCUSDT-1m-2025-10.zip": "bb7f53350fe27b6d8e38b5856ffc43f9ecda9d568d5bf31d0db0cd011da7100f",
+    "klines/ETHUSDT-1m-2025-10.zip": "c0b8d557384ce1cd77df8f08cb6775f350a531a1792fa9deceb05f51a3939438",
+    "20251210.html": "e00ce1e88ca89344fe37fbada75280c63b1dcaac7e1f0095c5e9a5164c9a1d72",
+    "klines/BTCUSDT-1m-2025-12.zip": "2d5b2e1887dac1dfe450010877de7203a72e19df7a771067b980bbb07ad3069c",
+    "klines/ETHUSDT-1m-2025-12.zip": "8fc3e01faeb240ed9f77e4ba8bbcdf42bb7b0c7004d35fe8010bd0fd9090e4a9"
+  }
+}
