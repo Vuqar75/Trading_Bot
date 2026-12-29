@@ -55,3 +55,15 @@ class EarlyTest(unittest.TestCase):
             np.testing.assert_allclose(p.sum(axis=1),1)
             with self.assertRaises(ValueError):
                 infer(spec,np.full((1,34),np.nan))
+
+    def test_truncated_inference(self):
+        from research.early_audit import forecast
+        rng = np.random.default_rng(15)
+        v = rng.uniform(100,101,size=(15,125,7))
+        v[:,:,1] += 2
+        v[:,:,2] -= 2
+        t = np.array([120])
+        a = forecast(v,t,2025)
+        b = forecast(v[:,:120],t,2025)
+        np.testing.assert_array_equal(a[2],b[2])
+        np.testing.assert_array_equal(a[3][2],b[3][2])
