@@ -1,0 +1,152 @@
+{
+  "2024": {
+    "threshold": 0.05518278160458921,
+    "hours": {
+      "n": 8784,
+      "flagged": 1503,
+      "extreme": 456,
+      "hits": 382,
+      "precision": 0.2541583499667332,
+      "recall": 0.8377192982456141
+    },
+    "original": {
+      "n": 140,
+      "flagged": 60,
+      "extreme": 16,
+      "hits": 14,
+      "precision": 0.23333333333333334,
+      "recall": 0.875,
+      "base": {
+        "high": {
+          "n": 60,
+          "net": 0.21643635499999989,
+          "without_best_day": -8.011393635000001
+        },
+        "other": {
+          "n": 80,
+          "net": 6.060562989999999,
+          "without_best_day": 3.6493921899999995
+        }
+      },
+      "stress": {
+        "high": {
+          "n": 60,
+          "net": -7.8495203,
+          "without_best_day": -15.40145296
+        },
+        "other": {
+          "n": 80,
+          "net": -4.823220490000002,
+          "without_best_day": -6.954762090000003
+        }
+      }
+    },
+    "direct": {
+      "n": 69,
+      "flagged": 40,
+      "extreme": 19,
+      "hits": 18,
+      "precision": 0.45,
+      "recall": 0.9473684210526315,
+      "base": {
+        "high": {
+          "n": 40,
+          "net": -18.720307555,
+          "without_best_day": -22.653057255000004
+        },
+        "other": {
+          "n": 29,
+          "net": -6.34672407,
+          "without_best_day": -8.31770407
+        }
+      },
+      "stress": {
+        "high": {
+          "n": 40,
+          "net": -24.30246577,
+          "without_best_day": -28.09247668
+        },
+        "other": {
+          "n": 29,
+          "net": -10.2947161,
+          "without_best_day": -12.132676100000001
+        }
+      }
+    }
+  },
+  "2025": {
+    "threshold": 0.08365306953767505,
+    "hours": {
+      "n": 8760,
+      "flagged": 191,
+      "extreme": 456,
+      "hits": 170,
+      "precision": 0.8900523560209425,
+      "recall": 0.37280701754385964
+    },
+    "original": {
+      "n": 30,
+      "flagged": 8,
+      "extreme": 8,
+      "hits": 8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "base": {
+        "high": {
+          "n": 8,
+          "net": -2.8270620750000006,
+          "without_best_day": -3.0102567750000007
+        },
+        "other": {
+          "n": 22,
+          "net": 0.6150130750000006,
+          "without_best_day": -0.7022109249999996
+        }
+      },
+      "stress": {
+        "high": {
+          "n": 8,
+          "net": -3.9537123400000005,
+          "without_best_day": -3.9537123400000005
+        },
+        "other": {
+          "n": 22,
+          "net": -2.4055599,
+          "without_best_day": -3.6120079
+        }
+      }
+    },
+    "direct": {
+      "n": 6,
+      "flagged": 2,
+      "extreme": 2,
+      "hits": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "base": {
+        "high": {
+          "n": 2,
+          "net": -1.52107092,
+          "without_best_day": -1.52107092
+        },
+        "other": {
+          "n": 4,
+          "net": -0.642761495,
+          "without_best_day": -0.8296743950000001
+        }
+      },
+      "stress": {
+        "high": {
+          "n": 2,
+          "net": -1.78686184,
+          "without_best_day": -1.78686184
+        },
+        "other": {
+          "n": 4,
+          "net": -1.2133529900000002,
+          "without_best_day": -1.2577787900000001
+        }
+      }
+    }
+  }
+}
