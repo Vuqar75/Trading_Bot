@@ -19,7 +19,7 @@ def augmented(f,d,btc,v,k):
     return np.r_[rv.vector(f,d),candle(btc,k,d),candle(v,k,d)]
 
 
-def run(data):
+def run(data,callback=None):
     result = {}
     def assess(year,grid,others,signals,t,x,eth,designs):
         rows,targets = [],[]
@@ -63,6 +63,8 @@ def run(data):
                     assert abs(a['net']-y[keep].sum())<1e-7
                 r[label]=a
             out[name]=r
+        if callback:
+            callback(year,grid,others,signals,keys,forecasts["original"])
         result[year]=out
     rv.panel(data,callback=assess)
     return result
