@@ -111,10 +111,11 @@ def ledger(grid,data,signals,cost,minute,passive=False,delayed=False):
         if equity<=opening*.99:
             daily += 1
             continue
-        if passive and not crossed(data[sym],sym,t,d):
+        use_limit = t in passive if isinstance(passive,set) else passive
+        if use_limit and not crossed(data[sym],sym,t,d):
             missed += 1
             continue
-        r = fill(data[sym],sym,t,d,cost,equity,minute,passive,delayed)
+        r = fill(data[sym],sym,t,d,cost,equity,minute,use_limit,delayed)
         if r is None:
             rejected += 1
             continue
@@ -246,7 +247,7 @@ def delayed_entry(grid,data,signals):
                 stress=ledger(grid,data,selected,2,False,delayed=True))
 
 
-def panel(data,compare=False):
+def panel(data,compare=False,callback=None):
     grid = pd.date_range('2023-01-01',periods=len(data[0]),freq='15min',tz='UTC')
     assert grid[-1].year==2025
     ctx = panel_features(data[0])
@@ -276,6 +277,8 @@ def panel(data,compare=False):
         result[year] = dict(train=len(y),eth_events=int(test.sum()),other_events=events,
                             eth=report(grid,{'ETHUSDT':eth},control),
                             others=report(grid,others,signals))
+        if callback:
+            callback(year,grid,others,signals,t[train],x[train],eth,designs)
         if compare:
             result[year]['limit'] = comparison(grid,others,signals)
             result[year]['delay'] = delayed_entry(grid,others,signals)

@@ -50,3 +50,12 @@ class TestTransfer(unittest.TestCase):
         self.assertLess(r['net'],0)
         self.v[2,2] = 1850
         self.assertEqual(fill(self.v,'ETHUSDT',0,1,1,1000,delayed=True)['reason'],'SL')
+
+    def test_mixed_route(self):
+        from research.outside_eth import ledger
+        import pandas as pd
+        grid = pd.date_range('2025-01-01',periods=80,freq='15min')
+        signals = {0:(1,'ETHUSDT',1),4:(1,'ETHUSDT',1)}
+        r = ledger(grid,{'ETHUSDT':self.v},signals,1,False,{4})
+        self.assertEqual(r['n'],1)
+        self.assertEqual(r['missed'],1)
