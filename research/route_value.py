@@ -46,7 +46,7 @@ def decompose(pred,actual):
                 mean_realized=float(chosen.mean()) if len(chosen) else None)
 
 
-def run(data):
+def run(data,callback=None):
     result = {}
     def compare(year,grid,others,signals,t,x,eth,designs):
         keys = sorted(signals)
@@ -87,6 +87,8 @@ def run(data):
                 if a['dd']<5 and not a['daily_skip']:
                     assert abs(a['net']-diag['net'])<1e-7
                 r[scenario] = dict(account=a,paired=diag)
+            if callback and name=='pooled':
+                callback(year,grid,others,designs,estimator,orders,limits)
             results[name] = r
         result[year] = results
     check = panel(data,True,compare)
