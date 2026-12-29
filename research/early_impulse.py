@@ -111,6 +111,11 @@ def split(grid,t,year):
 
 def train(grid,t,x,y,net,year):
     tr,te = split(grid,t,year)
+    return train_window(t,x,y,net,year,tr,te)
+
+
+def train_window(t,x,y,net,year,tr,te):
+    assert np.array_equal(np.flatnonzero(tr),np.arange(tr.sum()))
     assert t[tr].max()+3<t[te].min() and len(net)>=tr.sum()
     valid = np.isfinite(x[tr]).all(axis=2)
     a,b = x[tr][valid],y[tr][valid]
