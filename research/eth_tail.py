@@ -81,6 +81,28 @@ def split_year(grid,t,year):
     return train,test
 
 
+def attribution(y,p,t,last):
+    common = y.mean(axis=1)
+    spread = (y[:,0]-y[:,1])/2
+    ml = spread*np.sign(p[:,0]-p[:,1])
+    follow = spread*np.sign(last)
+    big = (y>=100).any(axis=1)
+    result = {}
+    for label,mask in [('all',np.ones(len(t),bool)),('big',big),('other',~big)]:
+        result[label] = dict(n=int(mask.sum()), common=float(common[mask].mean()),
+                             ml=float(ml[mask].mean()), follow=float(follow[mask].mean()),
+                             chosen=float((common+ml)[mask].mean()))
+    blocks = (t-t[0])//10080
+    counts = np.bincount(blocks)
+    draw = np.random.default_rng(7).integers(len(counts),size=(5000,len(counts)))
+    total = counts[draw].sum(axis=1)
+    for label,values in [('ml',ml),('follow',follow),('delta',ml-follow)]:
+        sums = np.bincount(blocks,weights=values)
+        samples = sums[draw].sum(axis=1)/total
+        result[label+'_interval'] = np.quantile(samples,[.025,.975]).tolist()
+    return result
+
+
 def run(bars,extra,h):
     v = bars[1]
     grid = pd.date_range('2023-01-01',periods=len(v),freq='min',tz='UTC')
@@ -104,6 +126,7 @@ def run(bars,extra,h):
         prob,dist,direct = [np.column_stack(pair) for pair in zip(*estimates)]
         for j,name in enumerate(['long','short']):
             a[name] = calibration(y[tr,j],y[te,j],prob[:,j])
+        a['attribution'] = attribution(y[te],prob,t[te],x[te,6])
         a['direction'] = orientation(y[te],prob,t[te])
         a['direct'] = evaluate(grid,v,t[te],direct,y[te])
         a['distribution'] = evaluate(grid,v,t[te],dist,y[te])

@@ -31,3 +31,14 @@ class TestTail(unittest.TestCase):
         p = np.zeros((1,2))
         r = evaluate(grid,None,np.array([0]),p,p)
         self.assertEqual(r['base']['net'],0)
+
+    def test_direction_attribution(self):
+        from research.eth_tail import attribution
+        y = np.array([[120.,-40.],[-30.,-10.],[20.,10.]])
+        p = np.array([[.8,.1],[.1,.2],[.5,.5]])
+        a = attribution(y,p,np.arange(3)*60,np.array([-1,1,0]))
+        self.assertEqual(a['big']['ml'],80.)
+        self.assertEqual(a['big']['common'],40.)
+        self.assertEqual(a['other']['ml'],5.)
+        self.assertEqual(a['other']['follow'],-5.)
+        self.assertAlmostEqual(a['all']['chosen'],(120.-10.+15.)/3)
