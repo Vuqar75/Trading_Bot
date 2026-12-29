@@ -1,0 +1,98 @@
+[
+  {
+    "utc": "2025-01-02 06:00:00+00:00",
+    "minute_reason": "EXPIRED",
+    "count": 7896,
+    "sha256": "c2372bed03d3cfd1b50cc09d043c7e1b0775befae5935f0554f992d75d66d9c7",
+    "result": "EXPIRED"
+  },
+  {
+    "utc": "2025-02-03 01:30:00+00:00",
+    "minute_reason": "CROSSED",
+    "count": 78172,
+    "sha256": "e3c3229635a77d82be200bc8c95a1fe3764a64110f9e4e6923bacfbb54c84e7d",
+    "result": "CROSSED"
+  },
+  {
+    "utc": "2025-03-01 16:45:00+00:00",
+    "minute_reason": "SL",
+    "count": 24655,
+    "sha256": "f0e00280e2cec4249d2a4dcf5ad8cb5396eef3967042448c92a54442d6170276",
+    "result": "SL",
+    "entry_id": 2069803291,
+    "exit_id": 2069817561,
+    "entry_ms": 1740847610866,
+    "exit_ms": 1740848134131,
+    "base": -0.35071320000000294,
+    "stress": -0.41664840000000114
+  },
+  {
+    "utc": "2025-04-03 04:15:00+00:00",
+    "minute_reason": "EXPIRED",
+    "count": 6956,
+    "sha256": "4803a277c17c1e7337b56d0f47b94657c80fc25e8daa4348eb2d5a51db2a5200",
+    "result": "EXPIRED"
+  },
+  {
+    "utc": "2025-05-01 04:00:00+00:00",
+    "minute_reason": "TIME",
+    "count": 6457,
+    "sha256": "c3007b5dd276eaa8d053fd61d92c8e28782bc04ed8782bc9d088060c6df6ad25",
+    "result": "TIME",
+    "entry_id": 2171450769,
+    "exit_id": 2171456107,
+    "entry_ms": 1746072063138,
+    "exit_ms": 1746072720056,
+    "base": -0.011740399999999457,
+    "stress": -0.06586280000000129
+  },
+  {
+    "utc": "2025-06-01 08:30:00+00:00",
+    "minute_reason": "EXPIRED",
+    "count": 7927,
+    "sha256": "fc5a13f1c3878644012ca739c22b5bcedf0052ca2d46e0520f65b97e925c56d0",
+    "result": "EXPIRED"
+  },
+  {
+    "utc": "2025-07-01 03:15:00+00:00",
+    "minute_reason": "EXPIRED",
+    "count": 5660,
+    "sha256": "e6518af7b58c39545bc998fc884c5ad8869cc35ba7f31b0363a93013b24ef92e",
+    "result": "EXPIRED"
+  },
+  {
+    "utc": "2025-08-01 12:30:00+00:00",
+    "minute_reason": "EXPIRED",
+    "count": 65852,
+    "sha256": "6f63cbe35035f0ab31963312fa89b80c34071924e767e018dae5ca836207d02d",
+    "result": "EXPIRED"
+  },
+  {
+    "utc": "2025-09-01 15:15:00+00:00",
+    "minute_reason": "CROSSED",
+    "count": 21502,
+    "sha256": "3e68815ef5ee928972a25ac236e434f0944d517e7e77701b0dae0daac7aa194c",
+    "result": "CROSSED"
+  },
+  {
+    "utc": "2025-10-01 10:00:00+00:00",
+    "minute_reason": "EXPIRED",
+    "count": 21463,
+    "sha256": "90b89ddac47403346bbf7ec2e7d3d2fc0ea85cb5d6a4635e75c16dcd1d7d9d9d",
+    "result": "EXPIRED"
+  },
+  {
+    "utc": "2025-11-03 04:30:00+00:00",
+    "minute_reason": "EXPIRED",
+    "count": 17244,
+    "sha256": "988ff7ce7d1a225907d4b607b5fc63a08dbfecaeac34f422cc992438632c0561",
+    "result": "EXPIRED"
+  },
+  {
+    "utc": "2025-12-01 07:30:00+00:00",
+    "minute_reason": "CROSSED",
+    "count": 16192,
+    "sha256": "074eab813554b57fe99c5efcbe664ce32c8a4ca40581b54162df1ee16e1fd19b",
+    "result": "CROSSED"
+  }
+]
