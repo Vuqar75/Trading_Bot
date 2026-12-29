@@ -37,14 +37,30 @@ def archives(root):
     return np.stack(data)
 
 
-def fill(v, symbol, t, side, cost, equity, minute=False):
+def limit(v,symbol,t,side):
+    tick = RULES[symbol][0]
+    opening = round(v[t+1,0]/tick)
+    return (opening*(1000-side)+(999 if side<0 else 0))//1000
+
+
+def crossed(v,symbol,t,side):
+    extreme = round(v[t+1,2 if side==1 else 1]/RULES[symbol][0])
+    return side*(extreme-limit(v,symbol,t,side))<0
+
+
+def fill(v, symbol, t, side, cost, equity, minute=False, passive=False):
     tick,step,minimum,notional = RULES[symbol]
     k,end = t+1,t+(60 if minute else 3)
     raw = round(v[k,0]/tick)
+    if passive:
+        assert not minute
+        raw = limit(v,symbol,t,side)
+        if not crossed(v,symbol,t,side):
+            return None
     stop = raw-side*ceil(raw*6/1000)
     def adverse(price,d):
         return (price*(10000+d*2*cost)+(9999 if d>0 else 0))//10000
-    entry = adverse(raw,side)
+    entry = raw if passive else adverse(raw,side)
     protected = adverse(stop,-side)
     fee = .0005*cost
     risk = tick*(abs(entry-protected)+fee*(entry+protected))
@@ -78,12 +94,12 @@ def fill(v, symbol, t, side, cost, equity, minute=False):
                 low=min(low,net),bp=net*10000/(size*entry*tick),reason=reason)
 
 
-def ledger(grid,data,signals,cost,minute):
+def ledger(grid,data,signals,cost,minute,passive=False):
     peak = equity = 1000.
     day = None
     rows = []
     dd = 0.
-    rejected = daily = 0
+    rejected = daily = missed = 0
     for t,(score,sym,d) in sorted(signals.items()):
         if dd>=5:
             break
@@ -92,7 +108,10 @@ def ledger(grid,data,signals,cost,minute):
         if equity<=opening*.99:
             daily += 1
             continue
-        r = fill(data[sym],sym,t,d,cost,equity,minute)
+        if passive and not crossed(data[sym],sym,t,d):
+            missed += 1
+            continue
+        r = fill(data[sym],sym,t,d,cost,equity,minute,passive)
         if r is None:
             rejected += 1
             continue
@@ -105,7 +124,7 @@ def ledger(grid,data,signals,cost,minute):
     assert abs(equity-1000-total())<1e-7
     top = sorted((r['net'] for r in rows if r['net']>0),reverse=True)
     long_n = sum(r['d']==1 for r in rows)
-    return dict(n=len(rows),size_skip=rejected,daily_skip=daily,dd=dd,
+    return dict(n=len(rows),size_skip=rejected,**(dict(missed=missed) if passive else {}),daily_skip=daily,dd=dd,
                 long_n=long_n,short_n=len(rows)-long_n,
                 long=total(cond=lambda r:r['d']==1),short=total(cond=lambda r:r['d']==-1),
                 h1=total(cond=lambda r:r['month']<=6),h2=total(cond=lambda r:r['month']>6),
@@ -187,7 +206,29 @@ def panel_features(v):
             relative(turnover),relative(turnover/count)])
 
 
-def panel(data):
+def comparison(grid,data,signals):
+    out = {}
+    for label,cost in [('base',1),('stress',2)]:
+        market = shared = passive = 0.
+        n = 0
+        for t,(_,sym,d) in signals.items():
+            a = fill(data[sym],sym,t,d,cost,1000)
+            b = fill(data[sym],sym,t,d,cost,1000,passive=True)
+            assert a is not None
+            market += a['net']
+            if b:
+                n += 1
+                shared += a['net']
+                passive += b['net']
+        delta = passive-market
+        assert abs(delta-((passive-shared)+(shared-market)))<1e-8
+        out[label] = dict(common_n=n,market=market,passive=passive,
+                          common_delta=passive-shared,missed_delta=shared-market,delta=delta,
+                          account=ledger(grid,data,signals,cost,False,True))
+    return out
+
+
+def panel(data,compare=False):
     grid = pd.date_range('2023-01-01',periods=len(data[0]),freq='15min',tz='UTC')
     assert grid[-1].year==2025
     ctx = panel_features(data[0])
@@ -217,6 +258,8 @@ def panel(data):
         result[year] = dict(train=len(y),eth_events=int(test.sum()),other_events=events,
                             eth=report(grid,{'ETHUSDT':eth},control),
                             others=report(grid,others,signals))
+        if compare:
+            result[year]['limit'] = comparison(grid,others,signals)
     return result
 
 
