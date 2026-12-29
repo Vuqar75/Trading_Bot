@@ -1,0 +1,2 @@
+# BTC replication
+After observing ETH annual results, replicate HEDGED_FUNDING_PROTOCOL.md unchanged on BTCUSDT USD-M and BTCUSDT spot, using 0.001 BTC both sides and rounding futures to 0.10 USDT. This is a second asset in correlated years, not an independent test period. Confirm 20–100 USDT futures and 10–100 spot limits at entry. Include all years even if inconclusive. No capital scaling or 2026.
