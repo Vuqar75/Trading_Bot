@@ -1,0 +1,264 @@
+{
+  "train": 2262,
+  "test": 2189,
+  "hashes": {
+    "ETHUSDT-bookDepth-2025-01-01.zip": "74914f30bec0df82bd2669f9b658e8b9882cba25550f719961bdc06a964e3e4f",
+    "ETHUSDT-bookDepth-2025-01-08.zip": "1c52438bca64a1d78d42138fe3b2565546d2355733e7847ce59453377aaa1ba9",
+    "ETHUSDT-bookDepth-2025-01-15.zip": "49cf469c98eb4b89253137ef9b0344d856ebcacb3d80d03cfd762c80c9fa98f9",
+    "ETHUSDT-bookDepth-2025-01-22.zip": "ce0a2b88634eb86e75561a06124f19d7743797de5ddba249f981848ea92944c8",
+    "ETHUSDT-bookDepth-2025-02-01.zip": "23c0d6f64afa87b982d8a28abd4a97f344e01fd8d45162afb17703ef515c8e10",
+    "ETHUSDT-bookDepth-2025-02-08.zip": "15375978903ad98151c1096c2d929a019419d7865f4fcff381cbb1a0875ef87a",
+    "ETHUSDT-bookDepth-2025-02-15.zip": "e4c9bbb554bf7eecde8128fa8d1135ca3b09a56141d6acc67769ed52317e203b",
+    "ETHUSDT-bookDepth-2025-02-22.zip": "bd9399461bf497b46c517e49055a035b90dbbf8ef86c3d1a71c47e44884a1e27",
+    "ETHUSDT-bookDepth-2025-03-01.zip": "b791a4125d4d91b1451c22b04144b85e0d48ab1d97f795c9c062a66f99306820",
+    "ETHUSDT-bookDepth-2025-03-08.zip": "c146613baf0f3402bb8804fc92841119a47248384d28d0d3e6e0f13c8cec961e",
+    "ETHUSDT-bookDepth-2025-03-15.zip": "7e353d1d8df5464c6230b85004bad45df5ff0f45505a56139da844f2ac0965cd",
+    "ETHUSDT-bookDepth-2025-03-22.zip": "2230ced7fa7849e510b7e7f4bc7f7f8a49843fb7ca4b79fd0c2ab810942a4c0d",
+    "ETHUSDT-bookDepth-2025-04-01.zip": "8d5a77f370f6f1bfd4efb0bb82f13745a7e4680d84f7ad6342ddddac9d32a3be",
+    "ETHUSDT-bookDepth-2025-04-08.zip": "f7befc8c5b3f15f50056302bbc0cb5a29e55feab4f4d214905aebaf0d16732a7",
+    "ETHUSDT-bookDepth-2025-04-15.zip": "66864241ebb605cea577ddb8780329111c553f8bf2b86f5f9ea427c87e04c750",
+    "ETHUSDT-bookDepth-2025-04-22.zip": "e50957b77040346986a0833174737fe4e879936cc943c65a6c5156b2822e354e",
+    "ETHUSDT-bookDepth-2025-05-01.zip": "08105c0a78436c5b93924dbb82792fab93c3fd32e1c55ecba22b93b918a04f1b",
+    "ETHUSDT-bookDepth-2025-05-08.zip": "a8e6bcd2acfedb540e20aacbe2761b2b630e951219f7196d1b2b80883c254943",
+    "ETHUSDT-bookDepth-2025-05-15.zip": "8e23fe7a9e00345cbe7705e561bda21cafd0703e90e954f8b0365ff4e9bd0a3e",
+    "ETHUSDT-bookDepth-2025-05-22.zip": "9076c0f391b33ac7ce2b629cf7489b7630a7184ae175f92a41fcd47a5458d3ae",
+    "ETHUSDT-bookDepth-2025-06-01.zip": "7ed27f2e5d06f9b167351543e403a248989c732b40bda5011d7d15e953406ff5",
+    "ETHUSDT-bookDepth-2025-06-08.zip": "d732508a9f49f7e2afc2f927848d924537481eeef2b94027bd866b0dd7821dfc",
+    "ETHUSDT-bookDepth-2025-06-15.zip": "8a769a5f986faac3886a85804cca72f756de1f123cd2ab25bbf9ee580aab65ef",
+    "ETHUSDT-bookDepth-2025-06-22.zip": "46d625185790085575d58129ad2c67e5542e7bcdd8124ed80e82ae5708303a25",
+    "ETHUSDT-bookDepth-2025-07-01.zip": "ec164c41d721dc574f613c631d2ec13e939de9836887b8d99141ecc07660579b",
+    "ETHUSDT-bookDepth-2025-07-08.zip": "fb75617002a1ed568b74c9f96a243653a3e1911a1599f6a54f7070c607c6ee4f",
+    "ETHUSDT-bookDepth-2025-07-15.zip": "e90c7863ca3ebbfd98283e6c995fcd2931c51aee57260c729834221795be5fa0",
+    "ETHUSDT-bookDepth-2025-07-22.zip": "3940da066c558b2cb712874d2033a4b6e795a4982221ab0fab440368be3fbce9",
+    "ETHUSDT-bookDepth-2025-08-01.zip": "9bc1c3d8de74264ee7c814577d265740c94eec7f646bc8f366e469f22adbc94b",
+    "ETHUSDT-bookDepth-2025-08-08.zip": "8b47215e5c86e865b369106b47229233c44539ebd6daeb69073df124b8ebb36f",
+    "ETHUSDT-bookDepth-2025-08-15.zip": "c06a08bbc76443dde88e5504f9e689894039dcce5e175a549adbf80f03cbeef9",
+    "ETHUSDT-bookDepth-2025-08-22.zip": "58e324619aea092ab4c4c9335d2a6106eadfc42184448e3cb0e4e309f0b69244",
+    "ETHUSDT-bookDepth-2025-09-01.zip": "3a172d7ff060a32bdb3ee5b38a8fbf875a2db5ca0c36d970be74c6b4783bc9f6",
+    "ETHUSDT-bookDepth-2025-09-08.zip": "4ea0d44dfeb453e64b2b74450522a5683f334bde11c919406b079e6938e0cc87",
+    "ETHUSDT-bookDepth-2025-09-15.zip": "ce23b9a309fd9759dc331adcdb8da0cb1cdfdf950abbee585030e361f76855ff",
+    "ETHUSDT-bookDepth-2025-09-22.zip": "b4be6f518243ba87d6ac52723cec65f6ff7c0636bf0fcd364a6c896c09ef458d",
+    "ETHUSDT-bookDepth-2025-10-01.zip": "b961fa2ed04dd5423867014863d2ea563465aaf2e122d8102ac11eef0c7fcb68",
+    "ETHUSDT-bookDepth-2025-10-08.zip": "efcef51df6f76b55f9489ebab6fff9193b11b2909e7d48f5b44d045445bd3491",
+    "ETHUSDT-bookDepth-2025-10-15.zip": "53841e9dfee9ae74eac4da1d44539a1b1bd258b5a173fcd3a468593d678b0062",
+    "ETHUSDT-bookDepth-2025-10-22.zip": "d433edb6602356be23236dbaf00c925843e14fba6a262bfedcbc62fd41f81f14",
+    "ETHUSDT-bookDepth-2025-11-01.zip": "d24c6cf81bc1b380bc56ecc3f6c367f29528b3b936da0b192dc3b3bf824b0ee6",
+    "ETHUSDT-bookDepth-2025-11-08.zip": "5db65afee6d9c1d14c42f760648ede5d76336a99debb56948a549405705c0e78",
+    "ETHUSDT-bookDepth-2025-11-15.zip": "c12da3c58c2f06d972511d87a37abaf39d2ba3ea7f7816ff8402ee591762dc88",
+    "ETHUSDT-bookDepth-2025-11-22.zip": "589b789e37bae89542f4e440559ac7a7293524a264b70772bb7f8818ef720db0",
+    "ETHUSDT-bookDepth-2025-12-01.zip": "a465bd1de1ba68549bd259bd14f2d03d988e8c73ad72b8323825c3f8951e35b8",
+    "ETHUSDT-bookDepth-2025-12-08.zip": "95143d976604252dc43b84aa069b95481a14cb4df9b036af0b3ee38190672a7d",
+    "ETHUSDT-bookDepth-2025-12-15.zip": "0e8a27711f3f6b99c2011d625c5d683eeae0081f97ccc1fcc52a2f066aabb45d",
+    "ETHUSDT-bookDepth-2025-12-22.zip": "1a7c0b675afe1287b123f64ecd798fbcd971448de064ae2cd3b3726e95c5fe4a"
+  },
+  "price_flow": {
+    "mae": 20.011161942119085,
+    "auc": 0.5208629009367016,
+    "min": -3.272079924502232,
+    "max": 5.040106915203876,
+    "base": {
+      "n": 0,
+      "blocks": 0,
+      "net": 0.0,
+      "without_best": 0.0,
+      "dd_pct": 0.0,
+      "sides": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          0.0
+        ]
+      ],
+      "quarters": [
+        0.0,
+        0.0
+      ]
+    },
+    "stress": {
+      "n": 0,
+      "blocks": 0,
+      "net": 0.0,
+      "without_best": 0.0,
+      "dd_pct": 0.0,
+      "sides": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          0.0
+        ]
+      ],
+      "quarters": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "depth": {
+    "mae": 20.181431280932177,
+    "auc": 0.4994540081147418,
+    "min": -5.310942696857607,
+    "max": 7.9206047497053085,
+    "base": {
+      "n": 0,
+      "blocks": 0,
+      "net": 0.0,
+      "without_best": 0.0,
+      "dd_pct": 0.0,
+      "sides": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          0.0
+        ]
+      ],
+      "quarters": [
+        0.0,
+        0.0
+      ]
+    },
+    "stress": {
+      "n": 0,
+      "blocks": 0,
+      "net": 0.0,
+      "without_best": 0.0,
+      "dd_pct": 0.0,
+      "sides": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          0.0
+        ]
+      ],
+      "quarters": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "daily_delta": {
+    "2025-07-01": 0.1507319729346711,
+    "2025-07-08": 0.0012298074966206251,
+    "2025-07-15": -0.09673316033347279,
+    "2025-07-22": 0.17343994756064718,
+    "2025-08-01": -0.09059181366155405,
+    "2025-08-08": 0.07845186140720883,
+    "2025-08-15": 0.19185842838696113,
+    "2025-08-22": 0.03255801347010988,
+    "2025-09-01": 0.10765121013295514,
+    "2025-09-08": 0.428839644325674,
+    "2025-09-15": 0.14763534619386903,
+    "2025-09-22": 0.24275156064659753,
+    "2025-10-01": 0.22065185725434164,
+    "2025-10-08": 0.06120895101722599,
+    "2025-10-15": 0.7436145176284945,
+    "2025-10-22": 0.10860492392629535,
+    "2025-11-01": 1.0827847329182991,
+    "2025-11-08": 0.003018787480537297,
+    "2025-11-15": 0.38291305183769825,
+    "2025-11-22": -0.3126804591320707,
+    "2025-12-01": -0.08147265723380849,
+    "2025-12-08": 0.04640840240126234,
+    "2025-12-15": 0.45434370147739644,
+    "2025-12-22": 0.0032659022961583632
+  },
+  "simple": {
+    "base": {
+      "n": 88,
+      "blocks": 0,
+      "net": -12.219728799999961,
+      "without_best": -13.096951099999966,
+      "dd_pct": 1.2219728799999985,
+      "sides": [
+        [
+          42,
+          -7.447525499999972
+        ],
+        [
+          46,
+          -4.772203299999989
+        ]
+      ],
+      "quarters": [
+        -8.741316799999957,
+        -3.478412000000003
+      ]
+    },
+    "stress": {
+      "n": 88,
+      "blocks": 0,
+      "net": -25.85204979999997,
+      "without_best": -26.604536199999973,
+      "dd_pct": 2.585204979999992,
+      "sides": [
+        [
+          42,
+          -13.974068199999948
+        ],
+        [
+          46,
+          -11.877981600000021
+        ]
+      ],
+      "quarters": [
+        -16.796172399999968,
+        -9.055877400000004
+      ]
+    }
+  },
+  "wait": {
+    "base": {
+      "n": 0,
+      "blocks": 0,
+      "net": 0.0,
+      "without_best": 0.0,
+      "dd_pct": 0.0,
+      "sides": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          0.0
+        ]
+      ],
+      "quarters": [
+        0.0,
+        0.0
+      ]
+    },
+    "stress": {
+      "n": 0,
+      "blocks": 0,
+      "net": 0.0,
+      "without_best": 0.0,
+      "dd_pct": 0.0,
+      "sides": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          0.0
+        ]
+      ],
+      "quarters": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
