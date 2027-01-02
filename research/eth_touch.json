@@ -1,0 +1,270 @@
+{
+  "data": {
+    "2023-07-01": {
+      "features": 2877,
+      "targets": 2877,
+      "gaps": 0,
+      "sha256": {
+        "ETHUSDT-bookTicker-2023-07-01.zip": "d958af732b0df726eabeb2f122d19f53f226569c93200b4590bc6a3179ebb222",
+        "ETHUSDT-aggTrades-2023-07-01.zip": "b988eae3dcc0c45d22c2a7588a1f623b61b2810829021e69df29cd9dce9390df"
+      }
+    },
+    "2023-09-01": {
+      "features": 2879,
+      "targets": 2879,
+      "gaps": 0,
+      "sha256": {
+        "ETHUSDT-bookTicker-2023-09-01.zip": "b1e496815be544ed1c2362fe431ef76916525fb407a43f090dfd9f74ee0fa2ab",
+        "ETHUSDT-aggTrades-2023-09-01.zip": "aa9995156d7aa645cb58fd03a8c158760f1887c91d9e881f5244ffe036bf73d8"
+      }
+    },
+    "2023-10-01": {
+      "features": 2879,
+      "targets": 2879,
+      "gaps": 0,
+      "sha256": {
+        "ETHUSDT-bookTicker-2023-10-01.zip": "7b600d5f8779a11022a629de4f2a432f42015e385c27c8cb6cb3be4e51622b71",
+        "ETHUSDT-aggTrades-2023-10-01.zip": "f8a2711a1faa66fc633b64ceac089d531106e2e481894f4843b64acddb33a206"
+      }
+    },
+    "2024-01-01": {
+      "features": 2879,
+      "targets": 2879,
+      "gaps": 0,
+      "sha256": {
+        "ETHUSDT-bookTicker-2024-01-01.zip": "8b0ba77526b089682e541fd4d80dcf7d228f50227ec8e5c81ca7431e0e98eb2f",
+        "ETHUSDT-aggTrades-2024-01-01.zip": "f12265534d8e9841e3755b85563420d7333618253f762cd7c63dbe8ee37dacc1"
+      }
+    }
+  },
+  "results": {
+    "2023-10-01": {
+      "rows": 2879,
+      "priced": 2879,
+      "base_mae": 1.0338254901617294,
+      "full_mae": 1.0434977413998145,
+      "oracle1": {
+        "positive": 12,
+        "priced": 2879,
+        "top40": 0.5564149107199895
+      },
+      "flow1": {
+        "signals": 1891,
+        "filled": 1879,
+        "unknown": 6,
+        "long": 930,
+        "short": 949,
+        "net": -76.42601768955997,
+        "without_best": -76.42630889159997,
+        "dd_pct": 7.642601768956003
+      },
+      "base1": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      },
+      "full1": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      },
+      "oracle2": {
+        "positive": 3,
+        "priced": 2879,
+        "top40": -1.101124757959999
+      },
+      "flow2": {
+        "signals": 1891,
+        "filled": 1879,
+        "unknown": 6,
+        "long": 930,
+        "short": 949,
+        "net": -152.66083539824007,
+        "without_best": -152.62061780640008,
+        "dd_pct": 15.266083539823978
+      },
+      "base2": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      },
+      "full2": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      }
+    },
+    "2024-01-01": {
+      "rows": 2879,
+      "priced": 2879,
+      "base_mae": 1.4409810685384037,
+      "full_mae": 1.4452955370805192,
+      "oracle1": {
+        "positive": 2,
+        "priced": 2879,
+        "top40": -0.7750741667800192
+      },
+      "flow1": {
+        "signals": 1790,
+        "filled": 1784,
+        "unknown": 4,
+        "long": 885,
+        "short": 899,
+        "net": -98.3652108759702,
+        "without_best": -98.3694302790002,
+        "dd_pct": 9.836521087597006
+      },
+      "base1": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      },
+      "full1": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      },
+      "oracle2": {
+        "positive": 0,
+        "priced": 2879,
+        "top40": -3.013819627400019
+      },
+      "flow2": {
+        "signals": 1790,
+        "filled": 1784,
+        "unknown": 4,
+        "long": 885,
+        "short": 899,
+        "net": -197.6110216638802,
+        "without_best": -197.55886047600018,
+        "dd_pct": 19.76110216638799
+      },
+      "base2": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      },
+      "full2": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      }
+    },
+    "combined": {
+      "rows": 5758,
+      "priced": 5758,
+      "base_mae": 1.2374032793500664,
+      "full_mae": 1.2443966392401669,
+      "oracle1": {
+        "positive": 14,
+        "priced": 5758,
+        "top40": 0.685122085250007
+      },
+      "flow1": {
+        "signals": 3681,
+        "filled": 3663,
+        "unknown": 10,
+        "long": 1815,
+        "short": 1848,
+        "net": -174.79122856553016,
+        "without_best": -174.79544796856015,
+        "dd_pct": 17.479122856552966
+      },
+      "base1": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      },
+      "full1": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      },
+      "oracle2": {
+        "positive": 3,
+        "priced": 5758,
+        "top40": -1.0789694489600206
+      },
+      "flow2": {
+        "signals": 3681,
+        "filled": 3663,
+        "unknown": 10,
+        "long": 1815,
+        "short": 1848,
+        "net": -350.2718570621202,
+        "without_best": -350.2316394702802,
+        "dd_pct": 35.02718570621208
+      },
+      "base2": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      },
+      "full2": {
+        "signals": 0,
+        "filled": 0,
+        "unknown": 0,
+        "long": 0,
+        "short": 0,
+        "net": 0.0,
+        "without_best": 0,
+        "dd_pct": 0.0
+      }
+    }
+  }
+}
